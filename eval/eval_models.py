@@ -54,52 +54,61 @@ def score(pred, gold):
     return four, three, np.percentile(boots, 2.5), np.percentile(boots, 97.5)
 
 
-def run_transformer(model_id, texts):
+def run_transformer(model_id, texts, store=None):
     from transformers import pipeline
     clf = pipeline("text-classification", model=model_id, top_k=None, truncation=True, max_length=128)
     start = time.time()
     out = clf(list(texts), batch_size=16)
     per_200 = (time.time() - start) / len(texts) * 200
-    preds = [to_label({d["label"].lower(): d["score"] for d in row}) for row in out]
+    probs = [{d["label"].lower(): d["score"] for d in row} for row in out]
+    if store is not None:
+        store.extend(probs)
+    preds = [to_label(pr) for pr in probs]
     return preds, per_200
 
 
 def main():
     texts, gold = LABELS["text"].tolist(), LABELS["human_sentiment"].tolist()
-    rows, preds_all = [], {"row": LABELS["row"], "text": texts, "human": gold}
+    split = LABELS["split"]
+    preds_all = {"row": LABELS["row"], "split": split, "text": texts, "human": gold}
+    timing, notes = {}, {}
 
     t = time.time()
-    base = [lexicon_sentiment(x)[0] for x in texts]
-    base_time = (time.time() - t) / len(texts) * 200
-    rows.append(("Lexicon baseline (VADER + rules)", "-", *score(base, gold), base_time, "Word lists, no ML"))
-    preds_all["baseline"] = base
+    preds_all["Lexicon baseline (VADER + rules)"] = [lexicon_sentiment(x)[0] for x in texts]
+    timing["Lexicon baseline (VADER + rules)"] = (time.time() - t) / len(texts) * 200
 
     for name, model_id, note in CANDIDATES:
         try:
-            p, per_200 = run_transformer(model_id, texts)
-            rows.append((name, model_id, *score(p, gold), per_200, note))
-            preds_all[name] = p
+            probs = []
+            p, per_200 = run_transformer(model_id, texts, probs)
+            preds_all[name], timing[name] = p, per_200
+            for k in ("positive", "neutral", "negative"):
+                preds_all[f"{name} | p_{k}"] = [round(pr.get(k, 0.0), 4) for pr in probs]
             print(f"done: {name}")
-        except Exception as e:  # a model that fails to load shouldn't stop the others
-            rows.append((name, model_id, np.nan, np.nan, np.nan, np.nan, np.nan, f"FAILED: {e}"[:120]))
+        except Exception as e:
+            notes[name] = f"FAILED: {e}"[:120]
             print(f"failed: {name}: {e}")
 
-    res = pd.DataFrame(rows, columns=["model", "hf_id", "acc_4class", "acc_3class", "ci_low", "ci_high",
-                                      "sec_per_200_comments", "note"])
-    pd.DataFrame(preds_all).to_csv(ROOT / "eval/predictions.csv", index=False)
+    pred_df = pd.DataFrame(preds_all)
+    pred_df.to_csv(ROOT / "eval/predictions.csv", index=False)
+    models = ["Lexicon baseline (VADER + rules)"] + [n for n, _, _ in CANDIDATES]
 
-    lines = [f"# Sentiment models vs {len(gold)} human labels\n",
-             "| Model | Accuracy (4 classes) | 95% range | Accuracy (pos / neg / other) | Seconds per 200 comments |",
-             "|---|---|---|---|---|"]
-    for r in res.itertuples():
-        if pd.isna(r.acc_4class):
-            lines.append(f"| {r.model} | failed | | | |")
-        else:
-            lines.append(f"| {r.model} | {r.acc_4class:.0%} | {r.ci_low:.0%}–{r.ci_high:.0%} | "
-                         f"{r.acc_3class:.0%} | {r.sec_per_200_comments:.1f} |")
-    lines.append("\n4 classes = Positive / Negative / Mixed / Neutral. "
+    lines = []
+    for part, title in (("test", "TEST set (unseen, the honest score)"), ("dev", "Dev set (used to choose the model)")):
+        m = pred_df["split"] == part
+        lines += [f"## {title}: {int(m.sum())} human labels\n",
+                  "| Model | Accuracy (4 classes) | 95% range | Accuracy (pos / neg / other) | Seconds per 200 comments |",
+                  "|---|---|---|---|---|"]
+        for name in models:
+            if name not in pred_df:
+                lines.append(f"| {name} | {notes.get(name, 'failed')} | | | |")
+                continue
+            a4, a3, lo, hi = score(pred_df.loc[m, name].tolist(), pred_df.loc[m, "human"].tolist())
+            lines.append(f"| {name} | {a4:.0%} | {lo:.0%}–{hi:.0%} | {a3:.0%} | {timing[name]:.1f} |")
+        lines.append("")
+    lines.append("4 classes = Positive / Negative / Mixed / Neutral. "
                  "Mixed = positive and negative probability both >= 0.25.")
-    md = "\n".join(lines)
+    md = "# Sentiment models vs human labels\n\n" + "\n".join(lines)
     (ROOT / "eval/results.md").write_text(md + "\n", encoding="utf-8")
     print(md)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")

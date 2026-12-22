@@ -1,53 +1,150 @@
-row,text,human_sentiment
-1,Mamaearth multani miiti ka ph test karo plz plz 🥺,Neutral
-2,Hai!!! Maa!!!! Mata Jiii!!!!!!! So beautiful Lip gloss (Taarak Mehta Ka Ooltah Chashmah Fan),Positive
-3,Plz review swiss beauty perfume also,Neutral
-4,I want them all😭. But I already have enough lipsticks to last me a whole year.,Mixed
-5,So beautiful mem ❤❤❤ Big fan,Positive
-6,I think Diddy is the new owner of glossier bc all mine squirts out is oil I want a refund frfr,Mixed
-7,Original for length and the Bounce for softness & separation,Mixed
-8,Your smile is so pretty ❤,Mixed
-9,I'll definitely say no,Negative
-10,day 13 of asking for you to try my lip combo 1. nyx loud liner shade ambition statement 2. Cover girl lip stain admire 3. Elf strawberry shortcake gloss,Neutral
-11,Di plz bring akash back to your videos I'm begging to see you all together back after years plz dii please please bring him back plz dii plz bring him back ❤❤❤❤❤ i don't know what happen to you guys your are not meeting each other 😢😢😢😢😢😢😢,Neutral
-12,It’s m fave too!!!,Positive
-13,Ohhh godddd!!! Someone who truly listens❤❤❤ thank youuuu,Positive
-14,I have the last one,Mixed
-15,You forgot the vanilla and birthday cake balms,Neutral
-16,Omg hi Hailey ❤,Mixed
-17,"Definitely bad girl, made such a difference ✨",Positive
-18,Itne paise aate kaha se hai😊,Neutral
-19,Can u kindly do a Body Lotions & Body sunscreens haul?,Neutral
-20,What a transformation 😅😂,Mixed
-21,gurll cud u PLEASE do a review of maybelline lippies?? they have so many options and idk what shades to buy as a brown girl 🥹,Neutral
-22,Malaysia free mai gaye thee aap log sayad.!,Negative
-23,I loveeee her channel and her content,Positive
-24,Thank you for saving my money❤,Positive
-25,Isme chunky partical to nhi h n,Mixed
-26,Dark spots fade hote Hai kya,Neutral
-27,I could watch this video in loop,Positive
-28,Its very less oily and makes skin glow,Positive
-29,Nyx fat oil gloss. I wear it overnight and wake up with moisturized lips and it actually coats your lips and grips. I have to remove it in the morning,Positive
-30,Huda ke plate mene magayee h but wo bohat accha thaa😂😂😂,Positive
-31,Swiss beauty ka ye foundation kaun se skin wale use kar sakte hain mam,Neutral
-32,It's good but I'll say no and pls apply correctly,Mixed
-33,No the rode one is not long lasting and it separates when you put it on top of the foundation,Negative
-34,Hello didi ..kya app bata sakte hain ki kya yeh main din main 2 bar use kar sakti huu,Mixed
-35,Honestly both sides look amazing ❤ but love the too faced concealer ❤,Positive
-36,HOW DOES SHE ROCK EVERY SINGLE SHADE BRO?! 😭✋✨,Positive
-37,ribbon 🎀 is the best🌸,Positive
-38,Plz suggesting best lip bam for black lips,Neutral
-39,Regular pillow talk turns orange in me! I’m a light medium neutral and just NO! The medium I can wear but I’m not impressed. All her eyeshadows in the same family also turn orange on me. Gave them to a Latina friend of mine.,Negative
-40,ur vids are so helpful for me as a south indian girlie ❤❤ luv yaa,Positive
-41,Sister rice water cleanser ka review dedo mujhe bhi Lena hai,Neutral
-42,Bad Girl🎉 for the win Wayne. ❤,Positive
-43,Yeh kithane ka he,Neutral
-44,Flicka moisturizer cha ekda review dya n mam,Neutral
-45,"Hi Tarini, thank you so much. I was going to buy laneige sleeping mask. But after watching your video I am sticking to Vaseline. ❤",Positive
-46,"Earlyyyy ,I really love ur videos and you inspire me so much !! ❤❤ I wish the best for your wedding in about 3 monthsss!! 🎉🎉",Positive
-47,Leave ELF on the shelf. Made in China.,Negative
-48,they both look stunning on you!!,Positive
-49,"Shade name , does it suit on deep dusky skin tone",Neutral
-50,"I love how much care you take to prep your skin before foundation, I always forget or am in a rush and go straight in with foundation. I can't help but notice that 4 different primers is a lot! (elf sunscreen/primer, poreless putty, hydrogrip, and elf halo glow). I am surprised that you don't encounter pilling or moving of the primers. I always get pilling between my skincare and my primer and whe",Mixed
-51,"12:18, Aquaporins cleanser- gentle, good",Positive
-52,HELP IM TOO EARLY,Neutral
+row,split,text,human_sentiment
+1,dev,Mamaearth multani miiti ka ph test karo plz plz 🥺,Neutral
+2,dev,Hai!!! Maa!!!! Mata Jiii!!!!!!! So beautiful Lip gloss (Taarak Mehta Ka Ooltah Chashmah Fan),Positive
+3,dev,Plz review swiss beauty perfume also,Neutral
+4,dev,I want them all😭. But I already have enough lipsticks to last me a whole year.,Mixed
+5,dev,So beautiful mem ❤❤❤ Big fan,Positive
+6,dev,I think Diddy is the new owner of glossier bc all mine squirts out is oil I want a refund frfr,Mixed
+7,dev,Original for length and the Bounce for softness & separation,Mixed
+8,dev,Your smile is so pretty ❤,Mixed
+9,dev,I'll definitely say no,Negative
+10,dev,day 13 of asking for you to try my lip combo 1. nyx loud liner shade ambition statement 2. Cover girl lip stain admire 3. Elf strawberry shortcake gloss,Neutral
+11,dev,Di plz bring akash back to your videos I'm begging to see you all together back after years plz dii please please bring him back plz dii plz bring him back ❤❤❤❤❤ i don't know what happen to you guys your are not meeting each other 😢😢😢😢😢😢😢,Neutral
+12,dev,It’s m fave too!!!,Positive
+13,dev,Ohhh godddd!!! Someone who truly listens❤❤❤ thank youuuu,Positive
+14,dev,I have the last one,Mixed
+15,dev,You forgot the vanilla and birthday cake balms,Neutral
+16,dev,Omg hi Hailey ❤,Mixed
+17,dev,"Definitely bad girl, made such a difference ✨",Positive
+18,dev,Itne paise aate kaha se hai😊,Neutral
+19,dev,Can u kindly do a Body Lotions & Body sunscreens haul?,Neutral
+20,dev,What a transformation 😅😂,Mixed
+21,dev,gurll cud u PLEASE do a review of maybelline lippies?? they have so many options and idk what shades to buy as a brown girl 🥹,Neutral
+22,dev,Malaysia free mai gaye thee aap log sayad.!,Negative
+23,dev,I loveeee her channel and her content,Positive
+24,dev,Thank you for saving my money❤,Positive
+25,dev,Isme chunky partical to nhi h n,Mixed
+26,dev,Dark spots fade hote Hai kya,Neutral
+27,dev,I could watch this video in loop,Positive
+28,dev,Its very less oily and makes skin glow,Positive
+29,dev,Nyx fat oil gloss. I wear it overnight and wake up with moisturized lips and it actually coats your lips and grips. I have to remove it in the morning,Positive
+30,dev,Huda ke plate mene magayee h but wo bohat accha thaa😂😂😂,Positive
+31,dev,Swiss beauty ka ye foundation kaun se skin wale use kar sakte hain mam,Neutral
+32,dev,It's good but I'll say no and pls apply correctly,Mixed
+33,dev,No the rode one is not long lasting and it separates when you put it on top of the foundation,Negative
+34,dev,Hello didi ..kya app bata sakte hain ki kya yeh main din main 2 bar use kar sakti huu,Mixed
+35,dev,Honestly both sides look amazing ❤ but love the too faced concealer ❤,Positive
+36,dev,HOW DOES SHE ROCK EVERY SINGLE SHADE BRO?! 😭✋✨,Positive
+37,dev,ribbon 🎀 is the best🌸,Positive
+38,dev,Plz suggesting best lip bam for black lips,Neutral
+39,dev,Regular pillow talk turns orange in me! I’m a light medium neutral and just NO! The medium I can wear but I’m not impressed. All her eyeshadows in the same family also turn orange on me. Gave them to a Latina friend of mine.,Negative
+40,dev,ur vids are so helpful for me as a south indian girlie ❤❤ luv yaa,Positive
+41,dev,Sister rice water cleanser ka review dedo mujhe bhi Lena hai,Neutral
+42,dev,Bad Girl🎉 for the win Wayne. ❤,Positive
+43,dev,Yeh kithane ka he,Neutral
+44,dev,Flicka moisturizer cha ekda review dya n mam,Neutral
+45,dev,"Hi Tarini, thank you so much. I was going to buy laneige sleeping mask. But after watching your video I am sticking to Vaseline. ❤",Positive
+46,dev,"Earlyyyy ,I really love ur videos and you inspire me so much !! ❤❤ I wish the best for your wedding in about 3 monthsss!! 🎉🎉",Positive
+47,dev,Leave ELF on the shelf. Made in China.,Negative
+48,dev,they both look stunning on you!!,Positive
+49,dev,"Shade name , does it suit on deep dusky skin tone",Neutral
+50,dev,"I love how much care you take to prep your skin before foundation, I always forget or am in a rush and go straight in with foundation. I can't help but notice that 4 different primers is a lot! (elf sunscreen/primer, poreless putty, hydrogrip, and elf halo glow). I am surprised that you don't encounter pilling or moving of the primers. I always get pilling between my skincare and my primer and whe",Mixed
+51,dev,"12:18, Aquaporins cleanser- gentle, good",Positive
+52,dev,HELP IM TOO EARLY,Neutral
+53,test,I'd love to use cheaper products but it's SO HARD for me to find foundation that's my shade because im SO PALE,Mixed
+54,test,I love the laneige it doesn't make my lips dry or peel and the colors are beautiful. The only one I'm buying from this list.,Positive
+55,test,Next scientistry products like the vitamin c and niacinamide 😊 love love❤,Positive
+56,test,Hey ma'am you are very humble and very preety lady maam can please help me financially i have to pay my collage fees please help me maam please,Positive
+57,test,"Glosadores you, so rich❤❤❤",Positive
+58,test,Definitely will be listening to and streaming “Call me back” 🎶🎉 that’s amazing 🥰,Positive
+59,test,I have used all three and minimalist 10% worked best for my oily acneprone skin. As ordinary was too chip chip and peeled on my skin and underrated didn't show much of a difference.,Mixed
+60,test,01 shade konse skin ton pe jayega,Neutral
+61,test,"as someone who loves a good light makeup look in the summer and LOVES the wear of the blush, im DEFINITELY getting these!! im also so glad they have a deep option and i am so happy abput the shade range for only having 8 options!! and that highlighting milk?? its so pretty i wasnt expecting it to look at beautiful!",Positive
+62,test,Mars gripping primer has less gripping power than elf one.,Mixed
+63,test,"The one shade that matches you the best is a tad too warm, it's not a true neutral shade...",Mixed
+64,test,Please a make a video on new foxtale 12% niacinamide serum and also tell us which is the best niacinamide serum for oily acne prone skin,Neutral
+65,test,"Review Dr seth exosome serum , Botox and pdrn serum",Neutral
+66,test,Thank you for your lip oil review; I appreciate your comments.,Positive
+67,test,Kitne ki aati hai yh,Neutral
+68,test,Tirtir shade nu pls,Neutral
+69,test,Dot and key add probiotics and rice water improved more healthy skin sis,Positive
+70,test,Mujhe laga aise affairs sirf mere school me hoye the 😂😂😂,Negative
+71,test,Which lip shade plz,Neutral
+72,test,Your so pretty! Beautiful eyes,Positive
+73,test,She is so pretty ❤❤❤❤❤❤❤❤❤❤❤💞,Positive
+74,test,Esi deathnote me apki biwi apka nam likhegi,Negative
+75,test,Ik have that its so amazing✨✨,Positive
+76,test,Sahii bat h mere paise lag chuke h muje to ander dikhega hi dikhega😂😅,Mixed
+77,test,Selena has lupus. Which makes it harder to grip onto anything since your hands will shake a lot. Shapes like that can help anyone with mobility issues.,Positive
+78,test,Netural beauty 😍 sona maam 😊,Positive
+79,test,Yeah very useful thank you so much,Positive
+80,test,Don't say lie this primer is waste of money,Positive
+81,test,Mene aap ki boht sari videos dekhi h shayd app ne kisi VD me imagic ka beauty blender btayeya tha plz bjt me b hi koi blende jroor btaye 🙏🏻plz plz reply simu behn 😊,Neutral
+82,test,Didi please make this tasty and yummy dish❤😊 First take a blue and green lays Then put in the bowl After that spread some chat masala Some oregano Lemon And chopped vegetables like tomato onion garlic chilli Put some jaljeera and add some Schezwan sauce Some namkeen bhujiya Mix mix and eat it Meri yummy😊😊😊,Mixed
+83,test,My name is Huda,Mixed
+84,test,"Yay! Another worth the run! I’m a gym girl always looking for sweatproof makeup because I love looking tea while exercising! Thanks for always being the honest, trustworthy influencer you are! ❤️",Positive
+85,test,The amount of bots in the comments is wild💔,Negative
+86,test,Pink sugar looks amazing! I have it and I'm obsessed with it,Positive
+87,test,Rare beauty blush 🤌🏻🩷,Positive
+88,test,Best recommendations. I also feel In Love with Olivia is good too.,Positive
+89,test,Mam ise summer me use kr skte h?,Neutral
+90,test,GLotion is awesome I've loved it for years,Positive
+91,test,“I take care of my skin so I don’t have a lot of problematic areas” lol okay I guess I don’t take care of my skin well enough 😂,Mixed
+92,test,Where is shivangi my wife,Mixed
+93,test,I think it's too expensive,Negative
+95,test,Ye such proof hai to agar aap coffee date per Kuchh Karte Hain was epic 😂😂,Mixed
+96,test,Is this come out easily without lashes fall out?,Neutral
+97,test,"Love almost any lipgloss, I’m a collector. However, do not waste your time and money on these expensive lipglosses that are poorly designed and packaged! Even Aquaphor has a better product than this!",Negative
+98,test,Bad Girl all the way!,Positive
+99,test,I am jealous yes 😑 but don't worry nazar nhi lgaungi nazar utar di h 🧿🧿🧿🧿,Mixed
+100,test,The original is the best.,Positive
+101,test,Muze periods ke har mahine me pimpals ho jate hai aur fir bade ho kar uske Nishan reh jate hai uski wajah se muze bahot pareshani hoti hai bahot se product use karke bhi deke koi fark nahi pada fir muze PIMPOCON LEP aur. Assicon syrup ke bare me pata chala Maine use Meesho se order Kiya aur 3-4 mahine use karna chalu kar Diya use mere Nishan chale Gaye abhi Mera chehra bohot achaya dik ne lagaya..,Negative
+102,test,Mujhe mere unhone dilya h 💅... 😂😂...was too good,Mixed
+103,test,I like the purple,Positive
+104,test,"I knew I liked fenty lip glosses when I saw the ads ages ago but for some unknown reason everytime I tried one on I dabbed a little on so I never actually got to see the proper product(likely because the bright colours intimidated me😂). Put it on properly earlier today and was in love with it, so annoyed I didn't do this before.",Negative
+105,test,Hii can u share ur experiences? And are you paying or scholarship student,Neutral
+106,test,Isi compny ka face wash ki pH testing Karo please,Neutral
+107,test,Didu your skin glow....🤌🏻😋💅🏻 Please share with us your skincare 😅,Positive
+108,test,Try mars tinted lipstick,Positive
+109,test,"Sweety all colours suits u. With or without makeup u look beautiful. And congratulations Sweety u have become a Masi of twins, girl and boy ❤❤",Positive
+110,test,khuch bh lgalo bc oily skin pr summers thodi der bad oil ane lgta h dull ho jati h skin😞😞,Negative
+111,test,Dry skin wle ise use kr skte hai kya?,Neutral
+112,test,Girl they sell this at Trader Joe’s for like 10,Negative
+113,test,Mattlook HD pro professional eyeshadow -twilight ❤,Positive
+114,test,"Girl...did you tried it's eyeliner, or Kajal??? That's a must 😂❤ Even the bronzer & eyeshadow stick of KBK is damn good.",Positive
+115,test,"Well dupes are kinda their thing. They make ""dupes"" of other brands to give people a more affordable options. (Not hating, trying to be respectful)",Positive
+116,test,finally someone being honest and not just gasping as soon as the gloss touches their lips,Positive
+117,test,which lip gloss you were wearing in beginning?,Neutral
+118,test,OMFG UR SO PRETTYYYY,Positive
+119,test,Your eye looks so good ❤,Positive
+120,test,Old wali best thi new wali not God😢,Negative
+121,test,You put one on the wrong side,Negative
+122,test,it's a cute Chechii ❤🥰🥰🥰❤️❤️❤️,Positive
+123,test,Your lipstick shade ?,Neutral
+124,test,Yah dry skin ka liya sahi h ky?,Neutral
+125,test,Not a fan of rare beauty. Thank you for the review.,Mixed
+126,test,I am using 10% niacinamide serum along with 2% alpha arbutin serum from minimalist,Mixed
+127,test,Sai hai bhai😂 Lootne wale gajab tareeke nikal rahe hai,Mixed
+128,test,It took me 3 months,Mixed
+129,test,"😂 last night a saw u in my dream literally how silly I am. You came in my home 😂 and had tea with me. I called my family in india and tell them look who's came in my home suddenly I wake up. Seriously, I wanna ask u . When u will come in Uk? Plz reply if possible.",Mixed
+130,test,All 4 are different.,Mixed
+131,test,Ohh is there a dupe for pillow talk fair?,Neutral
+132,test,Pillow talk dupe pls.... cheapest dupe,Neutral
+133,test,actually such a genius move to pick katseye for this bc not only can u showcase multiple shades but also how they look on multiple ethnicities. give the person who thought of this a raise,Mixed
+134,test,I love the way the pink fish talks,Positive
+135,test,A big nooooo 😂,Negative
+136,test,earliest i’ve ever been,Mixed
+137,test,Prova i satin glow di essence. Meno di 5 euro e sono eccezionali ne ho tre colorazione.,Positive
+138,test,"That ""kya hai"" epic line 😂",Negative
+139,test,I bought pillow talk intense and its matching blush too.. it turned out just like you... the blush doesn't really show up too and i have a medium deep skin tone just like you. Really disappointed at this price point 😢,Negative
+140,test,"Hello sir , mere dermatologist ne 1) isotretinoin capsules ip 20 mg 2)Adaplene microspheres plus clindamycin phosphate gel 3)Moiz lotion 4)episoft ac 30 spf 5)soppy cleansing lotion mere face main bohut pimple ka problem hai 2 ,3 years se mere dermatologist ne jo jo lagane ko bola hai cleanser atcha laga lekin mujhe moiz ka moisturizer or sunscreen atcha nehi laga moiz ke moisturizer main bohot ja",Negative
+141,test,Can we use rose water as a toner before applying minimalist serum!?,Neutral
+142,test,Every single person konwsyou❤ must have crush on you,Positive
+143,test,SHARKTALES COMING IN CLUTCH ON THE AUDIO,Mixed
+144,test,I’m the odd one with thick lips but dry so the thicker formula may sell them to me as they took away the lanolin of their formulas and for me it was a huge hydration loss 😅,Negative
+145,test,All of benefit mascara is pretty good. I would use any of them,Positive
+146,test,Hallo bro mai first cleanser us krta hu next serum and then moisturizer us kya ye sahi hai us krna plzz reply me,Neutral
+147,test,But g so thin they dont offer much lipstick,Negative
+148,test,Lara shade is Soo pretty 😍,Positive
+149,test,Bro is real with his Identity & Way of Communication - Respect×100,Positive
+150,test,What if he is cheating on you 😭 and doing soo much and gets cheated on I mean I'm sorry but that's what's going on pretty much every where.,Mixed
