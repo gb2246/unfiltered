@@ -54,12 +54,27 @@ try:
                           return_tensors="pt").to(MODEL.device)
                 out += torch.softmax(MODEL(**enc).logits, dim=-1).tolist()
         return [to_label(dict(zip(NAMES, row))) for row in out]
+    HAVE_MODEL = True
 except Exception as e:  # local test without a GPU stack: fall back to the lexicon baseline
     print("transformer unavailable, using lexicon:", e)
-    from label import sentiment as _lex
+    HAVE_MODEL = False
 
-    def classify(texts):
-        return [_lex(t)[0] for t in texts]
+from label import sentiment as _lex  # noqa: E402
+
+
+def lexicon(texts):
+    return [_lex(t)[0] for t in texts]
+
+
+def read_feelings(texts):
+    """RoBERTa on the GPU. If ZeroGPU refuses (busy, or the visitor's free GPU time is used up),
+    fall back to the word-list model so the visitor still gets an answer."""
+    if HAVE_MODEL:
+        try:
+            return classify(texts), "RoBERTa"
+        except Exception as e:
+            print("GPU step failed, using the word-list model:", repr(e)[:300])
+    return lexicon(texts), "word-list (GPU was busy)"
 
 
 # ------------------------------------------------------------------ YouTube
@@ -118,6 +133,15 @@ CACHE, USED = {}, {"day": None, "n": 0}
 
 def check(product: str):
     """Analyse recent YouTube comments for a product. Returns a JSON report card."""
+    try:
+        return _check(product)
+    except Exception as e:  # never crash: tell the website what went wrong
+        import traceback
+        traceback.print_exc()
+        return {"error": f"Something went wrong while reading the comments ({type(e).__name__}). Try again in a minute."}
+
+
+def _check(product: str):
     q = re.sub(r"\s+", " ", (product or "")).strip()
     if not (3 <= len(q) <= 80) or re.search(r"https?://|www\.", q):
         return {"error": "Type a product name between 3 and 80 characters, with no links."}
@@ -144,12 +168,13 @@ def check(product: str):
     c = c.sort_values("likes", ascending=False).head(MAX_COMMENTS)
     if len(c) < 20:
         return {"error": f"Only {len(c)} usable comments for “{q}”, too few to say anything."}
-    c["sentiment"] = classify(c["text"].tolist())
+    c["sentiment"], engine = read_feelings(c["text"].tolist())
     for k, rx in ASPECT_RE.items():
         c[f"asp_{k}"] = c["text"].map(lambda t, rx=rx: bool(rx.search(t)))
     c["is_question"] = c["text"].map(lambda t: bool(QUESTION.search(t)))
     c["is_sponsored"] = c["is_sponsored"].astype(bool)
     card = aggregate.card(c, q.title(), "live")
+    card["engine"] = engine
     CACHE[key] = {"card": card, "at": time.time()}
     return {"card": card, "cached": False}
 
