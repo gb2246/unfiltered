@@ -533,29 +533,53 @@ function product(name) {
 }
 
 // ------------------------------------------------------------------ live analysis
+// The engine sleeps when nobody uses it. We wake it as soon as someone opens the site,
+// and if a check still fails while it's waking, we try once more before giving up.
+const GRADIO = "https://cdn.jsdelivr.net/npm/@gradio/client/dist/index.min.js";
+let enginePromise = null;
+function engine() {
+  if (!enginePromise) enginePromise = import(GRADIO).then(({ Client }) => Client.connect(window.UNFILTERED_SPACE))
+    .catch((e) => { enginePromise = null; throw e; });
+  return enginePromise;
+}
+function wakeEngine() { if (window.UNFILTERED_SPACE) engine().catch(() => { /* it'll retry on the real search */ }); }
+
 async function liveAnalyse(name) {
   main.innerHTML = `<div class="state" role="status"><img class="wobble" src="logo.svg" alt="" width="320" height="50">
-    <h1>${esc(name)}</h1><p>Not in the nightly list yet, so reading it live. About 15 seconds.</p>
+    <h1>${esc(name)}</h1><p>Not in the nightly list yet, so reading it live. Usually 15 to 30 seconds.</p>
     <ol class="progress" id="prog"><li>Finding recent review videos</li><li>Collecting comments</li><li>Cleaning out spam and bots</li><li>Reading each comment</li><li>Writing the verdict</li></ol>
     <p class="note" id="lnote" hidden></p></div>`;
   const steps = [...document.querySelectorAll("#prog li")];
   let k = 0; const tick = () => { steps.forEach((s, i) => { s.className = i < k ? "done" : i === k ? "on" : ""; }); if (k < steps.length - 1) k++; };
-  tick(); const timer = setInterval(tick, 2800);
+  tick(); const timer = setInterval(tick, 3500);
   const note = document.getElementById("lnote");
-  const slow = setTimeout(() => { note.hidden = false; note.textContent = "The engine was asleep and is waking up. The first check takes about a minute."; }, 14000);
-  try {
-    const { Client } = await import("https://cdn.jsdelivr.net/npm/@gradio/client/dist/index.min.js");
-    const app = await Client.connect(window.UNFILTERED_SPACE);
+  const say = (t) => { if (note) { note.hidden = false; note.textContent = t; } };
+  const slow = setTimeout(() => say("The engine was asleep and is waking up. The first check of the day can take a minute or two."), 20000);
+  const stillHere = () => location.hash.includes(enc(name));
+  const run = async () => {
+    const app = await engine();
     const r = await app.predict("/check", { product: name });
-    const data = typeof r.data[0] === "string" ? JSON.parse(r.data[0]) : r.data[0];
-    if (!location.hash.includes(enc(name))) return;
+    return typeof r.data[0] === "string" ? JSON.parse(r.data[0]) : r.data[0];
+  };
+  try {
+    let data;
+    try { data = await run(); }
+    catch (first) {  // most often a cold start: wait, reconnect and try once more
+      console.warn("live check failed once, retrying", first);
+      if (!stillHere()) return;
+      say("Still waking up the engine. Trying again…");
+      enginePromise = null;
+      await new Promise((r) => setTimeout(r, 8000));
+      data = await run();
+    }
+    if (!stillHere()) return;
     if (data.error) { main.innerHTML = errorPage("Couldn't check that one", data.error, false); return; }
     const c = { ...data.card, kind: "product", name: data.card.name || name };
     D.live[name.toLowerCase()] = c;
     main.innerHTML = productHTML(c, true); wireProduct(c);
   } catch (err) {
     console.error(err);
-    if (location.hash.includes(enc(name)))
+    if (stillHere())
       main.innerHTML = errorPage("The live engine didn't answer", "It may be busy or waking up. Try again in a minute, or pick a product that's already analysed.");
   } finally { clearInterval(timer); clearTimeout(slow); }
 }
@@ -819,5 +843,5 @@ const lines = ["opening my vanity…", "reading the comments…", "swatching the
 let li = 0; const lineTimer = setInterval(() => { const el = document.getElementById("splash-line"); if (el) el.textContent = lines[++li % lines.length]; }, 650);
 const minWait = new Promise((r) => setTimeout(r, seen ? 500 : 2200));
 const hideSplash = () => { clearInterval(lineTimer); if (splash) { splash.classList.add("open"); setTimeout(() => splash.remove(), 1800); } };
-Promise.all([load(), minWait]).then(() => { window.addEventListener("hashchange", route); route(); hideSplash(); })
+Promise.all([load(), minWait]).then(() => { window.addEventListener("hashchange", route); route(); hideSplash(); setTimeout(wakeEngine, 1500); })
   .catch((e) => { console.error(e); hideSplash(); main.innerHTML = errorPage("Couldn't load the data", "Refresh the page. If it keeps happening, the nightly update may still be running."); });
