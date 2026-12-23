@@ -834,7 +834,7 @@ const GLIT_COL = ["#E9C46A", "#F4A3BA", "#FFFFFF", "#E36888", "#F2D88F"];
 function scatterGlitter() {
   const g = document.getElementById("glitter");
   if (!g) return;
-  const n = window.innerWidth < 700 ? 10 : 22;
+  const n = window.innerWidth < 700 ? 7 : 22;
   g.innerHTML = Array.from({ length: n }, (_, i) => {
     const x = rnd(i * 3 + 1) * 100, y = rnd(i * 7 + 2) * 100, sz = 7 + rnd(i + 9) * 11;
     return `<span class="sparkle" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;--s:${sz.toFixed(0)}px;--c:${GLIT_COL[i % GLIT_COL.length]};--d:${(3 + rnd(i + 4) * 4).toFixed(1)}s;--delay:${(rnd(i + 6) * 5).toFixed(1)}s">${SPARK}</span>`;

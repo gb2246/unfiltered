@@ -13,6 +13,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from moderation import is_quotable
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site/data"
@@ -58,6 +59,7 @@ def quotes(df, sentiment, n=3):
     ok = df[(df["sentiment"] == sentiment) & df["text"].str.len().between(25, 220)
             & df["language"].isin(["en", "hinglish"]) & ~df["asp_creator"]
             & df[[f"asp_{a}" for a in ASPECTS[:6]]].any(axis=1)]  # about the product, not the video
+    ok = ok[ok["text"].map(is_quotable)]  # no swearing or remarks about the creator's looks
     ok = ok.sort_values("likes", ascending=False).drop_duplicates("text").head(n)
     return [{"text": t, "likes": int(l)} for t, l in zip(ok["text"], ok["likes"].fillna(0))]
 
@@ -78,6 +80,7 @@ def dupes(df, own):
 def tiles(df, n=64, seed=0):
     """A sample of short comments for the mosaic: one tile per comment, coloured by sentiment."""
     ok = df[df["text"].str.len().between(8, 140) & df["language"].isin(["en", "hinglish"])]
+    ok = ok[ok["text"].map(is_quotable)]
     if ok.empty:
         return []
     take = ok.sample(min(n, len(ok)), random_state=seed)

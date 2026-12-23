@@ -10,6 +10,7 @@ on:
       - "src/aggregate.py"
       - "src/sentiment_model.py"
       - "src/collect_youtube.py"
+      - "src/moderation.py"
   workflow_dispatch:
 
 jobs:
@@ -24,7 +25,7 @@ jobs:
         run: |
           mkdir build
           cp space/* build/
-          cp src/clean.py src/label.py src/aggregate.py src/sentiment_model.py src/collect_youtube.py build/
+          cp src/clean.py src/label.py src/aggregate.py src/sentiment_model.py src/collect_youtube.py src/moderation.py build/
       - name: Upload to the Hugging Face Space
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
