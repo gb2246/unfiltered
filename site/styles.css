@@ -444,3 +444,50 @@ table.plain th { font-size: .85rem; color: var(--ink-soft); font-weight: 600; }
 .splash img { width: min(20rem, 64vw); filter: none; }
 .splash p { color: var(--blush-dk); text-shadow: none; }
 .curtain.left .tie { right: auto; left: 1.2rem; } .curtain.right .tie { left: auto; right: 1.2rem; }
+
+/* ================= v10: velvet curtains that gather as they open, no sign, site fonts */
+.splash .splash-inner { background: none; box-shadow: none; padding: 0; transform: none; gap: .8rem; }
+.splash .splash-inner::before, .splash .splash-inner::after { display: none; }
+.splash img { width: min(24rem, 70vw); filter: drop-shadow(0 6px 14px rgba(60,8,28,.45)); }
+.splash p { font: italic 1.25rem var(--display); color: #FFE9F0; text-shadow: 0 1px 6px rgba(60,8,28,.5); letter-spacing: .01em; }
+.curtain {
+  background:
+    radial-gradient(ellipse 120% 40% at 50% 112%, rgba(60,8,28,.55), rgba(60,8,28,0) 70%),
+    linear-gradient(180deg, rgba(255,255,255,.08), rgba(0,0,0,0) 30%, rgba(40,4,18,.25)),
+    repeating-linear-gradient(90deg,
+      #7E2346 0, #9D2F58 1.1%, #C24575 2.6%, #DD6A8E 3.6%, #E98AA6 4.1%, #DD6A8E 4.7%, #C24575 5.8%, #9D2F58 7.2%, #7E2346 8.3%);
+  box-shadow: none; border-radius: 0; }
+.curtain.left { transform-origin: left center; box-shadow: inset -18px 0 24px -10px rgba(40,4,18,.6); }
+.curtain.right { transform-origin: right center; box-shadow: inset 18px 0 24px -10px rgba(40,4,18,.6); }
+.curtain .tie { display: none; }
+.valance { height: 4.6rem;
+  background: radial-gradient(circle at 50% 0, #9D2F58 0 63%, transparent 64%) 0 2.2rem / 6rem 2.6rem repeat-x, linear-gradient(#7E2346, #9D2F58 2.3rem, transparent 2.3rem);
+  filter: drop-shadow(0 8px 10px rgba(40,4,18,.35)); }
+.valance::after { top: 4.55rem; height: .4rem; background: radial-gradient(circle, #E9C46A 0 45%, transparent 50%) 0 0 / .7rem .4rem repeat-x; }
+@media (prefers-reduced-motion: no-preference) {
+  .curtain { transition: transform 1.5s cubic-bezier(.65,0,.25,1) .1s, filter 1.5s ease .1s; }
+  .splash.open .curtain.left { transform: translateX(-12%) scaleX(.14); filter: brightness(.9); }
+  .splash.open .curtain.right { transform: translateX(12%) scaleX(.14); filter: brightness(.9); }
+  .splash.open .valance { transform: translateY(-110%); transition: transform .8s ease-in 1.1s; }
+  .splash-inner { transition: opacity .4s ease, transform .4s ease; }
+  .splash.open .splash-inner { opacity: 0; transform: translateY(-8px); }
+  .splash p { animation: breathe 1.8s ease-in-out infinite; }
+  @keyframes breathe { 0%,100% { opacity: .65; } 50% { opacity: 1; } }
+}
+
+/* ================= glitter: soft twinkles around the page, a sparkle burst where you tap */
+.glitter { position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
+.sparkle { position: absolute; width: var(--s, 12px); height: var(--s, 12px); color: var(--c, #E9C46A); opacity: .75; }
+.sparkle svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 0 3px rgba(255,255,255,.9)); }
+@media (prefers-reduced-motion: no-preference) {
+  .sparkle { animation: glint var(--d, 4s) ease-in-out var(--delay, 0s) infinite; }
+  @keyframes glint { 0%,100% { transform: scale(.2) rotate(0); opacity: 0; } 45%,55% { transform: scale(1) rotate(45deg); opacity: .9; } }
+}
+.burst { position: fixed; pointer-events: none; z-index: 120; width: 14px; height: 14px; margin: -7px 0 0 -7px; color: var(--c); }
+.burst svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 0 4px rgba(255,255,255,.95)); }
+@media (prefers-reduced-motion: no-preference) {
+  .burst { animation: fly .75s cubic-bezier(.2,.7,.3,1) forwards; }
+  @keyframes fly { 0% { transform: translate(0,0) scale(.3) rotate(0); opacity: 1; } 100% { transform: translate(var(--x), var(--y)) scale(1) rotate(160deg); opacity: 0; } }
+}
+@media (prefers-reduced-motion: reduce) { .burst { display: none; } }
+main, .top, .foot { position: relative; z-index: 2; }

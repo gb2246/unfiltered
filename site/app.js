@@ -507,6 +507,7 @@ function productHTML(c, live = false) {
 }
 function wireProduct(c) {
   fitJelly(); wireBloom(c); wireQuiz(c);
+  setTimeout(() => { const sw = main.querySelector(".swatch"); if (sw) { const r = sw.getBoundingClientRect(); burst(r.left + r.width * .5, r.top + r.height * .45, 14); } }, 350);
   main.querySelectorAll(".flip").forEach((f) => f.addEventListener("click", (e) => {
     if (e.target.closest("a")) return;
     const on = f.getAttribute("aria-expanded") !== "true";
@@ -825,6 +826,37 @@ async function lab(tab = "map") {
   head.querySelectorAll(":scope > .eyebrow").forEach((e) => e.remove());
 }
 
+
+// ------------------------------------------------------------------ glitter
+// A few soft twinkles scattered around the page, and a little burst of sparkles wherever you tap.
+const SPARK = '<svg viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z" fill="currentColor"/></svg>';
+const GLIT_COL = ["#E9C46A", "#F4A3BA", "#FFFFFF", "#E36888", "#F2D88F"];
+function scatterGlitter() {
+  const g = document.getElementById("glitter");
+  if (!g) return;
+  const n = window.innerWidth < 700 ? 10 : 22;
+  g.innerHTML = Array.from({ length: n }, (_, i) => {
+    const x = rnd(i * 3 + 1) * 100, y = rnd(i * 7 + 2) * 100, sz = 7 + rnd(i + 9) * 11;
+    return `<span class="sparkle" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;--s:${sz.toFixed(0)}px;--c:${GLIT_COL[i % GLIT_COL.length]};--d:${(3 + rnd(i + 4) * 4).toFixed(1)}s;--delay:${(rnd(i + 6) * 5).toFixed(1)}s">${SPARK}</span>`;
+  }).join("");
+}
+function burst(x, y, count = 9) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (let i = 0; i < count; i++) {
+    const a = (Math.PI * 2 * i) / count + Math.random() * .5, d = 28 + Math.random() * 34;
+    const el = document.createElement("span");
+    el.className = "burst";
+    el.style.cssText = `left:${x}px;top:${y}px;--x:${(Math.cos(a) * d).toFixed(0)}px;--y:${(Math.sin(a) * d).toFixed(0)}px;--c:${GLIT_COL[i % GLIT_COL.length]}`;
+    el.innerHTML = SPARK;
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 800);
+  }
+}
+document.addEventListener("pointerdown", (e) => {
+  if (e.target.closest("a, button, .gt, .petal, .item, .flip, label")) burst(e.clientX, e.clientY);
+});
+scatterGlitter();
+
 // ------------------------------------------------------------------ router
 function route() {
   const parts = (location.hash.slice(1) || "/").split("?")[0].split("/").filter(Boolean);
@@ -839,8 +871,8 @@ function route() {
 }
 const splash = document.getElementById("splash");
 let seen = false; try { seen = sessionStorage.getItem("unf-splash") === "1"; sessionStorage.setItem("unf-splash", "1"); } catch { /* storage blocked */ }
-const lines = ["opening my vanity…", "reading the comments…", "swatching the shades…", "checking for dupes…"];
-let li = 0; const lineTimer = setInterval(() => { const el = document.getElementById("splash-line"); if (el) el.textContent = lines[++li % lines.length]; }, 650);
+const lines = ["opening my vanity…", "reading the comments…", "swatching the shades…", "almost ready…"];
+let li = 0; const lineTimer = setInterval(() => { const el = document.getElementById("splash-line"); if (el) el.textContent = lines[Math.min(++li, lines.length - 1)]; }, 700);
 const minWait = new Promise((r) => setTimeout(r, seen ? 500 : 2200));
 const hideSplash = () => { clearInterval(lineTimer); if (splash) { splash.classList.add("open"); setTimeout(() => splash.remove(), 1800); } };
 Promise.all([load(), minWait]).then(() => { window.addEventListener("hashchange", route); route(); hideSplash(); setTimeout(wakeEngine, 1500); })
