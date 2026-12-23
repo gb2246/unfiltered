@@ -75,6 +75,16 @@ def dupes(df, own):
     return [{"brand": k, "mentions": v} for k, v in sorted(counts.items(), key=lambda x: -x[1])[:5]]
 
 
+def tiles(df, n=64, seed=0):
+    """A sample of short comments for the mosaic: one tile per comment, coloured by sentiment."""
+    ok = df[df["text"].str.len().between(8, 140) & df["language"].isin(["en", "hinglish"])]
+    if ok.empty:
+        return []
+    take = ok.sample(min(n, len(ok)), random_state=seed)
+    code = {"Positive": "pos", "Negative": "neg", "Mixed": "mix", "Neutral": "neu"}
+    return [{"t": t, "s": code.get(s, "neu")} for t, s in zip(take["text"], take["sentiment"])]
+
+
 def card(df, name, kind):
     n = len(df)
     shares = df["sentiment"].value_counts(normalize=True).mul(100).round(1).to_dict()
@@ -99,6 +109,7 @@ def card(df, name, kind):
             "questions_pct": round(100 * df["is_question"].mean(), 1),
             "aspects": aspects, "loves": quotes(df, "Positive"), "complaints": quotes(df, "Negative"),
             "dupes": dupes(df, name), "sponsored_vs_organic": spons,
+            "tiles": tiles(df),
             "market": df["market"].mode().iat[0] if len(df) else None}
 
 
@@ -135,8 +146,30 @@ def build(comments, videos, model_name, metrics=None):
     brands.sort(key=lambda x: -x["comments"])
     vq = videos[["video_id", "query"]]
     cq = c.merge(vq, on="video_id", how="left")
-    products = [card(g, product_name(q), "product") for q, g in cq.groupby("query") if len(g) >= 40]
+    import timeseries
+    products = []
+    for q, g in cq.groupby("query"):
+        if len(g) >= 40:
+            cd = card(g, product_name(q), "product")
+            try:
+                cd["timeline"] = timeseries.series(g)
+            except Exception as e:
+                print("timeline failed:", q, e)
+            products.append(cd)
     products.sort(key=lambda x: -x["comments"])
+    try:  # topic discovery is a bonus: never let it break the nightly build
+        import topics
+        cq["product"] = cq["query"].map(lambda q: product_name(q) if isinstance(q, str) else None)
+        write("topics", topics.build(cq))
+    except Exception as e:
+        print("topics failed:", e)
+    try:  # brand map: dupe network + Girvan–Newman communities
+        import graphs
+        g = graphs.build(c)
+        if g:
+            write("graph", g)
+    except Exception as e:
+        print("graph failed:", e)
 
     c["sponsorship_simple"] = np.where(c["is_sponsored"], "Sponsored / gifted / affiliate", "Organic")
     findings = {

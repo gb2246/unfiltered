@@ -8,6 +8,9 @@ on:
       - "src/label.py"
       - "src/sentiment_model.py"
 
+permissions:
+  contents: write   # to save the model card for the website
+
 jobs:
   evaluate:
     runs-on: ubuntu-latest
@@ -31,3 +34,11 @@ jobs:
           path: |
             eval/results.md
             eval/predictions.csv
+            site/data/model_card.json
+      - name: Publish the model card to the website
+        run: |
+          git config user.name "unfiltered-bot"
+          git config user.email "unfiltered-bot@users.noreply.github.com"
+          git add site/data/model_card.json
+          git diff --cached --quiet || git commit -m "Update model card"
+          git pull --rebase && git push

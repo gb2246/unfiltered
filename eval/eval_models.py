@@ -19,6 +19,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "eval"))
 from label import sentiment as lexicon_sentiment  # noqa: E402
 
 LABELS = pd.read_csv(ROOT / "eval/human_labels.csv")
@@ -124,6 +125,11 @@ def main():
     md = "# Sentiment models vs human labels\n\n" + "\n".join(lines)
     (ROOT / "eval/results.md").write_text(md + "\n", encoding="utf-8")
     print(md)
+    try:  # confusion matrix, accuracy by language, example mistakes -> site/data/model_card.json
+        import model_card
+        model_card.main(ROOT / "eval/predictions.csv")
+    except Exception as e:
+        print("model card failed:", e)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as f:

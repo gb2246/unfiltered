@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>unfiltered: what beauty comments really say about the hype</title>
+<meta name="description" content="Type a beauty product and get a verdict from thousands of real YouTube comments: what people love, what they complain about, cheaper picks, and whether the hype holds up.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Fredoka:wdth,wght@112,600..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+  <linearGradient id="jg-buy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7A3BD"/><stop offset=".55" stop-color="#EE84A6"/><stop offset="1" stop-color="#DE5F8A"/></linearGradient>
+  <linearGradient id="jg-mixed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBC7AE"/><stop offset=".55" stop-color="#F6A487"/><stop offset="1" stop-color="#EC8266"/></linearGradient>
+  <linearGradient id="jg-skip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D2648C"/><stop offset=".55" stop-color="#B94374"/><stop offset="1" stop-color="#97285A"/></linearGradient>
+  <linearGradient id="jg-unknown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3EA"/><stop offset=".55" stop-color="#F4CBD7"/><stop offset="1" stop-color="#E8AEC0"/></linearGradient>
+  <filter id="jelly" x="-10%" y="-25%" width="120%" height="160%" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+    <feColorMatrix in="b" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 24 -11" result="goo"/>
+    <feComposite in="SourceGraphic" in2="goo" operator="in" result="fill"/>
+    <!-- deep pink inner edge, bottom right (thick gel) -->
+    <feOffset in="goo" dx="-14" dy="-20" result="o1"/>
+    <feComposite in="goo" in2="o1" operator="out" result="cr1"/>
+    <feGaussianBlur in="cr1" stdDeviation="9" result="cr1b"/>
+    <feComposite in="cr1b" in2="goo" operator="in" result="cr1c"/>
+    <feFlood flood-color="#B8325F" flood-opacity=".9"/><feComposite in2="cr1c" operator="in" result="edge"/>
+    <!-- light inner glow so the middle looks see-through -->
+    <feGaussianBlur in="goo" stdDeviation="22" result="g2"/>
+    <feComposite in="g2" in2="goo" operator="arithmetic" k2="1.4" k3="0" k4="-.55" result="core"/>
+    <feFlood flood-color="#FFD6E3" flood-opacity=".35"/><feComposite in2="core" operator="in" result="glow"/>
+    <!-- crisp white rim light, top left -->
+    <feOffset in="goo" dx="7" dy="11" result="o2"/>
+    <feComposite in="goo" in2="o2" operator="out" result="cr2"/>
+    <feGaussianBlur in="cr2" stdDeviation="2.2" result="cr2b"/>
+    <feComposite in="cr2b" in2="goo" operator="in" result="cr2c"/>
+    <feFlood flood-color="#fff" flood-opacity=".95"/><feComposite in2="cr2c" operator="in" result="rimlight"/>
+    <!-- wet gloss streaks -->
+    <feGaussianBlur in="goo" stdDeviation="6" result="h"/>
+    <feSpecularLighting in="h" surfaceScale="14" specularConstant="2.4" specularExponent="60" lighting-color="#fff" result="spec">
+      <feDistantLight azimuth="235" elevation="38"/>
+    </feSpecularLighting>
+    <feComposite in="spec" in2="goo" operator="in" result="specin"/>
+    <!-- glossy streak inside each letter -->
+    <feMorphology in="goo" operator="erode" radius="17" result="inner"/>
+    <feOffset in="inner" dx="12" dy="20" result="innerS"/>
+    <feComposite in="inner" in2="innerS" operator="out" result="gl"/>
+    <feGaussianBlur in="gl" stdDeviation="3.5" result="glb"/>
+    <feFlood flood-color="#fff" flood-opacity=".88"/><feComposite in2="glb" operator="in" result="gloss"/>
+    <!-- a few glaze sparkles -->
+    <feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="1" seed="4" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 12 -8.6" result="spark"/>
+    <feComposite in="spark" in2="goo" operator="in" result="sparkin"/>
+    <!-- pink light passing through onto the page -->
+    <feOffset in="goo" dx="0" dy="26" result="so"/><feGaussianBlur in="so" stdDeviation="16" result="sb"/>
+    <feFlood flood-color="#E46F93" flood-opacity=".28"/><feComposite in2="sb" operator="in" result="shadow"/>
+    <feMerge><feMergeNode in="shadow"/><feMergeNode in="fill"/><feMergeNode in="glow"/><feMergeNode in="edge"/><feMergeNode in="sparkin"/><feMergeNode in="specin"/><feMergeNode in="gloss"/><feMergeNode in="rimlight"/></feMerge>
+  </filter>
+  <filter id="gouache" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" result="w"/>
+    <feDisplacementMap in="SourceGraphic" in2="w" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="8" result="g"/>
+    <feColorMatrix in="g" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .35 -.16" result="speck"/>
+    <feComposite in="speck" in2="d" operator="in" result="speckin"/>
+    <feMerge><feMergeNode in="d"/><feMergeNode in="speckin"/></feMerge>
+  </filter>
+</defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="wordmark" href="#/"><img src="logo.svg" alt="unfiltered, home" width="190" height="30"></a>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="home">Check a product</a>
+    <a href="#/findings" data-nav="findings">Findings</a>
+    <a href="#/topics" data-nav="topics">Topics</a>
+    <a href="#/map" data-nav="map">Brand map</a>
+    <a href="#/method" data-nav="method">How it works</a>
+    <a href="#/bag" data-nav="compare" class="bag-link"><svg class="pouch" viewBox="0 0 40 34" aria-hidden="true"><path d="M6 12 Q20 4 34 12 L31 30 Q20 34 9 30 Z" fill="#E36888"/><path d="M6 12 Q20 4 34 12" fill="none" stroke="#B94374" stroke-width="2"/><path d="M14 9 Q20 -1 26 9" fill="none" stroke="#B94374" stroke-width="2.2"/><circle cx="20" cy="13" r="2.2" fill="#F2D88F"/><path d="M11 17 Q20 22 29 17" fill="none" stroke="#fff" stroke-width="1.6" opacity=".55"/></svg>My bag <span id="cmp-count"></span></a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <div class="state" role="status"><img class="wobble" src="logo.svg" alt="" width="320" height="50"><p>reading the comments…</p></div>
+</main>
+<footer class="foot">
+  <p>Designed and built by Gayatri Bedekar. Built from public YouTube comments through the YouTube Data API. Not affiliated with any brand, and not shopping advice.</p>
+  <p id="updated"></p>
+</footer>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
