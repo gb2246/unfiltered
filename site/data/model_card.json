@@ -1,5 +1,127 @@
 {
  "cards": {
+  "test": {
+   "split": "test",
+   "n": 97,
+   "model": "RoBERTa Twitter (English)",
+   "classes": [
+    "Positive",
+    "Mixed",
+    "Neutral",
+    "Negative"
+   ],
+   "matrix": [
+    [
+     31,
+     0,
+     6,
+     2
+    ],
+    [
+     4,
+     0,
+     11,
+     7
+    ],
+    [
+     0,
+     0,
+     19,
+     0
+    ],
+    [
+     2,
+     1,
+     6,
+     8
+    ]
+   ],
+   "accuracy": 59.8,
+   "ci": [
+    50.5,
+    69.1
+   ],
+   "baseline_accuracy": 56.7,
+   "baseline_ci": [
+    46.4,
+    67.0
+   ],
+   "accuracy_3class": 71.1,
+   "per_class": [
+    {
+     "label": "Positive",
+     "support": 39,
+     "precision": 84,
+     "recall": 79,
+     "f1": 82
+    },
+    {
+     "label": "Mixed",
+     "support": 22,
+     "precision": 0,
+     "recall": 0,
+     "f1": 0
+    },
+    {
+     "label": "Neutral",
+     "support": 19,
+     "precision": 45,
+     "recall": 100,
+     "f1": 62
+    },
+    {
+     "label": "Negative",
+     "support": 17,
+     "precision": 47,
+     "recall": 47,
+     "f1": 47
+    }
+   ],
+   "by_language": [
+    {
+     "group": "English",
+     "n": 77,
+     "model": 63.6,
+     "ci": [
+      51.9,
+      74.0
+     ],
+     "baseline": 58.4
+    },
+    {
+     "group": "Hinglish",
+     "n": 20,
+     "model": 45.0,
+     "ci": [
+      25.0,
+      65.0
+     ],
+     "baseline": 50.0
+    }
+   ],
+   "examples": [
+    {
+     "text": "The one shade that matches you the best is a tad too warm, it's not a true neutral shade...",
+     "human": "Mixed",
+     "model": "Neutral"
+    },
+    {
+     "text": "I'd love to use cheaper products but it's SO HARD for me to find foundation that's my shade because im SO PALE",
+     "human": "Mixed",
+     "model": "Negative"
+    },
+    {
+     "text": "Selena has lupus. Which makes it harder to grip onto anything since your hands will shake a lot. Shapes like that can help anyone with mobility issues.",
+     "human": "Positive",
+     "model": "Neutral"
+    },
+    {
+     "text": "Mujhe laga aise affairs sirf mere school me hoye the 😂😂😂",
+     "human": "Negative",
+     "model": "Neutral"
+    }
+   ]
+  },
   "dev": {
    "split": "dev",
    "n": 52,
