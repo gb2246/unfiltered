@@ -1,0 +1,179 @@
+{
+ "months": [
+  {
+   "month": "2024-01",
+   "comments": 179,
+   "hype": 86.5
+  },
+  {
+   "month": "2024-02",
+   "comments": 44,
+   "hype": 92.6
+  },
+  {
+   "month": "2024-06",
+   "comments": 258,
+   "hype": 76.0
+  },
+  {
+   "month": "2024-07",
+   "comments": 299,
+   "hype": 74.9
+  },
+  {
+   "month": "2024-08",
+   "comments": 143,
+   "hype": 77.3
+  },
+  {
+   "month": "2024-09",
+   "comments": 63,
+   "hype": 70.0
+  },
+  {
+   "month": "2024-10",
+   "comments": 30,
+   "hype": 90.5
+  },
+  {
+   "month": "2024-11",
+   "comments": 47,
+   "hype": 88.6
+  },
+  {
+   "month": "2024-12",
+   "comments": 219,
+   "hype": 88.5
+  },
+  {
+   "month": "2025-01",
+   "comments": 68,
+   "hype": 88.9
+  },
+  {
+   "month": "2025-02",
+   "comments": 138,
+   "hype": 74.7
+  },
+  {
+   "month": "2025-03",
+   "comments": 61,
+   "hype": 87.5
+  },
+  {
+   "month": "2025-04",
+   "comments": 35,
+   "hype": 76.2
+  },
+  {
+   "month": "2025-05",
+   "comments": 159,
+   "hype": 87.0
+  },
+  {
+   "month": "2025-06",
+   "comments": 187,
+   "hype": 85.6
+  },
+  {
+   "month": "2025-07",
+   "comments": 49,
+   "hype": 83.3
+  },
+  {
+   "month": "2025-08",
+   "comments": 90,
+   "hype": 88.6
+  },
+  {
+   "month": "2025-09",
+   "comments": 219,
+   "hype": 76.2
+  },
+  {
+   "month": "2025-10",
+   "comments": 143,
+   "hype": 81.9
+  },
+  {
+   "month": "2025-11",
+   "comments": 258,
+   "hype": 80.4
+  },
+  {
+   "month": "2025-12",
+   "comments": 265,
+   "hype": 83.1
+  },
+  {
+   "month": "2026-01",
+   "comments": 126,
+   "hype": 72.5
+  },
+  {
+   "month": "2026-02",
+   "comments": 152,
+   "hype": 61.2
+  },
+  {
+   "month": "2026-03",
+   "comments": 186,
+   "hype": 69.6
+  },
+  {
+   "month": "2026-04",
+   "comments": 679,
+   "hype": 64.2
+  },
+  {
+   "month": "2026-05",
+   "comments": 288,
+   "hype": 74.6
+  },
+  {
+   "month": "2026-06",
+   "comments": 563,
+   "hype": 72.8
+  },
+  {
+   "month": "2026-07",
+   "comments": 403,
+   "hype": 80.3
+  },
+  {
+   "month": "2026-08",
+   "comments": 243,
+   "hype": 70.1
+  },
+  {
+   "month": "2026-09",
+   "comments": 439,
+   "hype": 78.5
+  },
+  {
+   "month": "2026-10",
+   "comments": 176,
+   "hype": 73.4
+  },
+  {
+   "month": "2026-11",
+   "comments": 386,
+   "hype": 74.8
+  },
+  {
+   "month": "2026-12",
+   "comments": 342,
+   "hype": 58.1
+  }
+ ],
+ "events": [
+  {
+   "date": "2025-05-28",
+   "label": "e.l.f. Beauty agrees to buy Rhode"
+  },
+  {
+   "date": "2025-09-01",
+   "label": "Rhode launches at Sephora (Sept 2025)"
+  }
+ ]
+}

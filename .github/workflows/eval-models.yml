@@ -6,6 +6,7 @@ on:
     paths:
       - "eval/**"
       - "src/label.py"
+      - "src/sentiment_model.py"
 
 jobs:
   evaluate:

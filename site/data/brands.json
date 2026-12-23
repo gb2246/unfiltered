@@ -1,0 +1,2539 @@
+[
+ {
+  "name": "Rhode",
+  "kind": "brand",
+  "comments": 6978,
+  "videos": 89,
+  "low_data": false,
+  "hype": 75.6,
+  "hype_ci": [
+   69.9,
+   80.2
+  ],
+  "sentiment_pct": {
+   "Positive": 53.7,
+   "Mixed": 7.8,
+   "Neutral": 29.0,
+   "Negative": 9.5
+  },
+  "questions_pct": 15.4,
+  "aspects": [
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 12.5,
+    "mentions": 873,
+    "positive_pct": 76.1,
+    "negative_pct": 5.4
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 11.7,
+    "mentions": 817,
+    "positive_pct": 59.4,
+    "negative_pct": 7.0
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 7.1,
+    "mentions": 492,
+    "positive_pct": 53.9,
+    "negative_pct": 12.4
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 6.3,
+    "mentions": 437,
+    "positive_pct": 46.7,
+    "negative_pct": 26.8
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 5.0,
+    "mentions": 347,
+    "positive_pct": 52.7,
+    "negative_pct": 18.4
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 4.8,
+    "mentions": 336,
+    "positive_pct": 52.7,
+    "negative_pct": 13.1
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 4.8,
+    "mentions": 334,
+    "positive_pct": 58.7,
+    "negative_pct": 12.6
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 3.4,
+    "mentions": 234,
+    "positive_pct": 58.1,
+    "negative_pct": 7.7
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 2.2,
+    "mentions": 154,
+    "positive_pct": 53.9,
+    "negative_pct": 9.7
+   }
+  ],
+  "loves": [
+   {
+    "text": "\"savdhan rahe moisturised rahe\" a true skincare guru.",
+    "likes": 10190
+   },
+   {
+    "text": "I personally think these blushes would be 10x better if the packaging was different. I don’t even think they’re refillable",
+    "likes": 5892
+   },
+   {
+    "text": "Boroline ne agar ese packaging me apni cream ya balm nikhaale na, ye sareh brands tabaah ho jayengi 😂 East or West, boroline is the best! ❤",
+    "likes": 4368
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Evn if its fake I'd never cut it n waste the product.. dude i spent my hard earned money on that 🤷🏻‍♀️",
+    "likes": 5148
+   },
+   {
+    "text": "Bad formula, bad ingredients, bad packaging and bad price. Just one word: scam.",
+    "likes": 2559
+   },
+   {
+    "text": "20$ for a lip tint is insane, idc if jesus christ made them himself it’s not worth it",
+    "likes": 967
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Laneige",
+    "mentions": 4
+   },
+   {
+    "brand": "Essence",
+    "mentions": 4
+   },
+   {
+    "brand": "Summer Fridays",
+    "mentions": 3
+   },
+   {
+    "brand": "e.l.f.",
+    "mentions": 3
+   },
+   {
+    "brand": "Mars",
+    "mentions": 2
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 81.3,
+    "comments": 758
+   },
+   "Organic": {
+    "hype": 74.9,
+    "comments": 6220
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "e.l.f.",
+  "kind": "brand",
+  "comments": 5757,
+  "videos": 46,
+  "low_data": false,
+  "hype": 77.9,
+  "hype_ci": [
+   73.8,
+   81.7
+  ],
+  "sentiment_pct": {
+   "Positive": 56.4,
+   "Mixed": 6.8,
+   "Neutral": 27.6,
+   "Negative": 9.2
+  },
+  "questions_pct": 16.5,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 11.2,
+    "mentions": 644,
+    "positive_pct": 50.9,
+    "negative_pct": 6.2
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 10.6,
+    "mentions": 608,
+    "positive_pct": 86.2,
+    "negative_pct": 2.5
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 8.5,
+    "mentions": 491,
+    "positive_pct": 58.7,
+    "negative_pct": 6.9
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 7.6,
+    "mentions": 437,
+    "positive_pct": 63.8,
+    "negative_pct": 10.1
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 7.4,
+    "mentions": 426,
+    "positive_pct": 55.4,
+    "negative_pct": 12.7
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 6.3,
+    "mentions": 364,
+    "positive_pct": 57.1,
+    "negative_pct": 16.2
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 4.0,
+    "mentions": 229,
+    "positive_pct": 58.1,
+    "negative_pct": 8.7
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 4.0,
+    "mentions": 230,
+    "positive_pct": 53.9,
+    "negative_pct": 13.5
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 2.9,
+    "mentions": 166,
+    "positive_pct": 71.7,
+    "negative_pct": 7.8
+   }
+  ],
+  "loves": [
+   {
+    "text": "Elf looks a tiny bit more pigmented/darker but I think I actually prefer that side anyways 🥰💖",
+    "likes": 19174
+   },
+   {
+    "text": "\"DONT WALK, RUN!!\" Nah, i will stay in my couch edit: 12 k likes???? TYSM REALLY GUYSSSS",
+    "likes": 13010
+   },
+   {
+    "text": "“Like omg this is so pigmented I’m obsessed “ *proceeds to never wear it again *(thx for thé likes ♥️♥️)",
+    "likes": 5674
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Dupes are for people who don't have the money to splurge on makeup but still want the similar product. Influencer's need to realise not everyone gets product PR and in this economy people are struggling.",
+    "likes": 487
+   },
+   {
+    "text": "The elf one is too pigmented which sounds crazy but it’s very hard to work with tbh",
+    "likes": 272
+   },
+   {
+    "text": "I can understand brands getting pissed that their products are getting duped all the time but also likeeeee some of us can’t afford $30+ for one product!! Here for the accessibility 🙌",
+    "likes": 245
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "e.l.f.",
+    "mentions": 223
+   },
+   {
+    "brand": "Charlotte Tilbury",
+    "mentions": 29
+   },
+   {
+    "brand": "Essence",
+    "mentions": 14
+   },
+   {
+    "brand": "Rare Beauty",
+    "mentions": 13
+   },
+   {
+    "brand": "Dior",
+    "mentions": 11
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 81.7,
+    "comments": 1634
+   },
+   "Organic": {
+    "hype": 76.4,
+    "comments": 4123
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Rare Beauty",
+  "kind": "brand",
+  "comments": 3620,
+  "videos": 48,
+  "low_data": false,
+  "hype": 82.4,
+  "hype_ci": [
+   78.1,
+   86.2
+  ],
+  "sentiment_pct": {
+   "Positive": 61.2,
+   "Mixed": 6.5,
+   "Neutral": 25.7,
+   "Negative": 6.5
+  },
+  "questions_pct": 15.4,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 23.3,
+    "mentions": 842,
+    "positive_pct": 57.4,
+    "negative_pct": 6.9
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 12.4,
+    "mentions": 450,
+    "positive_pct": 82.2,
+    "negative_pct": 2.9
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 5.1,
+    "mentions": 186,
+    "positive_pct": 64.0,
+    "negative_pct": 8.1
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 4.9,
+    "mentions": 176,
+    "positive_pct": 58.5,
+    "negative_pct": 8.5
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 3.7,
+    "mentions": 133,
+    "positive_pct": 55.6,
+    "negative_pct": 5.3
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 3.3,
+    "mentions": 121,
+    "positive_pct": 62.8,
+    "negative_pct": 6.6
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 2.8,
+    "mentions": 102,
+    "positive_pct": 68.6,
+    "negative_pct": 6.9
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 2.3,
+    "mentions": 83,
+    "positive_pct": 55.4,
+    "negative_pct": 10.8
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 1.8,
+    "mentions": 66,
+    "positive_pct": 57.6,
+    "negative_pct": 4.5
+   }
+  ],
+  "loves": [
+   {
+    "text": "Girl, those are not your shades. The Rare beauty one is too orange on you while the Fenty one is too ashy.",
+    "likes": 4068
+   },
+   {
+    "text": "Literally every shade looked perfect on you",
+    "likes": 3288
+   },
+   {
+    "text": "Love those new blush colors!😭😍🤩",
+    "likes": 474
+   }
+  ],
+  "complaints": [
+   {
+    "text": "SISTER GIRL, the foundation color is painful! No bueno!",
+    "likes": 1057
+   },
+   {
+    "text": "Girl you chose all the wrong shades 😭",
+    "likes": 940
+   },
+   {
+    "text": "I hate the smell I swear it just smells of chemicals 😭",
+    "likes": 147
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Fenty",
+    "mentions": 7
+   },
+   {
+    "brand": "e.l.f.",
+    "mentions": 4
+   },
+   {
+    "brand": "Huda",
+    "mentions": 1
+   },
+   {
+    "brand": "Dior",
+    "mentions": 1
+   },
+   {
+    "brand": "Mac",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 88.6,
+    "comments": 396
+   },
+   "Organic": {
+    "hype": 81.6,
+    "comments": 3224
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Fenty Beauty",
+  "kind": "brand",
+  "comments": 2777,
+  "videos": 48,
+  "low_data": false,
+  "hype": 84.3,
+  "hype_ci": [
+   78.9,
+   88.2
+  ],
+  "sentiment_pct": {
+   "Positive": 61.5,
+   "Mixed": 4.9,
+   "Neutral": 27.0,
+   "Negative": 6.6
+  },
+  "questions_pct": 16.2,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 19.0,
+    "mentions": 528,
+    "positive_pct": 54.5,
+    "negative_pct": 8.7
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 16.3,
+    "mentions": 453,
+    "positive_pct": 86.8,
+    "negative_pct": 1.3
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 4.4,
+    "mentions": 121,
+    "positive_pct": 58.7,
+    "negative_pct": 9.1
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 4.2,
+    "mentions": 117,
+    "positive_pct": 52.1,
+    "negative_pct": 12.8
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 4.2,
+    "mentions": 118,
+    "positive_pct": 67.8,
+    "negative_pct": 6.8
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 2.1,
+    "mentions": 58,
+    "positive_pct": 58.6,
+    "negative_pct": 17.2
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 1.8,
+    "mentions": 49,
+    "positive_pct": 79.6,
+    "negative_pct": 14.3
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 1.4,
+    "mentions": 40,
+    "positive_pct": 45.0,
+    "negative_pct": 12.5
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 1.2,
+    "mentions": 33,
+    "positive_pct": 60.6,
+    "negative_pct": 0.0
+   }
+  ],
+  "loves": [
+   {
+    "text": "Brown is so your colour . I need a series of you trying browns with different undertones please",
+    "likes": 5207
+   },
+   {
+    "text": "That pink shade looked fan-tastic with the brown liner! ❤❤❤",
+    "likes": 2090
+   },
+   {
+    "text": "Glow in the dark white here and I LOVE Fussy. I also have the purple one but I can only pull it off with a good pink lip liner. I LOVE THEM!!!",
+    "likes": 766
+   }
+  ],
+  "complaints": [
+   {
+    "text": "It looked grey when you applied it to me. Such a disappointment that the shade jumps are so stark 😢",
+    "likes": 1060
+   },
+   {
+    "text": "I just don't understand why makeup brands keep changing stuff NOBODY asked them to change!! 😭😭😭😭 ETA: I think that 406N is a really good shade match, but it is a bit warm.",
+    "likes": 31
+   },
+   {
+    "text": "Simply because u used lighter shade on left and darker on the other to insult fenty..",
+    "likes": 28
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "L'Oréal",
+    "mentions": 1
+   },
+   {
+    "brand": "Rare Beauty",
+    "mentions": 1
+   },
+   {
+    "brand": "Dior",
+    "mentions": 1
+   },
+   {
+    "brand": "Makeup Revolution",
+    "mentions": 1
+   },
+   {
+    "brand": "Revolution",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 87.9,
+    "comments": 486
+   },
+   "Organic": {
+    "hype": 83.4,
+    "comments": 2291
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Huda Beauty",
+  "kind": "brand",
+  "comments": 2702,
+  "videos": 49,
+  "low_data": false,
+  "hype": 77.9,
+  "hype_ci": [
+   72.0,
+   83.4
+  ],
+  "sentiment_pct": {
+   "Positive": 55.9,
+   "Mixed": 7.3,
+   "Neutral": 28.2,
+   "Negative": 8.5
+  },
+  "questions_pct": 17.4,
+  "aspects": [
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 16.7,
+    "mentions": 451,
+    "positive_pct": 74.1,
+    "negative_pct": 6.9
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 15.7,
+    "mentions": 424,
+    "positive_pct": 58.5,
+    "negative_pct": 5.0
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 7.5,
+    "mentions": 203,
+    "positive_pct": 49.8,
+    "negative_pct": 9.4
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 5.0,
+    "mentions": 136,
+    "positive_pct": 49.3,
+    "negative_pct": 20.6
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 4.4,
+    "mentions": 119,
+    "positive_pct": 60.5,
+    "negative_pct": 15.1
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 4.0,
+    "mentions": 108,
+    "positive_pct": 59.3,
+    "negative_pct": 11.1
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 3.1,
+    "mentions": 84,
+    "positive_pct": 50.0,
+    "negative_pct": 15.5
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 3.0,
+    "mentions": 82,
+    "positive_pct": 70.7,
+    "negative_pct": 4.9
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 2.3,
+    "mentions": 61,
+    "positive_pct": 59.0,
+    "negative_pct": 9.8
+   }
+  ],
+  "loves": [
+   {
+    "text": "“before the money” is both accurate and comedic gold I can’t",
+    "likes": 90308
+   },
+   {
+    "text": "Loved the eyebrow lift after the transfer test haha❤",
+    "likes": 1844
+   },
+   {
+    "text": "“moisturized” was so funny 😂",
+    "likes": 1089
+   }
+  ],
+  "complaints": [
+   {
+    "text": "HELP I THOUGHT THE MAYBELLINE LEAKED WATER OR SOMETHING BUT THEN REALIZED IT WAS SUPPOSED TO BE TEARS 😭😭😭",
+    "likes": 2800
+   },
+   {
+    "text": "$40 for a pressed powder that doesn't include the puff applicator is ridiculous.",
+    "likes": 776
+   },
+   {
+    "text": "The lid gets loose and always gets wasted in your handbags so yes its a big NO",
+    "likes": 102
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Fenty",
+    "mentions": 2
+   },
+   {
+    "brand": "Mac",
+    "mentions": 1
+   },
+   {
+    "brand": "Plum",
+    "mentions": 1
+   },
+   {
+    "brand": "e.l.f.",
+    "mentions": 1
+   },
+   {
+    "brand": "Mars",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 75.5,
+    "comments": 325
+   },
+   "Organic": {
+    "hype": 78.3,
+    "comments": 2377
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Minimalist",
+  "kind": "brand",
+  "comments": 2284,
+  "videos": 24,
+  "low_data": false,
+  "hype": 76.9,
+  "hype_ci": [
+   70.6,
+   81.6
+  ],
+  "sentiment_pct": {
+   "Positive": 40.0,
+   "Mixed": 4.3,
+   "Neutral": 48.0,
+   "Negative": 7.7
+  },
+  "questions_pct": 33.4,
+  "aspects": [
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 29.8,
+    "mentions": 681,
+    "positive_pct": 37.9,
+    "negative_pct": 10.3
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 10.8,
+    "mentions": 247,
+    "positive_pct": 40.1,
+    "negative_pct": 10.9
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 5.6,
+    "mentions": 127,
+    "positive_pct": 42.5,
+    "negative_pct": 6.3
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 5.4,
+    "mentions": 124,
+    "positive_pct": 50.0,
+    "negative_pct": 7.3
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 4.9,
+    "mentions": 113,
+    "positive_pct": 73.5,
+    "negative_pct": 8.0
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 3.9,
+    "mentions": 90,
+    "positive_pct": 73.3,
+    "negative_pct": 10.0
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 3.2,
+    "mentions": 72,
+    "positive_pct": 45.8,
+    "negative_pct": 15.3
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 2.4,
+    "mentions": 55,
+    "positive_pct": 60.0,
+    "negative_pct": 7.3
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 1.5,
+    "mentions": 35,
+    "positive_pct": 62.9,
+    "negative_pct": 0.0
+   }
+  ],
+  "loves": [
+   {
+    "text": "I m currently using this one, I have oily skin.. This sunscreen stings my face, and makes my skin really oily for some reason.. I love the brand Minimalist but their sunscreens never suit my skin.",
+    "likes": 421
+   },
+   {
+    "text": "18:36 the 0.3% retinol, is best for brown skin which is so prone to hyperpigmentation and also for sensitive skin",
+    "likes": 405
+   },
+   {
+    "text": "I don't think minimalist one worked for my acne marks... plum one is nice and actually works for oily acne prone skin",
+    "likes": 279
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Noooooo don't hype this up, you're gonna make the price skyrocket in my country 😭😭",
+    "likes": 6685
+   },
+   {
+    "text": "If you have oily skin avoid it , it gave me serious breakouts",
+    "likes": 122
+   },
+   {
+    "text": "If you have oily skin or acne prone just avoid it bcz it causes breakouts",
+    "likes": 16
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "The Ordinary",
+    "mentions": 8
+   },
+   {
+    "brand": "Lakme",
+    "mentions": 1
+   },
+   {
+    "brand": "Cerave",
+    "mentions": 1
+   },
+   {
+    "brand": "Dot And Key",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 78.9,
+    "comments": 746
+   },
+   "Organic": {
+    "hype": 75.7,
+    "comments": 1538
+   }
+  },
+  "market": "India"
+ },
+ {
+  "name": "Nykaa",
+  "kind": "brand",
+  "comments": 1795,
+  "videos": 25,
+  "low_data": false,
+  "hype": 80.6,
+  "hype_ci": [
+   71.6,
+   85.9
+  ],
+  "sentiment_pct": {
+   "Positive": 54.8,
+   "Mixed": 6.6,
+   "Neutral": 32.0,
+   "Negative": 6.6
+  },
+  "questions_pct": 19.9,
+  "aspects": [
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 9.1,
+    "mentions": 164,
+    "positive_pct": 89.0,
+    "negative_pct": 3.7
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 7.4,
+    "mentions": 133,
+    "positive_pct": 42.9,
+    "negative_pct": 7.5
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 6.5,
+    "mentions": 117,
+    "positive_pct": 46.2,
+    "negative_pct": 7.7
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 5.0,
+    "mentions": 89,
+    "positive_pct": 47.2,
+    "negative_pct": 10.1
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 4.5,
+    "mentions": 80,
+    "positive_pct": 71.2,
+    "negative_pct": 13.8
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 2.3,
+    "mentions": 41,
+    "positive_pct": 46.3,
+    "negative_pct": 12.2
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 2.3,
+    "mentions": 41,
+    "positive_pct": 41.5,
+    "negative_pct": 9.8
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 2.1,
+    "mentions": 38,
+    "positive_pct": 28.9,
+    "negative_pct": 10.5
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 0.7,
+    "mentions": 12,
+    "positive_pct": 50.0,
+    "negative_pct": 0.0
+   }
+  ],
+  "loves": [
+   {
+    "text": "\"Its transpaaaarentt\" 😂😂😂 No pigment i guess 😏",
+    "likes": 595
+   },
+   {
+    "text": "The glow on her face>>>✨️😍💛",
+    "likes": 347
+   },
+   {
+    "text": "\"Aur main paise aise fukti hu jaise ped 🌲 pe ugte hain\" And \"her sisters face\" was just 🤌🏻 ✨ 😭😂♥️",
+    "likes": 225
+   }
+  ],
+  "complaints": [
+   {
+    "text": "You said hatho se moisturizer lagane se chipchipa feel hota hai and now you are into spray then why clinique moisture surge and sohrai....",
+    "likes": 77
+   },
+   {
+    "text": "Expensive shit! No pigmented i guess",
+    "likes": 30
+   },
+   {
+    "text": "Perfume collections plzz😢",
+    "likes": 18
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Dot And Key",
+    "mentions": 1
+   },
+   {
+    "brand": "Swiss Beauty",
+    "mentions": 1
+   },
+   {
+    "brand": "Minimalist",
+    "mentions": 1
+   },
+   {
+    "brand": "Essence",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 78.7,
+    "comments": 81
+   },
+   "Organic": {
+    "hype": 80.7,
+    "comments": 1714
+   }
+  },
+  "market": "India"
+ },
+ {
+  "name": "Summer Fridays",
+  "kind": "brand",
+  "comments": 1748,
+  "videos": 23,
+  "low_data": false,
+  "hype": 82.1,
+  "hype_ci": [
+   74.5,
+   87.9
+  ],
+  "sentiment_pct": {
+   "Positive": 52.8,
+   "Mixed": 5.5,
+   "Neutral": 35.7,
+   "Negative": 6.0
+  },
+  "questions_pct": 11.1,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 20.0,
+    "mentions": 349,
+    "positive_pct": 65.0,
+    "negative_pct": 3.2
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 8.6,
+    "mentions": 150,
+    "positive_pct": 90.7,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 5.8,
+    "mentions": 101,
+    "positive_pct": 66.3,
+    "negative_pct": 4.0
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 3.7,
+    "mentions": 64,
+    "positive_pct": 46.9,
+    "negative_pct": 15.6
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 3.1,
+    "mentions": 55,
+    "positive_pct": 54.5,
+    "negative_pct": 10.9
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 2.2,
+    "mentions": 38,
+    "positive_pct": 50.0,
+    "negative_pct": 10.5
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 2.2,
+    "mentions": 39,
+    "positive_pct": 43.6,
+    "negative_pct": 33.3
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 2.1,
+    "mentions": 36,
+    "positive_pct": 58.3,
+    "negative_pct": 19.4
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 1.0,
+    "mentions": 17,
+    "positive_pct": 58.8,
+    "negative_pct": 11.8
+   }
+  ],
+  "loves": [
+   {
+    "text": "I love the EADEM ones! I recently got Château Rose and I am in love with it, thanks to your recommendation! She lasts so long at work!",
+    "likes": 615
+   },
+   {
+    "text": "for anyone wondering about the lip balm on her desk, that one is cherry and the one she’s holding is pink guava, which is slighter pinker and lighter edit: tysmmm for the likes ❤️",
+    "likes": 451
+   },
+   {
+    "text": "Guys try pink guava its like pink sugar but with a bit more pigment and its sooo pretty i love it.",
+    "likes": 371
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Honestly I hated Summer Fridays. It never hydrated me and made my lips crusty. It does have a lot of pigment though!",
+    "likes": 401
+   },
+   {
+    "text": "ordered it right away! edit: it iss sooo good the applicator, the fragrance, the way it feels and tastess! omg, steal edit: the applicator sort of broke coz it’s silicon, maybe i put a lot of pressure dk.",
+    "likes": 117
+   },
+   {
+    "text": "Omg they look like freaking markers but ones that last longgggg😭😭😭😭😭",
+    "likes": 12
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Huda",
+    "mentions": 3
+   },
+   {
+    "brand": "Laneige",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Organic": {
+    "hype": 82.1,
+    "comments": 1744
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Laneige",
+  "kind": "brand",
+  "comments": 1510,
+  "videos": 23,
+  "low_data": false,
+  "hype": 76.2,
+  "hype_ci": [
+   67.6,
+   82.0
+  ],
+  "sentiment_pct": {
+   "Positive": 49.2,
+   "Mixed": 6.0,
+   "Neutral": 35.4,
+   "Negative": 9.3
+  },
+  "questions_pct": 18.5,
+  "aspects": [
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 11.3,
+    "mentions": 170,
+    "positive_pct": 56.5,
+    "negative_pct": 11.8
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 7.6,
+    "mentions": 115,
+    "positive_pct": 54.8,
+    "negative_pct": 13.0
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 7.4,
+    "mentions": 111,
+    "positive_pct": 50.5,
+    "negative_pct": 8.1
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 6.5,
+    "mentions": 98,
+    "positive_pct": 66.3,
+    "negative_pct": 9.2
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 5.8,
+    "mentions": 88,
+    "positive_pct": 86.4,
+    "negative_pct": 1.1
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 4.4,
+    "mentions": 67,
+    "positive_pct": 67.2,
+    "negative_pct": 11.9
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 4.0,
+    "mentions": 61,
+    "positive_pct": 75.4,
+    "negative_pct": 11.5
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 3.6,
+    "mentions": 55,
+    "positive_pct": 61.8,
+    "negative_pct": 3.6
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 2.6,
+    "mentions": 40,
+    "positive_pct": 70.0,
+    "negative_pct": 2.5
+   }
+  ],
+  "loves": [
+   {
+    "text": "This worked like a charm for my chapped lips and yes they had cuts and bled , but the lip sleeping mask literally fixed them overnight . Highly recommend it, amazing product.",
+    "likes": 1052
+   },
+   {
+    "text": "This is literally god sent for me. Works magic on my lips. I literally apply it everyday over my lipstick. ❤ I do not think its overrated, it’s just a personal preference of texture and skin condition. 🤷🏻‍♀️",
+    "likes": 238
+   },
+   {
+    "text": "Laneige works great for me and doesnt feel sticky buy the small size you wont regret plus it lasts a really long time 👍🏻",
+    "likes": 232
+   }
+  ],
+  "complaints": [
+   {
+    "text": "I actually have a doubt so after using the total mask our lips become pink naturally does they remain same pink after we stop using it?",
+    "likes": 4
+   },
+   {
+    "text": "Where did you buy the lanolips from. I also have painful dry lips with some blisters",
+    "likes": 4
+   },
+   {
+    "text": "Foxtale smells and tastes bad. I bought it 6months ago and still don’t feel like using it.",
+    "likes": 3
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Vaseline",
+    "mentions": 4
+   },
+   {
+    "brand": "Essence",
+    "mentions": 2
+   },
+   {
+    "brand": "Makeup Revolution",
+    "mentions": 1
+   },
+   {
+    "brand": "Revolution",
+    "mentions": 1
+   },
+   {
+    "brand": "Glossier",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 86.7,
+    "comments": 45
+   },
+   "Organic": {
+    "hype": 75.9,
+    "comments": 1465
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Kay Beauty",
+  "kind": "brand",
+  "comments": 1470,
+  "videos": 25,
+  "low_data": false,
+  "hype": 86.7,
+  "hype_ci": [
+   80.2,
+   91.6
+  ],
+  "sentiment_pct": {
+   "Positive": 59.7,
+   "Mixed": 3.8,
+   "Neutral": 31.1,
+   "Negative": 5.4
+  },
+  "questions_pct": 20.2,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 15.9,
+    "mentions": 233,
+    "positive_pct": 37.3,
+    "negative_pct": 3.4
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 11.7,
+    "mentions": 172,
+    "positive_pct": 88.4,
+    "negative_pct": 1.7
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 5.4,
+    "mentions": 80,
+    "positive_pct": 66.2,
+    "negative_pct": 13.8
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 4.4,
+    "mentions": 65,
+    "positive_pct": 58.5,
+    "negative_pct": 9.2
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 4.0,
+    "mentions": 59,
+    "positive_pct": 49.2,
+    "negative_pct": 13.6
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 3.4,
+    "mentions": 50,
+    "positive_pct": 44.0,
+    "negative_pct": 14.0
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 3.3,
+    "mentions": 49,
+    "positive_pct": 59.2,
+    "negative_pct": 10.2
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 1.4,
+    "mentions": 20,
+    "positive_pct": 45.0,
+    "negative_pct": 15.0
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 1.2,
+    "mentions": 18,
+    "positive_pct": 44.4,
+    "negative_pct": 5.6
+   }
+  ],
+  "loves": [
+   {
+    "text": "Kay beauty is more like THE Indian makeup , it is like NARS of India , if it makes sense , Sugar is too and Lakme but Lakme is kinda Tarte of India . Rest like Mars , SB and all are kind of like LA colours and etc .",
+    "likes": 5317
+   },
+   {
+    "text": "This is a bit light for Indian skin honestly determine shade works better in my opinion",
+    "likes": 107
+   },
+   {
+    "text": "Kay beauty blended like a dream with rich pigmentation 😍",
+    "likes": 40
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Oh I have faced this too, despite shaking sometimes the oily thing separates and I hate it",
+    "likes": 72
+   },
+   {
+    "text": "Why don’t you tale the shade name?? 😢😢",
+    "likes": 60
+   },
+   {
+    "text": "Long lasting??survive after meals??I don't like to reapply",
+    "likes": 12
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Mars",
+    "mentions": 2
+   },
+   {
+    "brand": "Maybelline",
+    "mentions": 1
+   },
+   {
+    "brand": "L'Oréal",
+    "mentions": 1
+   },
+   {
+    "brand": "Lakme",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 81.0,
+    "comments": 91
+   },
+   "Organic": {
+    "hype": 86.9,
+    "comments": 1379
+   }
+  },
+  "market": "India"
+ },
+ {
+  "name": "Swiss Beauty",
+  "kind": "brand",
+  "comments": 1448,
+  "videos": 25,
+  "low_data": false,
+  "hype": 84.4,
+  "hype_ci": [
+   76.2,
+   89.0
+  ],
+  "sentiment_pct": {
+   "Positive": 55.7,
+   "Mixed": 4.1,
+   "Neutral": 34.0,
+   "Negative": 6.2
+  },
+  "questions_pct": 17.2,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 11.4,
+    "mentions": 165,
+    "positive_pct": 38.8,
+    "negative_pct": 4.8
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 10.9,
+    "mentions": 158,
+    "positive_pct": 94.3,
+    "negative_pct": 1.3
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 6.1,
+    "mentions": 88,
+    "positive_pct": 29.5,
+    "negative_pct": 9.1
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 5.5,
+    "mentions": 79,
+    "positive_pct": 41.8,
+    "negative_pct": 11.4
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 5.4,
+    "mentions": 78,
+    "positive_pct": 29.5,
+    "negative_pct": 23.1
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 2.3,
+    "mentions": 34,
+    "positive_pct": 32.4,
+    "negative_pct": 11.8
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 1.4,
+    "mentions": 20,
+    "positive_pct": 55.0,
+    "negative_pct": 25.0
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 1.2,
+    "mentions": 18,
+    "positive_pct": 72.2,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 0.6,
+    "mentions": 9,
+    "positive_pct": 44.4,
+    "negative_pct": 22.2
+   }
+  ],
+  "loves": [
+   {
+    "text": "I have very sensitive skin so i usually buy a little high end products for the sake of quality n safety BUT Mars n Swiss are the only two affordable brands which are actually pretty good!! 🤭✨",
+    "likes": 822
+   },
+   {
+    "text": "Swiss beauty, insight and mars... The three go-to brands for affordable good quality products ❤❤",
+    "likes": 355
+   },
+   {
+    "text": "All the dupes are sooo good but the last one was the best",
+    "likes": 144
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Insight cosmetics are literally duping the packaging of every viral product🤣🤣the quality isn’t bad but ofcourse not the best either....",
+    "likes": 1963
+   },
+   {
+    "text": "Itna makeup sirf camera pr shi lgta h real m bhut bura lgta h personal experience specially texture skin pr",
+    "likes": 165
+   },
+   {
+    "text": "Your makeup looking very cakey",
+    "likes": 141
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Mars",
+    "mentions": 3
+   },
+   {
+    "brand": "Insight",
+    "mentions": 1
+   },
+   {
+    "brand": "Kay Beauty",
+    "mentions": 1
+   },
+   {
+    "brand": "Fenty",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 83.8,
+    "comments": 479
+   },
+   "Organic": {
+    "hype": 84.7,
+    "comments": 969
+   }
+  },
+  "market": "India"
+ },
+ {
+  "name": "Glossier",
+  "kind": "brand",
+  "comments": 1359,
+  "videos": 23,
+  "low_data": false,
+  "hype": 81.5,
+  "hype_ci": [
+   77.0,
+   84.7
+  ],
+  "sentiment_pct": {
+   "Positive": 59.0,
+   "Mixed": 5.5,
+   "Neutral": 27.6,
+   "Negative": 7.9
+  },
+  "questions_pct": 19.0,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 14.3,
+    "mentions": 195,
+    "positive_pct": 75.4,
+    "negative_pct": 6.2
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 8.5,
+    "mentions": 115,
+    "positive_pct": 87.8,
+    "negative_pct": 1.7
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 8.3,
+    "mentions": 113,
+    "positive_pct": 57.5,
+    "negative_pct": 13.3
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 4.8,
+    "mentions": 65,
+    "positive_pct": 60.0,
+    "negative_pct": 9.2
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 3.2,
+    "mentions": 43,
+    "positive_pct": 55.8,
+    "negative_pct": 2.3
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 2.5,
+    "mentions": 34,
+    "positive_pct": 50.0,
+    "negative_pct": 14.7
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 2.3,
+    "mentions": 31,
+    "positive_pct": 48.4,
+    "negative_pct": 9.7
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 2.1,
+    "mentions": 29,
+    "positive_pct": 58.6,
+    "negative_pct": 6.9
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 1.3,
+    "mentions": 18,
+    "positive_pct": 55.6,
+    "negative_pct": 16.7
+   }
+  ],
+  "loves": [
+   {
+    "text": "all their shades match their lips so well",
+    "likes": 10396
+   },
+   {
+    "text": "LARA for sure the shade is EYEKONIC ❤",
+    "likes": 6722
+   },
+   {
+    "text": "Companies make so many colors i wish theyd make samplers ,people can buy and if they really love the color they can buy a full size.",
+    "likes": 3046
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Sophia and her glossy lipsss 😩🌹",
+    "likes": 56
+   },
+   {
+    "text": "I wish the blue one was a little more pigmented 😭😭",
+    "likes": 15
+   },
+   {
+    "text": "I can confirm that my newer beam is also NOT the same as the shade swatched here 😭",
+    "likes": 2
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Dot And Key",
+    "mentions": 1
+   },
+   {
+    "brand": "e.l.f.",
+    "mentions": 1
+   },
+   {
+    "brand": "Colourpop",
+    "mentions": 1
+   },
+   {
+    "brand": "Rare Beauty",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 80.0,
+    "comments": 142
+   },
+   "Organic": {
+    "hype": 81.7,
+    "comments": 1217
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Dior",
+  "kind": "brand",
+  "comments": 1055,
+  "videos": 20,
+  "low_data": false,
+  "hype": 84.2,
+  "hype_ci": [
+   78.3,
+   87.6
+  ],
+  "sentiment_pct": {
+   "Positive": 66.4,
+   "Mixed": 7.5,
+   "Neutral": 21.0,
+   "Negative": 5.0
+  },
+  "questions_pct": 10.6,
+  "aspects": [
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 14.1,
+    "mentions": 149,
+    "positive_pct": 91.3,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 9.6,
+    "mentions": 101,
+    "positive_pct": 61.4,
+    "negative_pct": 5.0
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 5.7,
+    "mentions": 60,
+    "positive_pct": 48.3,
+    "negative_pct": 13.3
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 4.2,
+    "mentions": 44,
+    "positive_pct": 52.3,
+    "negative_pct": 20.5
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 3.6,
+    "mentions": 38,
+    "positive_pct": 63.2,
+    "negative_pct": 10.5
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 2.7,
+    "mentions": 28,
+    "positive_pct": 67.9,
+    "negative_pct": 10.7
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 2.2,
+    "mentions": 23,
+    "positive_pct": 60.9,
+    "negative_pct": 17.4
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 1.3,
+    "mentions": 14,
+    "positive_pct": 78.6,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 0.6,
+    "mentions": 6,
+    "positive_pct": 33.3,
+    "negative_pct": 16.7
+   }
+  ],
+  "loves": [
+   {
+    "text": "The Dior looks better in my opinion, but the elf is still good and more affordable",
+    "likes": 713
+   },
+   {
+    "text": "Wear a matte lipstick and then apply this glittery gloss...will look very good on lips",
+    "likes": 595
+   },
+   {
+    "text": "Her face 😊Her words 😂 never match",
+    "likes": 110
+   }
+  ],
+  "complaints": [
+   {
+    "text": "I prefer Dior it’s just so expensive !!😢",
+    "likes": 26
+   },
+   {
+    "text": "Mahogany is gone 😢😢 which new shade is similar ?",
+    "likes": 3
+   },
+   {
+    "text": "Does the component leak like the old one? I have bought three, and they have all leaked.",
+    "likes": 3
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "e.l.f.",
+    "mentions": 2
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 89.3,
+    "comments": 135
+   },
+   "Organic": {
+    "hype": 83.4,
+    "comments": 920
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Charlotte Tilbury",
+  "kind": "brand",
+  "comments": 983,
+  "videos": 24,
+  "low_data": false,
+  "hype": 81.0,
+  "hype_ci": [
+   75.3,
+   87.2
+  ],
+  "sentiment_pct": {
+   "Positive": 54.3,
+   "Mixed": 6.1,
+   "Neutral": 33.0,
+   "Negative": 6.6
+  },
+  "questions_pct": 20.4,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 28.6,
+    "mentions": 281,
+    "positive_pct": 54.4,
+    "negative_pct": 7.8
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 14.1,
+    "mentions": 139,
+    "positive_pct": 38.8,
+    "negative_pct": 9.4
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 10.9,
+    "mentions": 107,
+    "positive_pct": 53.3,
+    "negative_pct": 7.5
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 9.2,
+    "mentions": 90,
+    "positive_pct": 81.1,
+    "negative_pct": 2.2
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 6.1,
+    "mentions": 60,
+    "positive_pct": 60.0,
+    "negative_pct": 8.3
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 4.0,
+    "mentions": 39,
+    "positive_pct": 33.3,
+    "negative_pct": 7.7
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 3.9,
+    "mentions": 38,
+    "positive_pct": 63.2,
+    "negative_pct": 13.2
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 2.7,
+    "mentions": 27,
+    "positive_pct": 77.8,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 1.3,
+    "mentions": 13,
+    "positive_pct": 69.2,
+    "negative_pct": 0.0
+   }
+  ],
+  "loves": [
+   {
+    "text": "This eye look is serving like a five course meal. Gold is DEF your color ❤",
+    "likes": 2574
+   },
+   {
+    "text": "It looks like the loreal lipstick glides easier and doesn't tug at the lips. It also looks more moisturing, so it doesn't intensify fine lines. 👌🏽💋💄",
+    "likes": 2126
+   },
+   {
+    "text": "I saw a clear difference tho. Like a line through your lips separating the colors.",
+    "likes": 1326
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Make it work is mauve nudish. It looks brown on camera. I ordered that and was disappointed because i thought it was brownish nude",
+    "likes": 14
+   },
+   {
+    "text": "No but it aint dupes. Pretty shades tho, ngl",
+    "likes": 13
+   },
+   {
+    "text": "What brush were you using to blend the blush? That is a really pretty blush but I can’t hack the lipgloss, burns too much and makes my lips peel. 😞",
+    "likes": 3
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "L'Oréal",
+    "mentions": 8
+   },
+   {
+    "brand": "Mac",
+    "mentions": 5
+   },
+   {
+    "brand": "Maybelline",
+    "mentions": 2
+   },
+   {
+    "brand": "e.l.f.",
+    "mentions": 2
+   },
+   {
+    "brand": "Milani",
+    "mentions": 2
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 95.8,
+    "comments": 65
+   },
+   "Organic": {
+    "hype": 79.9,
+    "comments": 918
+   }
+  },
+  "market": "Global"
+ },
+ {
+  "name": "Sugar",
+  "kind": "brand",
+  "comments": 689,
+  "videos": 21,
+  "low_data": false,
+  "hype": 68.9,
+  "hype_ci": [
+   55.2,
+   85.3
+  ],
+  "sentiment_pct": {
+   "Positive": 37.6,
+   "Mixed": 9.0,
+   "Neutral": 45.4,
+   "Negative": 8.0
+  },
+  "questions_pct": 29.0,
+  "aspects": [
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 33.4,
+    "mentions": 230,
+    "positive_pct": 34.8,
+    "negative_pct": 6.5
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 6.8,
+    "mentions": 47,
+    "positive_pct": 21.3,
+    "negative_pct": 4.3
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 4.2,
+    "mentions": 29,
+    "positive_pct": 89.7,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 3.6,
+    "mentions": 25,
+    "positive_pct": 40.0,
+    "negative_pct": 16.0
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 3.5,
+    "mentions": 24,
+    "positive_pct": 33.3,
+    "negative_pct": 4.2
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 3.5,
+    "mentions": 24,
+    "positive_pct": 50.0,
+    "negative_pct": 4.2
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 3.2,
+    "mentions": 22,
+    "positive_pct": 27.3,
+    "negative_pct": 22.7
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 1.9,
+    "mentions": 13,
+    "positive_pct": 61.5,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 1.3,
+    "mentions": 9,
+    "positive_pct": 55.6,
+    "negative_pct": 11.1
+   }
+  ],
+  "loves": [
+   {
+    "text": "As a dusky skin toned girl , definitely a big NO 😂😅",
+    "likes": 1598
+   },
+   {
+    "text": "Change you're packaging and make it asthetic definitely will become trending again .",
+    "likes": 113
+   },
+   {
+    "text": "Try sugar from India they have really good red shades suitable for brown skin that not too bright and not too maroon my fave is plum n roses , I know it says plum but it’s a good red for me",
+    "likes": 65
+   }
+  ],
+  "complaints": [
+   {
+    "text": "I'll definately say no to this shade. 👇",
+    "likes": 1081
+   },
+   {
+    "text": "no point if shade names aren't given",
+    "likes": 94
+   },
+   {
+    "text": "I bought a lipstick of Sugar and it was so dry so dry ... it doesn’t even glide on my lips... worst products ever....",
+    "likes": 6
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Nykaa",
+    "mentions": 2
+   },
+   {
+    "brand": "Insight",
+    "mentions": 2
+   },
+   {
+    "brand": "Mac",
+    "mentions": 2
+   },
+   {
+    "brand": "Plum",
+    "mentions": 1
+   },
+   {
+    "brand": "e.l.f.",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 88.3,
+    "comments": 91
+   },
+   "Organic": {
+    "hype": 65.2,
+    "comments": 598
+   }
+  },
+  "market": "India"
+ },
+ {
+  "name": "Lakme",
+  "kind": "brand",
+  "comments": 548,
+  "videos": 24,
+  "low_data": false,
+  "hype": 84.0,
+  "hype_ci": [
+   63.9,
+   93.5
+  ],
+  "sentiment_pct": {
+   "Positive": 48.0,
+   "Mixed": 1.5,
+   "Neutral": 42.9,
+   "Negative": 7.7
+  },
+  "questions_pct": 18.2,
+  "aspects": [
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 12.8,
+    "mentions": 70,
+    "positive_pct": 24.3,
+    "negative_pct": 12.9
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 8.8,
+    "mentions": 48,
+    "positive_pct": 43.8,
+    "negative_pct": 6.2
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 8.0,
+    "mentions": 44,
+    "positive_pct": 13.6,
+    "negative_pct": 13.6
+   },
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 6.2,
+    "mentions": 34,
+    "positive_pct": 97.1,
+    "negative_pct": 2.9
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 3.1,
+    "mentions": 17,
+    "positive_pct": 11.8,
+    "negative_pct": 11.8
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 1.6,
+    "mentions": 9,
+    "positive_pct": 22.2,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 1.3,
+    "mentions": 7,
+    "positive_pct": 42.9,
+    "negative_pct": 14.3
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 1.1,
+    "mentions": 6,
+    "positive_pct": 83.3,
+    "negative_pct": 16.7
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 0.9,
+    "mentions": 5,
+    "positive_pct": 0.0,
+    "negative_pct": 0.0
+   }
+  ],
+  "loves": [
+   {
+    "text": "I have this, its literally perfect! Like no blend problems, protects from high UV radiation. It can work with any colour (Not to be racist). Especially i love the lakme skincare",
+    "likes": 191
+   },
+   {
+    "text": "Swatched in the order 👇🏻 Cool Ivory Warm Creme Cool Rose Warm Sand Warm Neutral Neutral Nude Neutral Medium Warm Beige",
+    "likes": 11
+   },
+   {
+    "text": "This shade of lipstick really suits you ❤❤",
+    "likes": 10
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Old product was good, but new texture is really worst and thin, not get supermat finished on face",
+    "likes": 18
+   },
+   {
+    "text": "Using this was my biggest mistake...😢😢 My skin becomes super acne prone after using this ..",
+    "likes": 12
+   },
+   {
+    "text": "Summer mai kon sun cream use kare oily skin ke 😢",
+    "likes": 3
+   }
+  ],
+  "dupes": [
+   {
+    "brand": "Maybelline",
+    "mentions": 2
+   },
+   {
+    "brand": "Insight",
+    "mentions": 1
+   },
+   {
+    "brand": "L'Oréal",
+    "mentions": 1
+   }
+  ],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 97.1,
+    "comments": 198
+   },
+   "Organic": {
+    "hype": 67.9,
+    "comments": 350
+   }
+  },
+  "market": "India"
+ },
+ {
+  "name": "Benefit",
+  "kind": "brand",
+  "comments": 240,
+  "videos": 16,
+  "low_data": false,
+  "hype": 70.6,
+  "hype_ci": [
+   67.1,
+   88.5
+  ],
+  "sentiment_pct": {
+   "Positive": 62.9,
+   "Mixed": 17.1,
+   "Neutral": 10.8,
+   "Negative": 9.2
+  },
+  "questions_pct": 12.1,
+  "aspects": [
+   {
+    "key": "creator",
+    "name": "About the creator",
+    "mention_pct": 13.8,
+    "mentions": 33,
+    "positive_pct": 81.8,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "longevity",
+    "name": "Longevity / wear",
+    "mention_pct": 10.8,
+    "mentions": 26,
+    "positive_pct": 65.4,
+    "negative_pct": 11.5
+   },
+   {
+    "key": "texture",
+    "name": "Texture / finish",
+    "mention_pct": 5.4,
+    "mentions": 13,
+    "positive_pct": 61.5,
+    "negative_pct": 7.7
+   },
+   {
+    "key": "skin",
+    "name": "Skin effect",
+    "mention_pct": 4.6,
+    "mentions": 11,
+    "positive_pct": 54.5,
+    "negative_pct": 18.2
+   },
+   {
+    "key": "packaging",
+    "name": "Packaging / scent",
+    "mention_pct": 3.3,
+    "mentions": 8,
+    "positive_pct": 62.5,
+    "negative_pct": 12.5
+   },
+   {
+    "key": "shade",
+    "name": "Shade / colour",
+    "mention_pct": 2.9,
+    "mentions": 7,
+    "positive_pct": 57.1,
+    "negative_pct": 0.0
+   },
+   {
+    "key": "price",
+    "name": "Price / value",
+    "mention_pct": 2.1,
+    "mentions": 5,
+    "positive_pct": 20.0,
+    "negative_pct": 20.0
+   },
+   {
+    "key": "dupe",
+    "name": "Dupes / alternatives",
+    "mention_pct": 2.1,
+    "mentions": 5,
+    "positive_pct": 60.0,
+    "negative_pct": 20.0
+   },
+   {
+    "key": "trust",
+    "name": "Sponsorship / trust",
+    "mention_pct": 1.7,
+    "mentions": 4,
+    "positive_pct": 100.0,
+    "negative_pct": 0.0
+   }
+  ],
+  "loves": [
+   {
+    "text": "All day long, Bad Gal! Hands down the winner! You could see the difference as soon as you started to apply it ❤ x",
+    "likes": 44
+   },
+   {
+    "text": "I like Bad Girl Original. Would like to see how It wears after a few hours on my very wiser skin. Thanks!",
+    "likes": 8
+   },
+   {
+    "text": "I've just found out that there is a waterproof version as well. Please would you also test that one out? I'm 49 and find that waterproof always works best for me. 👁️👁️😊👍",
+    "likes": 5
+   }
+  ],
+  "complaints": [
+   {
+    "text": "Did you load up new bad girl bounce with fluffy bristle side then separate with other side? I believe that is how you apply it and you can do it 2x.",
+    "likes": 0
+   },
+   {
+    "text": "I found Bad Bal Bounce to be very dry in formula and I don’t think it did much of anything for my lashes",
+    "likes": 0
+   },
+   {
+    "text": "Bad girl on your left , the black tube . 🦢",
+    "likes": 0
+   }
+  ],
+  "dupes": [],
+  "sponsored_vs_organic": {
+   "Sponsored": {
+    "hype": 67.8,
+    "comments": 188
+   },
+   "Organic": {
+    "hype": 83.8,
+    "comments": 52
+   }
+  },
+  "market": "Global"
+ }
+]

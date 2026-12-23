@@ -77,7 +77,20 @@ def main():
     preds_all["Lexicon baseline (VADER + rules)"] = [lexicon_sentiment(x)[0] for x in texts]
     timing["Lexicon baseline (VADER + rules)"] = (time.time() - t) / len(texts) * 200
 
-    for name, model_id, note in CANDIDATES:
+    # the same RoBERTa, compressed for speed (int8, shorter inputs): the live check and nightly job use this
+    try:
+        from sentiment_model import SentimentModel
+        fast = SentimentModel(fast=True)
+        if fast.backend != "lexicon":
+            t = time.time()
+            p, probs = fast.predict(texts)
+            name = "RoBERTa fast (int8, 64 tokens)"
+            preds_all[name], timing[name] = p, (time.time() - t) / len(texts) * 200
+            CANDIDATES.append((name, "same model, compressed", "used live"))
+    except Exception as e:
+        print("fast model failed:", e)
+
+    for name, model_id, note in [c for c in CANDIDATES if c[1] != "same model, compressed"]:
         try:
             probs = []
             p, per_200 = run_transformer(model_id, texts, probs)
@@ -91,7 +104,7 @@ def main():
 
     pred_df = pd.DataFrame(preds_all)
     pred_df.to_csv(ROOT / "eval/predictions.csv", index=False)
-    models = ["Lexicon baseline (VADER + rules)"] + [n for n, _, _ in CANDIDATES]
+    models = ["Lexicon baseline (VADER + rules)"] + list(dict.fromkeys(n for n, _, _ in CANDIDATES))
 
     lines = []
     for part, title in (("test", "TEST set (unseen, the honest score)"), ("dev", "Dev set (used to choose the model)")):

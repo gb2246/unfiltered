@@ -1,0 +1,3 @@
+{"test_labels": 97, "dev_labels": 52,
+ "roberta_test_acc_3class": 71, "roberta_test_acc_4class": 60, "roberta_test_ci_4class": [50, 69],
+ "baseline_test_acc_3class": 67, "baseline_test_acc_4class": 57}

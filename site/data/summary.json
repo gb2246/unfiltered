@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-23",
+ "comments": 42269,
+ "videos": 604,
+ "brands": 17,
+ "date_from": "2024-01-04",
+ "date_to": "2026-12-22",
+ "sentiment_model": "lexicon",
+ "model_metrics": {
+  "test_labels": 97,
+  "dev_labels": 52,
+  "roberta_test_acc_3class": 71,
+  "roberta_test_acc_4class": 60,
+  "roberta_test_ci_4class": [
+   50,
+   69
+  ],
+  "baseline_test_acc_3class": 67,
+  "baseline_test_acc_4class": 57
+ },
+ "hype_overall": 79.6
+}

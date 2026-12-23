@@ -25,7 +25,8 @@ import urllib.request
 
 API = "https://www.googleapis.com/youtube/v3/"
 KEY = os.environ.get("YT_API_KEY", "").strip()
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.environ.get("OUT_DIR") or os.path.dirname(os.path.abspath(__file__))
+os.makedirs(HERE, exist_ok=True)
 VIDEOS_CSV = os.path.join(HERE, "videos.csv")
 COMMENTS_CSV = os.path.join(HERE, "comments.csv")
 

@@ -1,0 +1,40 @@
+name: Nightly refresh
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 02:47 India time, every night
+  workflow_dispatch:          # or run it by hand from the Actions tab
+
+permissions:
+  contents: write             # to save the updated site/data files
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Collect, clean, label, aggregate
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          FAST_MODEL: "1"
+        run: python src/run_pipeline.py
+      - name: Save the new results
+        run: |
+          git config user.name "unfiltered-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Nightly refresh $(date -u +%F)"
+          git push
