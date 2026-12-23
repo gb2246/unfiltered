@@ -197,6 +197,7 @@ function home() {
       </form>
       <p class="try">or pick something up off my vanity</p>
     </div>
+    ${[[30, 4, 0], [68, 8, .8], [27, 70, 1.6], [70, 74, .4], [50, 1, 1.2]].map(([l, t, d]) => `<svg class="star" style="left:${l}%;top:${t}%;animation-delay:${d}s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.6L21.5 9l-5.3 4.5L18 21l-6-3.8L6 21l1.8-7.5L2.5 9l6.9-.4z" fill="currentColor"/></svg>`).join("")}
     <div class="items">${popular.map((p, i) => { const v = verdict(p), [x, y, r] = SPOTS[i % SPOTS.length], [c1, c2] = ITEM_COL[i % ITEM_COL.length]; return `
       <a class="item" href="#/p/${enc(p.name)}" style="left:${x}%;top:${y}%;--r:${r}deg">${painted(kindOf(p.name), c1, c2)}
         <span class="tag">${esc(p.name)}<i><span class="dot ${v.key}" style="width:.55rem;height:.55rem;margin-right:.25rem"></span>${v.label}</i></span></a>`; }).join("")}
@@ -215,15 +216,9 @@ function home() {
     <div class="peek" id="peek" hidden></div>
   </section>
 
-  <section class="block">
-    <h2>Lab <em>notes</em></h2>
-    <p class="measure muted">The data science behind every swatch.</p>
-    <div class="lab">
-      ${G ? `<a class="note-card" href="#/map">${miniNet}<small>Graph analysis</small><b>Brand map</b><p>${G.communities.length} brand communities found with Girvan–Newman, plus the bridge brands that connect them.</p></a>` : ""}
-      ${T ? `<a class="note-card" href="#/topics">${miniBars}<small>Topic modelling</small><b>${T.topics.length} topics</b><p>Themes the model found on its own, like dry lips, shade matching and fake products.</p></a>` : ""}
-      <a class="note-card" href="#/findings">${miniLine}<small>Statistics and time series</small><b>Findings</b><p>${sp.spon ? `Sponsored videos get ${pct(sp.spon.hype)} positive comments, organic ${pct(sp.org.hype)}.` : "Sponsored vs organic, India vs global."} Plus Rhode month by month.</p></a>
-      <a class="note-card" href="#/method"><svg viewBox="0 0 200 70" aria-hidden="true">${[0, 1, 2, 3].flatMap((r) => [0, 1, 2, 3].map((c) => `<rect x="${c * 18 + 2}" y="${r * 17 + 2}" width="15" height="15" rx="3" fill="${r === c ? "#6698CC" : "#DFE9F6"}"/>`)).join("")}<text x="90" y="44" font-size="30" fill="#3E6EA3" font-family="DM Serif Display, serif">${pct(MC?.headline?.roberta_test_acc_3class ?? 71)}</text></svg><small>Machine learning</small><b>How accurate?</b><p>RoBERTa checked against ${(MC?.headline?.dev_labels || 52) + (MC?.headline?.test_labels || 97)} comments I labelled by hand.</p></a>
-    </div>
+  <section class="block lab-invite">
+    <div><h2>Curious how it <em>knows?</em></h2><p class="muted">The brand map, the topics it found on its own, sponsored vs organic, and how accurate the model is. All in the lab.</p></div>
+    <a class="btn gel" href="#/lab">Open the lab</a>
   </section>
   </div>`;
   wireRibbon(document.getElementById("wall"), tiles, document.getElementById("peek"));
@@ -456,59 +451,67 @@ function meterRows(items, kind) {
     <li><div class="top-line">${esc(cap(PHRASE[a.key]))}<span>${pct(v)} ${kind === "pos" ? "praise" : "complaints"}</span></div>
     <div class="meter"><i style="width:${v}%;background:${kind === "pos" ? "#E36888" : "#F08C21"}"></i></div></li>`; }).join("")}</ul>`;
 }
+function flipCard(id, tone, title, stat, statLabel, back) {
+  return `<button class="flip ${tone}" type="button" id="${id}" aria-expanded="false">
+    <span class="face front"><small>${title}</small><b>${stat}</b><span>${statLabel}</span><i>Tap to see why</i></span>
+    <span class="face back">${back}</span></button>`;
+}
 function productHTML(c, live = false) {
   const v = verdict(c), { pros, cons } = prosCons(c), so = c.sponsored_vs_organic || {}, s = c.sentiment_pct;
   const inBag = compareList().includes(c.name), canBag = D.all.includes(c);
   const quotes = [...c.loves.map((q) => ({ ...q, k: "pos" })), ...c.complaints.map((q) => ({ ...q, k: "neg" }))];
   const trust = so.Sponsored && so.Organic ? [["Sponsored or gifted videos", so.Sponsored.hype], ["Organic videos", so.Organic.hype]] : null;
-  return `<div class="wrap">
+  const list = (items, kind) => items.length ? `<ul>${items.map((a) => `<li>${esc(cap(PHRASE[a.key]))}<em>${pct(kind === "pos" ? a.positive_pct : a.negative_pct)}</em></li>`).join("")}</ul>` : `<p>${kind === "pos" ? "No feature gets clear praise yet." : "No complaint comes up often."}</p>`;
+  const quoteOf = (k) => (k === "pos" ? c.loves : c.complaints)[0];
+  const dupeList = c.dupes.length ? `<ul>${c.dupes.slice(0, 4).map((d) => `<li>${esc(d.brand)}<em>${d.mentions}×</em></li>`).join("")}</ul><a class="mini-link" data-shop="${esc(c.dupes[0].brand)}" href="https://www.google.com/search?tbm=shop&q=${enc(c.dupes[0].brand + " " + c.name.split(" ").slice(-2).join(" "))}" target="_blank" rel="noopener">Shop ${esc(c.dupes[0].brand)}</a>` : `<p>Nobody suggests an alternative yet.</p>`;
+  return `<div class="wrap one">
   <a class="back" href="#/">Back to my vanity</a>
-  <div class="prod-head">
-    <div>
-      <p class="kicker">${c.kind === "brand" ? "Whole brand" : "Product"}, ${fmt(c.comments)} comments on ${fmt(c.videos)} videos${live ? ", read just now" : ""}</p>
-      <h1>${esc(c.name)}</h1>
-      ${swatch(v)}
-      <p class="why">${esc(summaryLine(c))}</p>
-      <div class="actions-row">
-        ${canBag ? `<button class="btn line" id="cmp-btn" type="button" aria-pressed="${inBag}">${inBag ? "In my bag ♥" : "Add to my bag"}</button>` : ""}
-        <a class="btn gel" href="#quiz">Is it right for me?</a>
-        ${c.dupes.length ? `<a class="btn line" href="#dupes">Find a cheaper dupe</a>` : ""}
-      </div>
-      ${shopLinks(c.name)}
-      ${rangeViz(c, v)}
+  <div class="hero-result">
+    <p class="kicker">${fmt(c.comments)} comments on ${fmt(c.videos)} videos${live ? ", read just now" : ""}</p>
+    <h1>${esc(c.name)}</h1>
+    ${swatch(v)}
+    <p class="why">${esc(summaryLine(c))} <b>${pct(c.hype)} of opinions are positive.</b></p>
+    <div class="actions-row">
+      ${canBag ? `<button class="btn line" id="cmp-btn" type="button" aria-pressed="${inBag}">${inBag ? "In my bag ♥" : "Add to my bag"}</button>` : ""}
+      <a class="btn gel" href="#quiz">Is it right for me?</a>
     </div>
-    <div class="sheet bloom-card"><h3>What people talk about</h3>${bloom(c)}</div>
+    ${shopLinks(c.name)}
   </div>
 
-  <section class="block two">
-    <div class="sheet tint-love"><h2>What people <em>love</em></h2>${meterRows(pros, "pos")}</div>
-    <div class="sheet tint-complain"><h2>What they <em>complain</em> about</h2>${meterRows(cons, "neg")}</div>
-  </section>
+  <div class="flips">
+    ${flipCard("f-love", "love", "What people love", pros[0] ? esc(cap(PHRASE[pros[0].key])) : "Nothing yet", pros[0] ? `${pct(pros[0].positive_pct)} praise` : "", `<small>Loved</small>${list(pros, "pos")}${quoteOf("pos") ? `<q>${esc(quoteOf("pos").text)}</q>` : ""}`)}
+    ${flipCard("f-hate", "complain", "What they complain about", cons[0] ? esc(cap(PHRASE[cons[0].key])) : "Nothing big", cons[0] ? `${pct(cons[0].negative_pct)} complaints` : "no common complaint", `<small>Complaints</small>${list(cons, "neg")}${quoteOf("neg") ? `<q>${esc(quoteOf("neg").text)}</q>` : ""}`)}
+    ${flipCard("f-dupe", "money", "Cheaper dupe", c.dupes[0] ? esc(c.dupes[0].brand) : "None yet", c.dupes[0] ? `suggested ${c.dupes[0].mentions}×` : "", `<small>People suggest</small>${dupeList}`)}
+  </div>
+
   ${canBag || live ? quizHTML(c) : ""}
-  ${timelineFor(c)}
-  <section class="block two" id="dupes">
-    <div class="sheet tint-money"><h2>Cheaper or <em>similar</em></h2><ul class="rows">
-      ${c.dupes.length ? c.dupes.slice(0, 4).map((d) => { const hit = find(d.brand); return `<li><div class="top-line">${hit ? `<a href="#/p/${enc(hit.name)}">${esc(d.brand)}</a>` : esc(d.brand)}<span>${d.mentions} ${d.mentions === 1 ? "mention" : "mentions"} · <a target="_blank" rel="noopener" href="https://www.google.com/search?tbm=shop&q=${enc(d.brand + " " + c.name.split(" ").slice(-2).join(" "))}">shop</a></span></div></li>`; }).join("") : `<li class="empty">Nobody suggests an alternative yet.</li>`}</ul></div>
-    <div class="sheet tint-data"><h2>Trust the <em>hype?</em></h2>
-      ${trust ? `<ul class="rows">${trust.map(([k, x]) => `<li><div class="top-line">${k}<span>${pct(x)} positive</span></div><div class="meter"><i style="width:${x}%;background:#6698CC"></i></div></li>`).join("")}</ul>
-      <p class="muted">${so.Sponsored.hype - so.Organic.hype > 5 ? "Sponsored videos get warmer comments, so trust the organic number more." : so.Organic.hype - so.Sponsored.hype > 5 ? "Organic reviewers are even happier than sponsored ones." : "Sponsored and organic comments agree, which is a good sign."}</p>`
-      : `<p class="muted">Not enough sponsored and organic videos to compare.</p>`}</div>
-  </section>
-  ${topicsFor(c)}
-  <section class="block">
-    <h2>In their <em>own words</em></h2>
-    ${quotes.length ? `<div class="quotes">${quotes.map((q, i) => `<figure class="quote ${q.k}" style="--t:${(rnd(i + 5) * 3 - 1.5).toFixed(1)}deg"><p>${esc(q.text)}</p><small>${q.k === "pos" ? "loved it" : "not a fan"}, ${fmt(q.likes)} likes</small></figure>`).join("")}</div>` : `<p class="muted">No product comments with enough likes to quote yet.</p>`}
-  </section>
-  <section class="block">
-    <h2>How everyone <em>felt</em></h2>
-    <div class="split" role="img" aria-label="${Object.entries(s).map(([k, x]) => `${k} ${pct(x)}`).join(", ")}">
-      ${Object.entries(s).map(([k, x]) => `<span style="width:${x}%;background:${COL[SENT[k]]}"></span>`).join("")}</div>
-    <div class="legend">${Object.entries(s).map(([k, x]) => `<span><i style="background:${COL[SENT[k]]}"></i>${k.toLowerCase()} ${pct(x)}</span>`).join("")}<span>${pct(c.questions_pct)} are questions</span></div>
-  </section>
+
+  <details class="data-drawer" id="drawer">
+    <summary><span>Show me the data</span><small>flower chart, hype over time, topics, trust and real quotes</small></summary>
+    <div class="drawer-body">
+      <div class="two">
+        <div class="sheet bloom-card"><h3>What people talk about</h3>${bloom(c)}</div>
+        <div class="sheet tint-data"><h3>How sure is this?</h3>${rangeViz(c, v)}
+          ${trust ? `<h3 style="margin-top:1.4rem">Can you trust the hype?</h3><ul class="rows">${trust.map(([k, x]) => `<li><div class="top-line">${k}<span>${pct(x)} positive</span></div><div class="meter"><i style="width:${x}%;background:#6698CC"></i></div></li>`).join("")}</ul>
+          <p class="muted small">${so.Sponsored.hype - so.Organic.hype > 5 ? "Sponsored videos get warmer comments, so trust the organic number more." : so.Organic.hype - so.Sponsored.hype > 5 ? "Organic reviewers are even happier than sponsored ones." : "Sponsored and organic comments agree, which is a good sign."}</p>` : ""}
+          <h3 style="margin-top:1.4rem">How everyone felt</h3>
+          <div class="split" role="img" aria-label="${Object.entries(s).map(([k, x]) => `${k} ${pct(x)}`).join(", ")}">${Object.entries(s).map(([k, x]) => `<span style="width:${x}%;background:${COL[SENT[k]]}"></span>`).join("")}</div>
+          <div class="legend">${Object.entries(s).map(([k, x]) => `<span><i style="background:${COL[SENT[k]]}"></i>${k.toLowerCase()} ${pct(x)}</span>`).join("")}</div></div>
+      </div>
+      ${timelineFor(c)}
+      ${topicsFor(c)}
+      ${quotes.length ? `<section class="block"><h2>In their <em>own words</em></h2><div class="quotes">${quotes.map((q, i) => `<figure class="quote ${q.k}" style="--t:${(rnd(i + 5) * 3 - 1.5).toFixed(1)}deg"><p>${esc(q.text)}</p><small>${q.k === "pos" ? "loved it" : "not a fan"}, ${fmt(q.likes)} likes</small></figure>`).join("")}</div></section>` : ""}
+    </div>
+  </details>
   </div>`;
 }
 function wireProduct(c) {
   fitJelly(); wireBloom(c); wireQuiz(c);
+  main.querySelectorAll(".flip").forEach((f) => f.addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
+    const on = f.getAttribute("aria-expanded") !== "true";
+    f.setAttribute("aria-expanded", on); f.classList.toggle("flipped", on);
+  }));
   main.querySelectorAll('a[href^="#quiz"], a[href^="#dupes"]').forEach((a) => a.addEventListener("click", (e) => {
     e.preventDefault(); document.getElementById(a.getAttribute("href").slice(1))?.scrollIntoView({ behavior: "smooth" });
   }));
@@ -785,19 +788,36 @@ async function method() {
   </ul></section></div>`;
 }
 
+
+// ------------------------------------------------------------------ the lab: all the data science, one tab at a time
+const LAB_TABS = [["map", "Brand map"], ["topics", "Topics"], ["findings", "Findings"], ["method", "Accuracy"]];
+async function lab(tab = "map") {
+  if (!LAB_TABS.some(([k]) => k === tab)) tab = "map";
+  await ({ map: mapPage, topics: topicsPage, findings, method })[tab]();
+  setNav("lab");
+  const head = main.querySelector(".page-head");
+  head.insertAdjacentHTML("afterbegin", `<div class="lab-head"><p class="eyebrow">The lab</p>
+    <div class="tabs" role="tablist" aria-label="Lab sections">${LAB_TABS.map(([k, l]) => `<a role="tab" href="#/lab/${k}" aria-selected="${k === tab}" ${k === tab ? 'aria-current="page"' : ""}>${l}</a>`).join("")}</div></div>`);
+  head.querySelectorAll(":scope > .eyebrow").forEach((e) => e.remove());
+}
+
 // ------------------------------------------------------------------ router
 function route() {
   const parts = (location.hash.slice(1) || "/").split("?")[0].split("/").filter(Boolean);
   window.scrollTo(0, 0);
   if (parts[0] === "p" || parts[0] === "card") product(decodeURIComponent(parts.slice(1).join("/")));
   else if (parts[0] === "compare" || parts[0] === "bag") compare();
-  else if (parts[0] === "findings") findings();
-  else if (parts[0] === "topics") topicsPage();
-  else if (parts[0] === "map") mapPage();
-  else if (parts[0] === "method") method();
+  else if (parts[0] === "lab") lab(parts[1]);
+  else if (["findings", "topics", "map", "method"].includes(parts[0])) lab(parts[0]);
   else if (parts.length) { setNav(""); main.innerHTML = errorPage("This page doesn't exist", "The link may be old. Search for a product instead.", false); }
   else home();
   main.focus({ preventScroll: true });
 }
-load().then(() => { window.addEventListener("hashchange", route); route(); })
-  .catch((e) => { console.error(e); main.innerHTML = errorPage("Couldn't load the data", "Refresh the page. If it keeps happening, the nightly update may still be running."); });
+const splash = document.getElementById("splash");
+let seen = false; try { seen = sessionStorage.getItem("unf-splash") === "1"; sessionStorage.setItem("unf-splash", "1"); } catch { /* storage blocked */ }
+const lines = ["opening my vanity…", "reading the comments…", "swatching the shades…", "checking for dupes…"];
+let li = 0; const lineTimer = setInterval(() => { const el = document.getElementById("splash-line"); if (el) el.textContent = lines[++li % lines.length]; }, 650);
+const minWait = new Promise((r) => setTimeout(r, seen ? 500 : 2200));
+const hideSplash = () => { clearInterval(lineTimer); if (splash) { splash.classList.add("open"); setTimeout(() => splash.remove(), 1800); } };
+Promise.all([load(), minWait]).then(() => { window.addEventListener("hashchange", route); route(); hideSplash(); })
+  .catch((e) => { console.error(e); hideSplash(); main.innerHTML = errorPage("Couldn't load the data", "Refresh the page. If it keeps happening, the nightly update may still be running."); });
