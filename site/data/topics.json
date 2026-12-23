@@ -1,78 +1,21 @@
 {
- "method": "TF-IDF + NMF (fallback)",
- "docs": 10161,
+ "method": "BERTopic (multilingual MiniLM + UMAP + HDBSCAN)",
+ "docs": 16716,
  "topics": [
   {
-   "id": 3,
+   "id": 0,
    "words": [
-    "oily skin",
-    "dry skin",
-    "acne"
+    "favorite",
+    "prefer",
+    "halo",
+    "tint"
    ],
-   "label": "oily skin, dry skin, acne",
-   "size": 1078,
-   "share": 10.6,
-   "positive_pct": 76.1,
-   "negative_pct": 15.7,
-   "example": "not all colours suit everybody, the first few were not pigmented enough for deeper skin tones",
-   "top_products": [
-    "Minimalist Skincare",
-    "Lakme 9To5",
-    "Rhode Glazing Milk"
-   ]
-  },
-  {
-   "id": 2,
-   "words": [
-    "lip balm",
-    "gloss",
-    "lip oil"
-   ],
-   "label": "lip balm, gloss, lip oil",
-   "size": 766,
-   "share": 7.5,
-   "positive_pct": 79.0,
-   "negative_pct": 14.3,
-   "example": "Lip oil sticks? So they're tinted lip balms. We keep reinventing the wheel, I swear.",
-   "top_products": [
-    "Laneige Lip Sleeping Mask",
-    "Huda Beauty Lip Contour",
-    "Rhode Peptide Lip Tint"
-   ]
-  },
-  {
-   "id": 1,
-   "words": [
-    "eye makeup",
-    "makeup tutorial",
-    "makeup products"
-   ],
-   "label": "eye makeup, makeup tutorial, makeup products",
-   "size": 674,
-   "share": 6.6,
-   "positive_pct": 85.3,
-   "negative_pct": 8.9,
-   "example": "the makeup industry is just giving different fancy names to the same handful of products & calling it innovative",
-   "top_products": [
-    "Viral Makeup",
-    "Makeup Dupes Vs High End",
-    "Huda Beauty Easy Bake"
-   ]
-  },
-  {
-   "id": 5,
-   "words": [
-    "elf primer",
-    "elf better",
-    "elf products",
-    "glow"
-   ],
-   "label": "elf primer, elf better, elf products",
-   "size": 580,
-   "share": 5.7,
-   "positive_pct": 75.1,
-   "negative_pct": 15.1,
-   "example": "Elf looks a tiny bit more pigmented/darker but I think I actually prefer that side anyways 🥰💖",
+   "label": "favorite, prefer, halo",
+   "size": 904,
+   "share": 5.4,
+   "positive_pct": 82.6,
+   "negative_pct": 15.4,
+   "example": "I am so old that when ELF came out, it was called \"eyes lips face\" lol -- RIP the $1 items, but this brand has been baller since day one!",
    "top_products": [
     "e.l.f. Dupes",
     "e.l.f. Cosmetics",
@@ -82,314 +25,350 @@
   {
    "id": 4,
    "words": [
-    "rare beauty",
-    "fenty",
-    "swiss beauty"
+    "fragrance",
+    "lip color",
+    "rosy",
+    "glossy"
    ],
-   "label": "rare beauty, fenty, swiss beauty",
-   "size": 517,
-   "share": 5.1,
-   "positive_pct": 85.6,
-   "negative_pct": 2.5,
-   "example": "Huda beauty❌ mrucha beauty ❌ MARS✅",
+   "label": "fragrance, lip color, rosy",
+   "size": 754,
+   "share": 4.5,
+   "positive_pct": 83.2,
+   "negative_pct": 14.8,
+   "example": "Girl you convinced me I’m literally about to go get this lip combo",
    "top_products": [
-    "Rare Beauty",
-    "Kay Beauty",
-    "Rare Beauty Soft Pinch Blush"
-   ]
-  },
-  {
-   "id": 0,
-   "words": [
-    "lipstick shade",
-    "blush shade",
-    "foundation shade",
-    "concealer"
-   ],
-   "label": "lipstick shade, blush shade, foundation shade",
-   "size": 471,
-   "share": 4.6,
-   "positive_pct": 77.6,
-   "negative_pct": 16.0,
-   "example": "I'll definately say no to this shade. 👇",
-   "top_products": [
-    "Sugar Cosmetics Lipstick",
-    "Fenty Beauty Foundation",
-    "Fenty Beauty Gloss Bomb"
-   ]
-  },
-  {
-   "id": 7,
-   "words": [
-    "honest review",
-    "sunscreen",
-    "serum",
-    "waiting"
-   ],
-   "label": "honest review, sunscreen, serum",
-   "size": 468,
-   "share": 4.6,
-   "positive_pct": 89.0,
-   "negative_pct": 4.4,
-   "example": "Another day praising her editing 🕊️🕊️🕊️also honest review like always",
-   "top_products": [
-    "Minimalist Skincare",
-    "Nykaa Cosmetics",
-    "Laneige Lip Sleeping Mask"
-   ]
-  },
-  {
-   "id": 17,
-   "words": [
-    "fenty",
-    "foundation shade",
-    "foundation brush",
-    "powder"
-   ],
-   "label": "fenty, foundation shade, foundation brush",
-   "size": 446,
-   "share": 4.4,
-   "positive_pct": 76.8,
-   "negative_pct": 14.5,
-   "example": "I only clicked on this video to see how you use the other side of the brush",
-   "top_products": [
-    "Fenty Beauty Foundation",
-    "e.l.f. Cosmetics",
-    "Swiss Beauty Makeup"
-   ]
-  },
-  {
-   "id": 21,
-   "words": [
-    "rhode",
-    "natural",
-    "fake",
-    "hailey"
-   ],
-   "label": "rhode, natural, fake",
-   "size": 427,
-   "share": 4.2,
-   "positive_pct": 69.4,
-   "negative_pct": 18.8,
-   "example": "Rhode looks more natural ❤",
-   "top_products": [
-    "Rhode Glazing Milk",
-    "Rhode Skin",
+    "Huda Beauty Lip Contour",
+    "Fenty Beauty Gloss Bomb",
     "Rhode Peptide Lip Tint"
    ]
   },
   {
-   "id": 16,
+   "id": 1,
    "words": [
-    "elf better",
-    "dupes",
-    "affordable",
-    "original"
+    "face",
+    "mau",
+    "monica",
+    "mia"
    ],
-   "label": "elf better, dupes, affordable",
-   "size": 422,
-   "share": 4.2,
-   "positive_pct": 87.4,
-   "negative_pct": 2.3,
-   "example": "you better let me in that trash can 😂",
+   "label": "face, mau, monica",
+   "size": 724,
+   "share": 4.3,
+   "positive_pct": 94.8,
+   "negative_pct": 4.2,
+   "example": "People who saw part 1 and were waiting for part 2 👇🏼❤",
    "top_products": [
-    "Huda Beauty Easy Bake",
     "Makeup Dupes Vs High End",
-    "e.l.f. Dupes"
+    "Kay Beauty",
+    "Lakme 9To5"
+   ]
+  },
+  {
+   "id": 2,
+   "words": [
+    "gel",
+    "vids",
+    "nikki",
+    "right"
+   ],
+   "label": "gel, vids, nikki",
+   "size": 692,
+   "share": 4.1,
+   "positive_pct": 92.8,
+   "negative_pct": 5.7,
+   "example": "This video is proof that having good makeup skills are way more important than using expensive products- both look amazing",
+   "top_products": [
+    "Benefit Badgal Bounce Mascara",
+    "Swiss Beauty Makeup",
+    "Viral Makeup"
+   ]
+  },
+  {
+   "id": 3,
+   "words": [
+    "blush",
+    "makeup",
+    "glam",
+    "face"
+   ],
+   "label": "blush, makeup, glam",
+   "size": 679,
+   "share": 4.1,
+   "positive_pct": 66.1,
+   "negative_pct": 33.1,
+   "example": "Funny how she sent those to somebody with perfect skin",
+   "top_products": [
+    "Rhode Skin",
+    "Huda Beauty Easy Bake",
+    "Rhode Glazing Milk"
+   ]
+  },
+  {
+   "id": 5,
+   "words": [
+    "glowy",
+    "glowing",
+    "combo",
+    "prettier"
+   ],
+   "label": "glowy, glowing, combo",
+   "size": 575,
+   "share": 3.4,
+   "positive_pct": 99.2,
+   "negative_pct": 0.4,
+   "example": "You are so drop dead gorgeous",
+   "top_products": [
+    "Fenty Beauty Gloss Bomb",
+    "e.l.f. Cosmetics",
+    "Rhode Pocket Blush"
    ]
   },
   {
    "id": 6,
    "words": [
-    "lip products",
-    "elf products",
-    "beauty products",
-    "makeup products"
+    "blush rhode",
+    "cream",
+    "far",
+    "powder"
    ],
-   "label": "lip products, elf products, beauty products",
-   "size": 400,
-   "share": 3.9,
-   "positive_pct": 73.9,
-   "negative_pct": 14.5,
-   "example": "I love the fact that Riri is relatable, and she markets her products well 🥰👌🏽",
+   "label": "blush rhode, cream, far",
+   "size": 527,
+   "share": 3.2,
+   "positive_pct": 84.7,
+   "negative_pct": 13.5,
+   "example": "Is that a blush in your pocket or are you just happy to see me? 😂❤",
    "top_products": [
-    "Viral Makeup",
-    "Minimalist Skincare",
-    "Rhode Skin"
-   ]
-  },
-  {
-   "id": 11,
-   "words": [
-    "buy",
-    "expensive",
-    "money",
-    "fake"
-   ],
-   "label": "buy, expensive, money",
-   "size": 377,
-   "share": 3.7,
-   "positive_pct": 75.8,
-   "negative_pct": 16.2,
-   "example": "Companies make so many colors i wish theyd make samplers ,people can buy and if they really love the color they can buy a full size.",
-   "top_products": [
-    "Glossier",
-    "Dior Lip Glow Oil",
-    "Rhode Peptide Lip Tint"
-   ]
-  },
-  {
-   "id": 10,
-   "words": [
-    "primer",
-    "face wash",
-    "serum",
-    "face makeup"
-   ],
-   "label": "primer, face wash, serum",
-   "size": 376,
-   "share": 3.7,
-   "positive_pct": 76.0,
-   "negative_pct": 16.7,
-   "example": "i love the way u dont use any filter on ur face",
-   "top_products": [
-    "Lakme 9To5",
-    "Minimalist Skincare",
-    "Sugar Cosmetics Lipstick"
+    "Rare Beauty Soft Pinch Blush",
+    "Rhode Pocket Blush",
+    "Viral Makeup"
    ]
   },
   {
    "id": 8,
    "words": [
-    "blush shade",
-    "elf blush",
-    "packaging",
-    "liquid blush"
+    "flattering",
+    "lighter shade",
+    "fair shade",
+    "fenty"
    ],
-   "label": "blush shade, elf blush, packaging",
-   "size": 364,
-   "share": 3.6,
-   "positive_pct": 74.5,
-   "negative_pct": 16.0,
-   "example": "Unpopular opinion : if a blush is not easy to work with, it’s not good. Period !",
+   "label": "flattering, lighter shade, fair shade",
+   "size": 471,
+   "share": 2.8,
+   "positive_pct": 85.3,
+   "negative_pct": 13.6,
+   "example": "all their shades match their lips so well",
    "top_products": [
-    "Rare Beauty Soft Pinch Blush",
-    "Rhode Pocket Blush",
-    "e.l.f. Cosmetics"
-   ]
-  },
-  {
-   "id": 13,
-   "words": [
-    "packaging",
-    "link",
-    "time",
-    "lip product"
-   ],
-   "label": "packaging, link, time",
-   "size": 345,
-   "share": 3.4,
-   "positive_pct": 64.4,
-   "negative_pct": 23.0,
-   "example": "Evn if its fake I'd never cut it n waste the product.. dude i spent my hard earned money on that 🤷🏻‍♀️",
-   "top_products": [
-    "Huda Beauty Easy Bake",
-    "Rhode Skin",
-    "Laneige Lip Sleeping Mask"
-   ]
-  },
-  {
-   "id": 19,
-   "words": [
-    "pink sugar",
-    "brown sugar",
-    "guava"
-   ],
-   "label": "pink sugar, brown sugar, guava",
-   "size": 321,
-   "share": 3.2,
-   "positive_pct": 84.0,
-   "negative_pct": 9.1,
-   "example": "If maybelline came out with a pink powder all of my problems would be solved 💔",
-   "top_products": [
-    "Summer Fridays Lip Butter Balm",
+    "Fenty Beauty Foundation",
+    "Lakme 9To5",
     "Sugar Cosmetics Lipstick"
    ]
   },
   {
-   "id": 23,
+   "id": 11,
    "words": [
-    "brush",
-    "affordable",
-    "literally",
-    "makeup brand"
+    "bottle",
+    "tinted",
+    "pressed powder",
+    "monica"
    ],
-   "label": "brush, affordable, literally",
-   "size": 310,
-   "share": 3.1,
-   "positive_pct": 81.5,
-   "negative_pct": 8.1,
-   "example": "FYI Definitely not throwing brand new things away. That’s just where I put things I’m not keeping",
+   "label": "bottle, tinted, pressed powder",
+   "size": 390,
+   "share": 2.3,
+   "positive_pct": 74.8,
+   "negative_pct": 23.8,
+   "example": "Brooooo the huda beauty cameee and saved the real brands side of the face. They got lucky 😂",
    "top_products": [
-    "Kay Beauty",
-    "Minimalist Skincare",
-    "Rhode Glazing Milk"
+    "Huda Beauty Easy Bake",
+    "Viral Makeup",
+    "Huda Beauty Lip Contour"
+   ]
+  },
+  {
+   "id": 7,
+   "words": [
+    "cuteee",
+    "bella",
+    "kinda",
+    "soooo"
+   ],
+   "label": "cuteee, bella, kinda",
+   "size": 378,
+   "share": 2.3,
+   "positive_pct": 77.0,
+   "negative_pct": 20.2,
+   "example": "you better let me in that trash can 😂",
+   "top_products": [
+    "Sugar Cosmetics Lipstick",
+    "Nykaa Cosmetics",
+    "Rhode Pocket Blush"
    ]
   },
   {
    "id": 12,
    "words": [
-    "shades",
-    "cool",
-    "wrong",
-    "different"
+    "kackie",
+    "brightens",
+    "adore",
+    "rhode"
    ],
-   "label": "shades, cool, wrong",
-   "size": 290,
-   "share": 2.9,
-   "positive_pct": 79.8,
-   "negative_pct": 10.8,
-   "example": "Girl you chose all the wrong shades 😭",
+   "label": "kackie, brightens, adore",
+   "size": 367,
+   "share": 2.2,
+   "positive_pct": 97.7,
+   "negative_pct": 1.7,
+   "example": "THE HAPPINESS ON THEIR FACES.!!💫🤍🎀",
    "top_products": [
-    "Rare Beauty",
-    "Charlotte Tilbury Pillow Talk",
-    "Fenty Beauty Foundation"
+    "Kay Beauty",
+    "Rare Beauty Soft Pinch Blush"
+   ]
+  },
+  {
+   "id": 10,
+   "words": [
+    "fabulous",
+    "favorite",
+    "lovely",
+    "satisfying"
+   ],
+   "label": "fabulous, favorite, lovely",
+   "size": 336,
+   "share": 2.0,
+   "positive_pct": 96.0,
+   "negative_pct": 4.0,
+   "example": "Doesn't E.L.F own Rhode Beauty??!?? Im pretty sure they do.",
+   "top_products": [
+    "Benefit Badgal Bounce Mascara",
+    "Dior Lip Glow Oil",
+    "Charlotte Tilbury Pillow Talk"
+   ]
+  },
+  {
+   "id": 13,
+   "words": [
+    "face",
+    "facewash",
+    "skin type",
+    "cream"
+   ],
+   "label": "face, facewash, skin type",
+   "size": 336,
+   "share": 2.0,
+   "positive_pct": 54.8,
+   "negative_pct": 43.7,
+   "example": "18:36 the 0.3% retinol, is best for brown skin which is so prone to hyperpigmentation and also for sensitive skin",
+   "top_products": [
+    "Minimalist Skincare"
+   ]
+  },
+  {
+   "id": 14,
+   "words": [
+    "looked better",
+    "mirror",
+    "btw",
+    "rhode"
+   ],
+   "label": "looked better, mirror, btw",
+   "size": 330,
+   "share": 2.0,
+   "positive_pct": 56.6,
+   "negative_pct": 42.1,
+   "example": "The affordable looks more polished and natural. Gorgeous!",
+   "top_products": [
+    "Dior Lip Glow Oil"
+   ]
+  },
+  {
+   "id": 25,
+   "words": [
+    "prettiest",
+    "pigment",
+    "colour",
+    "colors"
+   ],
+   "label": "prettiest, pigment, colour",
+   "size": 322,
+   "share": 1.9,
+   "positive_pct": 90.3,
+   "negative_pct": 8.3,
+   "example": "\"influenced or scammed\" and proceeds to try out colors that don't match well with a darker tone",
+   "top_products": [
+    "Fenty Beauty Gloss Bomb",
+    "Huda Beauty Lip Contour"
    ]
   },
   {
    "id": 9,
    "words": [
-    "dry lips",
-    "apply",
-    "feel",
-    "wearing"
+    "cream",
+    "pehle",
+    "liye",
+    "agar"
    ],
-   "label": "dry lips, apply, feel",
-   "size": 278,
-   "share": 2.7,
-   "positive_pct": 68.7,
-   "negative_pct": 17.9,
-   "example": "I saw a clear difference tho. Like a line through your lips separating the colors.",
+   "label": "cream, pehle, liye",
+   "size": 317,
+   "share": 1.9,
+   "positive_pct": 98.6,
+   "negative_pct": 1.4,
+   "example": "Bhai tu so ja , was epic 😂😂😂",
    "top_products": [
-    "Laneige Lip Sleeping Mask",
-    "Charlotte Tilbury Pillow Talk",
-    "Huda Beauty Lip Contour"
+    "Lakme 9To5",
+    "Swiss Beauty Makeup",
+    "Sugar Cosmetics Lipstick"
    ]
   },
   {
-   "id": 15,
+   "id": 16,
    "words": [
-    "lipstick shade",
-    "ring",
-    "lipstick wearing",
-    "combo"
+    "reviews",
+    "fan",
+    "favorite",
+    "favourite"
    ],
-   "label": "lipstick shade, ring, lipstick wearing",
-   "size": 275,
-   "share": 2.7,
-   "positive_pct": 81.3,
-   "negative_pct": 12.9,
-   "example": "Wear a matte lipstick and then apply this glittery gloss...will look very good on lips",
+   "label": "reviews, fan, favorite",
+   "size": 314,
+   "share": 1.9,
+   "positive_pct": 72.9,
+   "negative_pct": 27.1,
+   "example": "FYI Definitely not throwing brand new things away. That’s just where I put things I’m not keeping",
+   "top_products": [
+    "Rhode Skin",
+    "Huda Beauty Easy Bake"
+   ]
+  },
+  {
+   "id": 17,
+   "words": [
+    "complexion",
+    "kay beauty",
+    "perfect shade",
+    "beauty foundation"
+   ],
+   "label": "complexion, kay beauty, perfect shade",
+   "size": 309,
+   "share": 1.8,
+   "positive_pct": 81.5,
+   "negative_pct": 17.3,
+   "example": "Fondation:🟤 Concealer:⚪️ Bronzer: ⚫️",
+   "top_products": [
+    "Fenty Beauty Foundation",
+    "Lakme 9To5",
+    "Viral Makeup"
+   ]
+  },
+  {
+   "id": 18,
+   "words": [
+    "cosmetics",
+    "lipsticks",
+    "lipstick",
+    "glittery"
+   ],
+   "label": "cosmetics, lipsticks, lipstick",
+   "size": 292,
+   "share": 1.7,
+   "positive_pct": 83.8,
+   "negative_pct": 15.4,
+   "example": "It's not the color, nor the lipstick, it's the lips that make it look spectacular!",
    "top_products": [
     "Sugar Cosmetics Lipstick",
     "Charlotte Tilbury Pillow Talk",
@@ -397,884 +376,1740 @@
    ]
   },
   {
-   "id": 18,
+   "id": 19,
    "words": [
-    "elf dupe",
-    "dupes",
-    "essence",
-    "end"
+    "beauty products",
+    "kay beauty",
+    "skin gets",
+    "labs"
    ],
-   "label": "elf dupe, dupes, essence",
-   "size": 274,
-   "share": 2.7,
-   "positive_pct": 81.3,
-   "negative_pct": 9.9,
-   "example": "i honestly like how the dupe side turned out better",
+   "label": "beauty products, kay beauty, skin gets",
+   "size": 269,
+   "share": 1.6,
+   "positive_pct": 91.0,
+   "negative_pct": 9.0,
+   "example": "As far as celebrity makeup 💄 brands go, Rihanna’s Fenty Beauty has the best quality, selections, versatility. Period!",
    "top_products": [
-    "Charlotte Tilbury Pillow Talk",
-    "Makeup Dupes Vs High End",
-    "e.l.f. Dupes"
-   ]
-  },
-  {
-   "id": 14,
-   "words": [
-    "oil",
-    "olaplex",
-    "long",
-    "colour"
-   ],
-   "label": "oil, olaplex, long",
-   "size": 240,
-   "share": 2.4,
-   "positive_pct": 81.9,
-   "negative_pct": 11.4,
-   "example": "Olaplex oil contains a bond-building ingredient, so it’s more than just a shine oil.",
-   "top_products": [
-    "e.l.f. Dupes",
-    "Nykaa Cosmetics"
-   ]
-  },
-  {
-   "id": 22,
-   "words": [
-    "eyes",
-    "literally",
-    "wearing",
-    "eyeshadow"
-   ],
-   "label": "eyes, literally, wearing",
-   "size": 233,
-   "share": 2.3,
-   "positive_pct": 82.8,
-   "negative_pct": 6.5,
-   "example": "your eyes are so pretty!! 😍",
-   "top_products": [
-    "Fenty Beauty Gloss Bomb",
-    "Huda Beauty Easy Bake",
-    "Huda Beauty Lip Contour"
+    "Rare Beauty",
+    "Rare Beauty Soft Pinch Blush"
    ]
   },
   {
    "id": 20,
    "words": [
-    "eye",
-    "stunning",
-    "hair color",
-    "blue"
+    "loveeee",
+    "rouge",
+    "i'd buy",
+    "huh"
    ],
-   "label": "eye, stunning, hair color",
-   "size": 229,
-   "share": 2.3,
-   "positive_pct": 83.2,
-   "negative_pct": 7.5,
-   "example": "It's not the color, nor the lipstick, it's the lips that make it look spectacular!",
+   "label": "loveeee, rouge, i'd buy",
+   "size": 268,
+   "share": 1.6,
+   "positive_pct": 82.3,
+   "negative_pct": 15.3,
+   "example": "I’m so glad Theyre going to be selling it at Sephora now!",
    "top_products": [
-    "Fenty Beauty Gloss Bomb",
-    "Rhode Pocket Blush",
     "Glossier"
+   ]
+  },
+  {
+   "id": 24,
+   "words": [
+    "katseye",
+    "gorg",
+    "nikki",
+    "dude"
+   ],
+   "label": "katseye, gorg, nikki",
+   "size": 260,
+   "share": 1.6,
+   "positive_pct": 93.5,
+   "negative_pct": 6.0,
+   "example": "You literally have the perfect 1920s eyes",
+   "top_products": []
+  },
+  {
+   "id": 22,
+   "words": [
+    "sakte",
+    "clear",
+    "serums",
+    "far"
+   ],
+   "label": "sakte, clear, serums",
+   "size": 256,
+   "share": 1.5,
+   "positive_pct": 91.4,
+   "negative_pct": 8.6,
+   "example": "I use the underrated glycolic acid its preety decent",
+   "top_products": [
+    "Minimalist Skincare"
+   ]
+  },
+  {
+   "id": 34,
+   "words": [
+    "ngl",
+    "hey monica",
+    "tysm",
+    "reviews"
+   ],
+   "label": "ngl, hey monica, tysm",
+   "size": 256,
+   "share": 1.5,
+   "positive_pct": 95.0,
+   "negative_pct": 4.5,
+   "example": "A person who gives honest reviews",
+   "top_products": [
+    "Fenty Beauty Foundation",
+    "Huda Beauty Easy Bake"
+   ]
+  },
+  {
+   "id": 15,
+   "words": [
+    "lipstick",
+    "makeup products",
+    "blush",
+    "face"
+   ],
+   "label": "lipstick, makeup products, blush",
+   "size": 251,
+   "share": 1.5,
+   "positive_pct": 97.4,
+   "negative_pct": 2.0,
+   "example": "Sis plz stop making videos near sunlight as the makeup applied on your face is not clear.though I love your content❤",
+   "top_products": []
+  },
+  {
+   "id": 21,
+   "words": [
+    "tinted",
+    "lakme",
+    "face",
+    "glowy"
+   ],
+   "label": "tinted, lakme, face",
+   "size": 228,
+   "share": 1.4,
+   "positive_pct": 56.2,
+   "negative_pct": 43.8,
+   "example": "No dot and key don't have a cooling sensation. I feel it normal",
+   "top_products": [
+    "Nykaa Cosmetics",
+    "Minimalist Skincare",
+    "e.l.f. Cosmetics"
+   ]
+  },
+  {
+   "id": 29,
+   "words": [
+    "gurl",
+    "lip balm",
+    "cuz",
+    "tirtir"
+   ],
+   "label": "gurl, lip balm, cuz",
+   "size": 222,
+   "share": 1.3,
+   "positive_pct": 72.6,
+   "negative_pct": 25.6,
+   "example": "Lip oil sticks? So they're tinted lip balms. We keep reinventing the wheel, I swear.",
+   "top_products": [
+    "Dior Lip Glow Oil",
+    "Huda Beauty Lip Contour"
+   ]
+  },
+  {
+   "id": 26,
+   "words": [
+    "cap",
+    "kissing",
+    "coz",
+    "i've"
+   ],
+   "label": "cap, kissing, coz",
+   "size": 218,
+   "share": 1.3,
+   "positive_pct": 80.3,
+   "negative_pct": 18.3,
+   "example": "try korean lip tints, they are LITERALLY the best! they incorporate a gloss with a long lasting stain that will literally last ALL DAY.",
+   "top_products": [
+    "Laneige Lip Sleeping Mask"
+   ]
+  },
+  {
+   "id": 27,
+   "words": [
+    "looked better",
+    "kinda",
+    "girllll",
+    "kind"
+   ],
+   "label": "looked better, kinda, girllll",
+   "size": 214,
+   "share": 1.3,
+   "positive_pct": 90.4,
+   "negative_pct": 8.8,
+   "example": "I love it when brands make actual good dupes Edit: TYSM FOR THE LIKES❤❤",
+   "top_products": [
+    "Makeup Dupes Vs High End",
+    "e.l.f. Dupes"
+   ]
+  },
+  {
+   "id": 23,
+   "words": [
+    "products",
+    "wand",
+    "prone",
+    "style"
+   ],
+   "label": "products, wand, prone",
+   "size": 195,
+   "share": 1.2,
+   "positive_pct": 90.6,
+   "negative_pct": 7.0,
+   "example": "Omg the haircut,I missed this short hair of yours,you look so pretty,lots of love❤️❤️",
+   "top_products": [
+    "e.l.f. Dupes"
+   ]
+  },
+  {
+   "id": 30,
+   "words": [
+    "sahi",
+    "kon",
+    "bahut",
+    "mene"
+   ],
+   "label": "sahi, kon, bahut",
+   "size": 193,
+   "share": 1.2,
+   "positive_pct": 81.8,
+   "negative_pct": 18.2,
+   "example": "Cetaphil k face wash try kro or hamare liya best lip bam bata do summer k liya dermatologist suggest",
+   "top_products": [
+    "Minimalist Skincare",
+    "Swiss Beauty Makeup",
+    "Nykaa Cosmetics"
+   ]
+  },
+  {
+   "id": 33,
+   "words": [
+    "blush",
+    "stila",
+    "makeup bag",
+    "lid"
+   ],
+   "label": "blush, stila, makeup bag",
+   "size": 190,
+   "share": 1.1,
+   "positive_pct": 52.6,
+   "negative_pct": 45.7,
+   "example": "The packaging is giving pigs in a blanket 💀",
+   "top_products": [
+    "Rhode Pocket Blush",
+    "Charlotte Tilbury Pillow Talk"
+   ]
+  },
+  {
+   "id": 28,
+   "words": [
+    "fragrance",
+    "kinda",
+    "scent",
+    "vanilla"
+   ],
+   "label": "fragrance, kinda, scent",
+   "size": 188,
+   "share": 1.1,
+   "positive_pct": 65.5,
+   "negative_pct": 31.1,
+   "example": "I feel like there perfumes are still pretty popular...",
+   "top_products": [
+    "Glossier",
+    "Huda Beauty Easy Bake"
+   ]
+  },
+  {
+   "id": 32,
+   "words": [
+    "lip mask",
+    "masks",
+    "pigmentation",
+    "fragrance"
+   ],
+   "label": "lip mask, masks, pigmentation",
+   "size": 179,
+   "share": 1.1,
+   "positive_pct": 79.0,
+   "negative_pct": 17.0,
+   "example": "“They sent me ice cream 😃 oh it’s a lip mask 😔” got me",
+   "top_products": [
+    "Laneige Lip Sleeping Mask"
+   ]
+  },
+  {
+   "id": 37,
+   "words": [
+    "stunning",
+    "shade twin",
+    "smells",
+    "ooh"
+   ],
+   "label": "stunning, shade twin, smells",
+   "size": 178,
+   "share": 1.1,
+   "positive_pct": 95.9,
+   "negative_pct": 2.4,
+   "example": "WAIT THATS SO CUTE? Edit: no bc I never got so many likes",
+   "top_products": []
+  },
+  {
+   "id": 43,
+   "words": [
+    "cosmetics",
+    "cosmetic",
+    "highlights",
+    "magical"
+   ],
+   "label": "cosmetics, cosmetic, highlights",
+   "size": 170,
+   "share": 1.0,
+   "positive_pct": 81.0,
+   "negative_pct": 17.7,
+   "example": "❤ we need to have more mature women on youtube who are brave enough to deal and share about beauty care and all for us ❤",
+   "top_products": [
+    "Rhode Skin"
+   ]
+  },
+  {
+   "id": 39,
+   "words": [
+    "youre",
+    "watched",
+    "kinda",
+    "rosy"
+   ],
+   "label": "youre, watched, kinda",
+   "size": 167,
+   "share": 1.0,
+   "positive_pct": 81.9,
+   "negative_pct": 18.1,
+   "example": "The bronzing drops \"only make my face bronze color\" 😂 That's what it's for. This is the silliest short I've watched",
+   "top_products": []
+  },
+  {
+   "id": 35,
+   "words": [
+    "fan",
+    "blush",
+    "glowy",
+    "sooooooo"
+   ],
+   "label": "fan, blush, glowy",
+   "size": 165,
+   "share": 1.0,
+   "positive_pct": 81.6,
+   "negative_pct": 17.2,
+   "example": "That’s because glazing milk is for dry skin you probably have oily skin",
+   "top_products": [
+    "Rhode Glazing Milk",
+    "Rhode Skin"
+   ]
+  },
+  {
+   "id": 41,
+   "words": [
+    "omgg",
+    "cool tone",
+    "liked",
+    "ugh"
+   ],
+   "label": "omgg, cool tone, liked",
+   "size": 164,
+   "share": 1.0,
+   "positive_pct": 87.0,
+   "negative_pct": 10.2,
+   "example": "Since i saw it, that brown package with the pink in the middle...it gives sausage roll 😂",
+   "top_products": [
+    "Dior Lip Glow Oil",
+    "Charlotte Tilbury Pillow Talk"
+   ]
+  },
+  {
+   "id": 36,
+   "words": [
+    "blush highlighter",
+    "makeup point",
+    "radiant",
+    "painted"
+   ],
+   "label": "blush highlighter, makeup point, radiant",
+   "size": 162,
+   "share": 1.0,
+   "positive_pct": 96.9,
+   "negative_pct": 1.6,
+   "example": "Wow James, your talent never ceases to amaze me! Keep up the incredible work, you're truly inspiring! 🌟",
+   "top_products": [
+    "Rare Beauty Soft Pinch Blush"
+   ]
+  },
+  {
+   "id": 55,
+   "words": [
+    "lip tint",
+    "fenty beauty",
+    "beauty blush",
+    "lipstick"
+   ],
+   "label": "lip tint, fenty beauty, beauty blush",
+   "size": 162,
+   "share": 1.0,
+   "positive_pct": 88.7,
+   "negative_pct": 11.3,
+   "example": "CAN YOU TRY KATSEYE LARA'S LIP COMBO???",
+   "top_products": [
+    "Rhode Peptide Lip Tint"
+   ]
+  },
+  {
+   "id": 42,
+   "words": [
+    "soooo",
+    "super",
+    "lovely",
+    "yessss"
+   ],
+   "label": "soooo, super, lovely",
+   "size": 159,
+   "share": 1.0,
+   "positive_pct": 97.7,
+   "negative_pct": 2.3,
+   "example": "Thank you for de-influencing us!",
+   "top_products": []
+  },
+  {
+   "id": 38,
+   "words": [
+    "rhode blush",
+    "blush rhode",
+    "kinda",
+    "pinky"
+   ],
+   "label": "rhode blush, blush rhode, kinda",
+   "size": 155,
+   "share": 0.9,
+   "positive_pct": 92.7,
+   "negative_pct": 6.2,
+   "example": "wdym, espresso looked SO GOOD on you",
+   "top_products": [
+    "Rhode Peptide Lip Tint",
+    "Rhode Pocket Blush"
+   ]
+  },
+  {
+   "id": 40,
+   "words": [
+    "agar",
+    "youuuu",
+    "flavor",
+    "favs"
+   ],
+   "label": "agar, youuuu, flavor",
+   "size": 154,
+   "share": 0.9,
+   "positive_pct": 96.5,
+   "negative_pct": 2.6,
+   "example": "BROWN SUGAR GUYS ITS THE CLEAR WINNER",
+   "top_products": [
+    "Summer Fridays Lip Butter Balm"
+   ]
+  },
+  {
+   "id": 59,
+   "words": [
+    "perfect skin",
+    "blush rhode",
+    "i'll",
+    "you've"
+   ],
+   "label": "perfect skin, blush rhode, i'll",
+   "size": 154,
+   "share": 0.9,
+   "positive_pct": 67.0,
+   "negative_pct": 31.9,
+   "example": "Rhode looks more natural ❤",
+   "top_products": [
+    "Rhode Skin",
+    "Rhode Glazing Milk"
+   ]
+  },
+  {
+   "id": 31,
+   "words": [
+    "sunscreen",
+    "combination skin",
+    "prone skin",
+    "skin oily"
+   ],
+   "label": "sunscreen, combination skin, prone skin",
+   "size": 151,
+   "share": 0.9,
+   "positive_pct": 60.3,
+   "negative_pct": 39.7,
+   "example": "1. Didn’t hear of ppl getting acne from it 2. U don’t have acne",
+   "top_products": [
+    "Rhode Glazing Milk",
+    "Minimalist Skincare"
+   ]
+  },
+  {
+   "id": 60,
+   "words": [
+    "lip combo",
+    "texture",
+    "glitter",
+    "liked"
+   ],
+   "label": "lip combo, texture, glitter",
+   "size": 140,
+   "share": 0.8,
+   "positive_pct": 83.3,
+   "negative_pct": 14.4,
+   "example": "The fact that their lippies each represent/fit their personality and looks so well, glossier knew what they were doing",
+   "top_products": [
+    "Glossier",
+    "Fenty Beauty Gloss Bomb"
+   ]
+  },
+  {
+   "id": 68,
+   "words": [
+    "liking",
+    "soooooo",
+    "pink",
+    "kinda"
+   ],
+   "label": "liking, soooooo, pink",
+   "size": 130,
+   "share": 0.8,
+   "positive_pct": 87.5,
+   "negative_pct": 10.9,
+   "example": "I know rightt and watermelon has the most tint too it looks sooo pretty on the lipsss",
+   "top_products": [
+    "Summer Fridays Lip Butter Balm"
+   ]
+  },
+  {
+   "id": 48,
+   "words": [
+    "heyyy",
+    "yea",
+    "favs",
+    "hey"
+   ],
+   "label": "heyyy, yea, favs",
+   "size": 129,
+   "share": 0.8,
+   "positive_pct": 93.2,
+   "negative_pct": 6.8,
+   "example": "Is it me or none of the foundation is matching her skin tone 😮 or maybe it's just to show the result of the test during the day?",
+   "top_products": [
+    "Fenty Beauty Foundation"
+   ]
+  },
+  {
+   "id": 45,
+   "words": [
+    "swiss beauty",
+    "shining",
+    "logo",
+    "kesa"
+   ],
+   "label": "swiss beauty, shining, logo",
+   "size": 127,
+   "share": 0.8,
+   "positive_pct": 88.1,
+   "negative_pct": 11.9,
+   "example": "1. I dont know how to do makeup 2. I sit down when he said ladka makeup sikha raha hai letssss gooo Slayinggggg",
+   "top_products": [
+    "Swiss Beauty Makeup",
+    "Kay Beauty"
+   ]
+  },
+  {
+   "id": 44,
+   "words": [
+    "fam",
+    "estee lauder",
+    "camo",
+    "affordable price"
+   ],
+   "label": "fam, estee lauder, camo",
+   "size": 126,
+   "share": 0.8,
+   "positive_pct": 78.3,
+   "negative_pct": 20.3,
+   "example": "The concealer is like 10 shades too light 😭",
+   "top_products": []
+  },
+  {
+   "id": 56,
+   "words": [
+    "morphe",
+    "tired",
+    "oreal",
+    "kosas"
+   ],
+   "label": "morphe, tired, oreal",
+   "size": 125,
+   "share": 0.7,
+   "positive_pct": 91.5,
+   "negative_pct": 7.0,
+   "example": "$18 is CRAZY for drugstore let alone Elf",
+   "top_products": [
+    "Makeup Dupes Vs High End"
+   ]
+  },
+  {
+   "id": 47,
+   "words": [
+    "glittery",
+    "perfect skin",
+    "skin flawless",
+    "shiny"
+   ],
+   "label": "glittery, perfect skin, skin flawless",
+   "size": 118,
+   "share": 0.7,
+   "positive_pct": 96.0,
+   "negative_pct": 2.0,
+   "example": "The transition between spanish, Korean, and English is just so smooth",
+   "top_products": []
+  },
+  {
+   "id": 66,
+   "words": [
+    "lip mask",
+    "lip balm",
+    "lipgloss",
+    "lips"
+   ],
+   "label": "lip mask, lip balm, lipgloss",
+   "size": 113,
+   "share": 0.7,
+   "positive_pct": 44.8,
+   "negative_pct": 46.6,
+   "example": "I like the second one I think I'm a psychopath😂",
+   "top_products": [
+    "Laneige Lip Sleeping Mask"
+   ]
+  },
+  {
+   "id": 46,
+   "words": [
+    "makeup artist",
+    "fenty beauty",
+    "skintone",
+    "cool tone"
+   ],
+   "label": "makeup artist, fenty beauty, skintone",
+   "size": 105,
+   "share": 0.6,
+   "positive_pct": 54.5,
+   "negative_pct": 45.5,
+   "example": "Girl, those are not your shades. The Rare beauty one is too orange on you while the Fenty one is too ashy.",
+   "top_products": [
+    "Rare Beauty",
+    "Glossier"
+   ]
+  },
+  {
+   "id": 70,
+   "words": [
+    "glow",
+    "cutest",
+    "sooooooo",
+    "soooo"
+   ],
+   "label": "glow, cutest, sooooooo",
+   "size": 102,
+   "share": 0.6,
+   "positive_pct": 95.5,
+   "negative_pct": 2.2,
+   "example": "Girl! It's so neon that it screams Barbie. And I love it! 😂🩷",
+   "top_products": []
+  },
+  {
+   "id": 52,
+   "words": [
+    "luminous",
+    "lighter",
+    "nicely",
+    "blush"
+   ],
+   "label": "luminous, lighter, nicely",
+   "size": 93,
+   "share": 0.6,
+   "positive_pct": 88.1,
+   "negative_pct": 11.9,
+   "example": "Anymore than 30$ for a brush is crazy I love my lauralee x mannymua brushes",
+   "top_products": []
+  },
+  {
+   "id": 50,
+   "words": [
+    "kinda",
+    "you've",
+    "kylie",
+    "funny"
+   ],
+   "label": "kinda, you've, kylie",
+   "size": 91,
+   "share": 0.5,
+   "positive_pct": 91.9,
+   "negative_pct": 8.1,
+   "example": "Olivia, if you ever narrate an audiobook, you've gotta let us know asap. ❤",
+   "top_products": []
+  },
+  {
+   "id": 49,
+   "words": [
+    "luxury",
+    "quality",
+    "till",
+    "beauty"
+   ],
+   "label": "luxury, quality, till",
+   "size": 90,
+   "share": 0.5,
+   "positive_pct": 90.7,
+   "negative_pct": 7.4,
+   "example": "As someone from Australia who shops mco products, there are also dupes for fragrances 😭",
+   "top_products": [
+    "Makeup Dupes Vs High End"
+   ]
+  },
+  {
+   "id": 53,
+   "words": [
+    "fair skin",
+    "asian",
+    "fam",
+    "dii"
+   ],
+   "label": "fair skin, asian, fam",
+   "size": 88,
+   "share": 0.5,
+   "positive_pct": 94.5,
+   "negative_pct": 5.5,
+   "example": "I can’t believe you’re still not verified. You literally have 1 mil subscribers and you’re such a great creator",
+   "top_products": []
+  },
+  {
+   "id": 65,
+   "words": [
+    "fridays lip",
+    "laneige lip",
+    "glowy balm",
+    "lip balm"
+   ],
+   "label": "fridays lip, laneige lip, glowy balm",
+   "size": 86,
+   "share": 0.5,
+   "positive_pct": 87.2,
+   "negative_pct": 12.8,
+   "example": "Tuesdays and Fridays now my fav day of the week!!!",
+   "top_products": [
+    "Summer Fridays Lip Butter Balm"
+   ]
+  },
+  {
+   "id": 54,
+   "words": [
+    "products products",
+    "brand",
+    "brands",
+    "products hope"
+   ],
+   "label": "products products, brand, brands",
+   "size": 82,
+   "share": 0.5,
+   "positive_pct": 58.7,
+   "negative_pct": 41.3,
+   "example": "Watching Mia is so guilt free (no drama/controversies/allegations) Just pure fun!💗🎀",
+   "top_products": [
+    "Glossier"
+   ]
+  },
+  {
+   "id": 51,
+   "words": [
+    "cosmetics",
+    "blush",
+    "cuteee",
+    "favourite"
+   ],
+   "label": "cosmetics, blush, cuteee",
+   "size": 81,
+   "share": 0.5,
+   "positive_pct": 92.3,
+   "negative_pct": 7.7,
+   "example": "Girl that contour is borderline PURPLE 😭",
+   "top_products": []
+  },
+  {
+   "id": 61,
+   "words": [
+    "vanilla",
+    "glitter",
+    "cream",
+    "flavor"
+   ],
+   "label": "vanilla, glitter, cream",
+   "size": 80,
+   "share": 0.5,
+   "positive_pct": 98.1,
+   "negative_pct": 1.9,
+   "example": "“Skip an ice coffee,grab a great blush” is my new favorite quote 😂",
+   "top_products": [
+    "Summer Fridays Lip Butter Balm"
+   ]
+  },
+  {
+   "id": 57,
+   "words": [
+    "eyelashes",
+    "brow gel",
+    "cream blush",
+    "brand"
+   ],
+   "label": "eyelashes, brow gel, cream blush",
+   "size": 77,
+   "share": 0.5,
+   "positive_pct": 95.2,
+   "negative_pct": 4.8,
+   "example": "Your eyebrow raise is IMMACULATE",
+   "top_products": []
+  },
+  {
+   "id": 64,
+   "words": [
+    "dang",
+    "vids",
+    "teen",
+    ""
+   ],
+   "label": "dang, vids, teen",
+   "size": 74,
+   "share": 0.4,
+   "positive_pct": 96.2,
+   "negative_pct": 1.9,
+   "example": "Best mom and daughter duo❤❤❤",
+   "top_products": [
+    "Laneige Lip Sleeping Mask"
+   ]
+  },
+  {
+   "id": 67,
+   "words": [
+    "adorable",
+    "yay",
+    "huda",
+    "hahaha"
+   ],
+   "label": "adorable, yay, huda",
+   "size": 73,
+   "share": 0.4,
+   "positive_pct": 100.0,
+   "negative_pct": 0.0,
+   "example": "chris when you said practice your kiss😭😭",
+   "top_products": [
+    "Huda Beauty Lip Contour"
+   ]
+  },
+  {
+   "id": 62,
+   "words": [
+    "perfume",
+    "beauty products",
+    "makeup brand",
+    "makeup point"
+   ],
+   "label": "perfume, beauty products, makeup brand",
+   "size": 67,
+   "share": 0.4,
+   "positive_pct": 94.1,
+   "negative_pct": 3.9,
+   "example": "Selena knows how to use the perfect amount",
+   "top_products": [
+    "Rare Beauty"
+   ]
+  },
+  {
+   "id": 58,
+   "words": [
+    "blush",
+    "makeup",
+    "shades",
+    "vibe"
+   ],
+   "label": "blush, makeup, shades",
+   "size": 60,
+   "share": 0.4,
+   "positive_pct": 91.9,
+   "negative_pct": 8.1,
+   "example": "Thanks for sharing, that’s odd. It must have a blue base.",
+   "top_products": []
+  },
+  {
+   "id": 69,
+   "words": [
+    "skin",
+    "vaseline",
+    "rhode",
+    "jam"
+   ],
+   "label": "skin, vaseline, rhode",
+   "size": 60,
+   "share": 0.4,
+   "positive_pct": 95.5,
+   "negative_pct": 2.3,
+   "example": "Girl raspberry jelly is literally YOUR shade",
+   "top_products": [
+    "Rhode Peptide Lip Tint"
+   ]
+  },
+  {
+   "id": 63,
+   "words": [
+    "adore",
+    "smile",
+    "lovely",
+    "liked"
+   ],
+   "label": "adore, smile, lovely",
+   "size": 54,
+   "share": 0.3,
+   "positive_pct": 96.0,
+   "negative_pct": 4.0,
+   "example": "God Wayne, you just make my day! Made me laugh out loud.",
+   "top_products": [
+    "Rhode Glazing Milk",
+    "Benefit Badgal Bounce Mascara"
    ]
   }
  ],
  "by_product": {
+  "Benefit Badgal Bounce Mascara": [
+   {
+    "id": 63,
+    "share": 9.4,
+    "lift": 29.02,
+    "n": 9
+   },
+   {
+    "id": 10,
+    "share": 17.7,
+    "lift": 8.81,
+    "n": 17
+   },
+   {
+    "id": 2,
+    "share": 15.6,
+    "lift": 3.77,
+    "n": 15
+   }
+  ],
   "Charlotte Tilbury Pillow Talk": [
    {
     "id": 18,
-    "share": 16.4,
-    "lift": 6.07,
-    "n": 46
+    "share": 12.4,
+    "lift": 7.11,
+    "n": 35
    },
    {
-    "id": 15,
-    "share": 10.7,
-    "lift": 3.94,
-    "n": 30
+    "id": 33,
+    "share": 7.8,
+    "lift": 6.86,
+    "n": 22
    },
    {
-    "id": 9,
-    "share": 9.3,
-    "lift": 3.38,
-    "n": 26
+    "id": 10,
+    "share": 6.0,
+    "lift": 3.0,
+    "n": 17
    },
    {
-    "id": 12,
-    "share": 6.4,
-    "lift": 2.24,
-    "n": 18
+    "id": 4,
+    "share": 7.8,
+    "lift": 1.73,
+    "n": 22
    },
    {
-    "id": 16,
-    "share": 7.5,
-    "lift": 1.8,
-    "n": 21
+    "id": 41,
+    "share": 3.2,
+    "lift": 3.25,
+    "n": 9
    }
   ],
   "Dior Lip Glow Oil": [
    {
-    "id": 2,
-    "share": 16.0,
-    "lift": 2.13,
-    "n": 26
+    "id": 29,
+    "share": 18.7,
+    "lift": 14.05,
+    "n": 36
    },
    {
-    "id": 5,
-    "share": 9.3,
-    "lift": 1.62,
-    "n": 15
+    "id": 10,
+    "share": 6.7,
+    "lift": 3.35,
+    "n": 13
    },
    {
-    "id": 9,
-    "share": 6.2,
-    "lift": 2.26,
+    "id": 41,
+    "share": 4.7,
+    "lift": 4.75,
+    "n": 9
+   },
+   {
+    "id": 14,
+    "share": 5.2,
+    "lift": 2.62,
     "n": 10
    },
    {
-    "id": 11,
-    "share": 6.8,
-    "lift": 1.83,
-    "n": 11
-   },
-   {
-    "id": 3,
-    "share": 10.5,
-    "lift": 0.99,
-    "n": 17
+    "id": 0,
+    "share": 6.7,
+    "lift": 1.25,
+    "n": 13
    }
   ],
   "Fenty Beauty Foundation": [
    {
     "id": 17,
-    "share": 26.3,
-    "lift": 6.0,
-    "n": 79
+    "share": 18.6,
+    "lift": 10.04,
+    "n": 41
    },
    {
-    "id": 0,
-    "share": 12.0,
-    "lift": 2.59,
-    "n": 36
-   },
-   {
-    "id": 3,
-    "share": 12.7,
-    "lift": 1.19,
+    "id": 8,
+    "share": 17.2,
+    "lift": 6.1,
     "n": 38
    },
    {
-    "id": 1,
-    "share": 9.0,
-    "lift": 1.36,
-    "n": 27
+    "id": 48,
+    "share": 4.1,
+    "lift": 5.28,
+    "n": 9
    },
    {
-    "id": 12,
-    "share": 5.3,
-    "lift": 1.87,
-    "n": 16
+    "id": 34,
+    "share": 5.0,
+    "lift": 3.25,
+    "n": 11
+   },
+   {
+    "id": 2,
+    "share": 5.4,
+    "lift": 1.31,
+    "n": 12
    }
   ],
   "Fenty Beauty Gloss Bomb": [
    {
-    "id": 15,
-    "share": 10.2,
-    "lift": 3.76,
-    "n": 33
+    "id": 60,
+    "share": 6.5,
+    "lift": 7.79,
+    "n": 45
    },
    {
-    "id": 0,
-    "share": 10.8,
-    "lift": 2.33,
-    "n": 35
+    "id": 5,
+    "share": 11.9,
+    "lift": 3.45,
+    "n": 82
    },
    {
-    "id": 20,
-    "share": 7.1,
-    "lift": 3.15,
-    "n": 23
+    "id": 18,
+    "share": 7.4,
+    "lift": 4.23,
+    "n": 51
    },
    {
-    "id": 22,
-    "share": 6.8,
-    "lift": 2.96,
-    "n": 22
+    "id": 4,
+    "share": 10.7,
+    "lift": 2.38,
+    "n": 74
    },
    {
-    "id": 2,
-    "share": 11.7,
-    "lift": 1.56,
-    "n": 38
+    "id": 25,
+    "share": 7.0,
+    "lift": 3.61,
+    "n": 48
    }
   ],
   "Glossier": [
    {
-    "id": 11,
-    "share": 11.5,
-    "lift": 3.1,
-    "n": 26
+    "id": 60,
+    "share": 9.7,
+    "lift": 11.64,
+    "n": 42
    },
    {
-    "id": 2,
-    "share": 15.5,
-    "lift": 2.05,
-    "n": 35
+    "id": 28,
+    "share": 7.9,
+    "lift": 7.01,
+    "n": 34
    },
    {
-    "id": 0,
-    "share": 10.6,
-    "lift": 2.29,
-    "n": 24
+    "id": 54,
+    "share": 3.5,
+    "lift": 7.09,
+    "n": 15
+   },
+   {
+    "id": 46,
+    "share": 3.7,
+    "lift": 5.91,
+    "n": 16
    },
    {
     "id": 20,
-    "share": 5.3,
-    "lift": 2.36,
-    "n": 12
-   },
-   {
-    "id": 6,
-    "share": 5.8,
-    "lift": 1.46,
-    "n": 13
+    "share": 5.6,
+    "lift": 3.47,
+    "n": 24
    }
   ],
   "Huda Beauty Easy Bake": [
    {
-    "id": 16,
-    "share": 12.0,
-    "lift": 2.89,
-    "n": 27
-   },
-   {
-    "id": 1,
-    "share": 11.6,
-    "lift": 1.74,
-    "n": 26
-   },
-   {
-    "id": 22,
-    "share": 6.2,
-    "lift": 2.71,
-    "n": 14
+    "id": 11,
+    "share": 31.3,
+    "lift": 13.42,
+    "n": 129
    },
    {
     "id": 3,
-    "share": 12.9,
-    "lift": 1.21,
-    "n": 29
+    "share": 9.2,
+    "lift": 2.27,
+    "n": 38
    },
    {
-    "id": 13,
-    "share": 6.7,
-    "lift": 1.96,
-    "n": 15
+    "id": 34,
+    "share": 3.9,
+    "lift": 2.54,
+    "n": 16
+   },
+   {
+    "id": 28,
+    "share": 3.2,
+    "lift": 2.81,
+    "n": 13
+   },
+   {
+    "id": 16,
+    "share": 3.4,
+    "lift": 1.81,
+    "n": 14
    }
   ],
   "Huda Beauty Lip Contour": [
    {
-    "id": 2,
-    "share": 29.2,
-    "lift": 3.88,
-    "n": 107
-   },
-   {
-    "id": 9,
-    "share": 8.5,
-    "lift": 3.1,
-    "n": 31
+    "id": 67,
+    "share": 5.9,
+    "lift": 13.53,
+    "n": 40
    },
    {
     "id": 4,
-    "share": 7.7,
-    "lift": 1.5,
-    "n": 28
+    "share": 17.7,
+    "lift": 3.93,
+    "n": 120
    },
    {
-    "id": 15,
-    "share": 5.2,
-    "lift": 1.92,
-    "n": 19
+    "id": 29,
+    "share": 5.8,
+    "lift": 4.34,
+    "n": 39
    },
    {
-    "id": 22,
-    "share": 4.4,
-    "lift": 1.91,
-    "n": 16
+    "id": 11,
+    "share": 4.7,
+    "lift": 2.03,
+    "n": 32
+   },
+   {
+    "id": 25,
+    "share": 4.0,
+    "lift": 2.07,
+    "n": 27
    }
   ],
   "Kay Beauty": [
    {
-    "id": 4,
-    "share": 16.0,
-    "lift": 3.15,
-    "n": 53
+    "id": 9,
+    "share": 7.7,
+    "lift": 4.06,
+    "n": 28
    },
    {
-    "id": 23,
-    "share": 9.7,
-    "lift": 3.17,
-    "n": 32
+    "id": 8,
+    "share": 8.5,
+    "lift": 3.02,
+    "n": 31
+   },
+   {
+    "id": 12,
+    "share": 6.9,
+    "lift": 3.13,
+    "n": 25
    },
    {
     "id": 1,
-    "share": 10.9,
-    "lift": 1.64,
-    "n": 36
+    "share": 9.1,
+    "lift": 2.09,
+    "n": 33
    },
    {
-    "id": 15,
-    "share": 6.6,
-    "lift": 2.46,
-    "n": 22
-   },
-   {
-    "id": 0,
-    "share": 7.3,
-    "lift": 1.56,
-    "n": 24
+    "id": 45,
+    "share": 3.6,
+    "lift": 4.7,
+    "n": 13
    }
   ],
   "Lakme 9To5": [
    {
-    "id": 3,
-    "share": 37.8,
-    "lift": 3.56,
-    "n": 45
-   },
-   {
-    "id": 10,
-    "share": 12.6,
-    "lift": 3.41,
-    "n": 15
-   },
-   {
-    "id": 7,
-    "share": 9.2,
-    "lift": 2.01,
-    "n": 11
-   },
-   {
-    "id": 0,
-    "share": 8.4,
-    "lift": 1.81,
-    "n": 10
+    "id": 9,
+    "share": 31.4,
+    "lift": 16.57,
+    "n": 33
    },
    {
     "id": 17,
-    "share": 6.7,
-    "lift": 1.53,
-    "n": 8
+    "share": 9.5,
+    "lift": 5.15,
+    "n": 10
+   },
+   {
+    "id": 8,
+    "share": 11.4,
+    "lift": 4.06,
+    "n": 12
+   },
+   {
+    "id": 1,
+    "share": 8.6,
+    "lift": 1.98,
+    "n": 9
    }
   ],
   "Laneige Lip Sleeping Mask": [
    {
-    "id": 9,
-    "share": 18.9,
-    "lift": 6.91,
-    "n": 58
+    "id": 32,
+    "share": 11.6,
+    "lift": 10.85,
+    "n": 135
    },
    {
-    "id": 2,
-    "share": 29.3,
-    "lift": 3.89,
-    "n": 90
+    "id": 26,
+    "share": 9.2,
+    "lift": 7.06,
+    "n": 107
    },
    {
-    "id": 7,
-    "share": 10.4,
-    "lift": 2.26,
-    "n": 32
+    "id": 66,
+    "share": 4.7,
+    "lift": 7.0,
+    "n": 55
    },
    {
-    "id": 16,
-    "share": 5.5,
-    "lift": 1.33,
-    "n": 17
+    "id": 64,
+    "share": 3.6,
+    "lift": 8.16,
+    "n": 42
    },
    {
-    "id": 13,
-    "share": 4.2,
-    "lift": 1.25,
-    "n": 13
+    "id": 4,
+    "share": 10.5,
+    "lift": 2.33,
+    "n": 122
    }
   ],
   "Makeup Dupes Vs High End": [
    {
-    "id": 18,
-    "share": 10.3,
-    "lift": 3.82,
-    "n": 86
+    "id": 27,
+    "share": 8.0,
+    "lift": 6.27,
+    "n": 126
    },
    {
-    "id": 1,
-    "share": 13.2,
-    "lift": 1.99,
-    "n": 110
-   },
-   {
-    "id": 16,
-    "share": 9.1,
-    "lift": 2.19,
+    "id": 49,
+    "share": 4.8,
+    "lift": 9.0,
     "n": 76
    },
    {
-    "id": 17,
-    "share": 7.2,
-    "lift": 1.64,
-    "n": 60
+    "id": 56,
+    "share": 4.1,
+    "lift": 5.54,
+    "n": 65
    },
    {
-    "id": 6,
-    "share": 6.0,
-    "lift": 1.52,
-    "n": 50
+    "id": 1,
+    "share": 9.4,
+    "lift": 2.18,
+    "n": 148
+   },
+   {
+    "id": 2,
+    "share": 8.2,
+    "lift": 1.97,
+    "n": 128
    }
   ],
   "Minimalist Skincare": [
    {
-    "id": 3,
-    "share": 43.7,
-    "lift": 4.12,
-    "n": 299
+    "id": 22,
+    "share": 20.8,
+    "lift": 13.61,
+    "n": 224
    },
    {
-    "id": 7,
-    "share": 17.4,
-    "lift": 3.78,
+    "id": 13,
+    "share": 15.3,
+    "lift": 7.64,
+    "n": 165
+   },
+   {
+    "id": 30,
+    "share": 11.1,
+    "lift": 9.59,
     "n": 119
    },
    {
-    "id": 10,
-    "share": 10.4,
-    "lift": 2.81,
-    "n": 71
+    "id": 21,
+    "share": 9.7,
+    "lift": 7.09,
+    "n": 104
    },
    {
-    "id": 6,
-    "share": 6.9,
-    "lift": 1.75,
-    "n": 47
-   },
-   {
-    "id": 23,
-    "share": 4.7,
-    "lift": 1.53,
-    "n": 32
+    "id": 31,
+    "share": 6.8,
+    "lift": 7.52,
+    "n": 73
    }
   ],
   "Nykaa Cosmetics": [
    {
-    "id": 15,
-    "share": 9.5,
-    "lift": 3.52,
-    "n": 31
+    "id": 21,
+    "share": 13.7,
+    "lift": 10.08,
+    "n": 29
+   },
+   {
+    "id": 9,
+    "share": 11.8,
+    "lift": 6.25,
+    "n": 25
+   },
+   {
+    "id": 18,
+    "share": 7.1,
+    "lift": 4.07,
+    "n": 15
+   },
+   {
+    "id": 30,
+    "share": 3.8,
+    "lift": 3.28,
+    "n": 8
    },
    {
     "id": 7,
-    "share": 12.3,
-    "lift": 2.67,
-    "n": 40
-   },
-   {
-    "id": 3,
-    "share": 15.7,
-    "lift": 1.48,
-    "n": 51
-   },
-   {
-    "id": 1,
-    "share": 11.4,
-    "lift": 1.72,
-    "n": 37
-   },
-   {
-    "id": 14,
-    "share": 5.8,
-    "lift": 2.48,
-    "n": 19
+    "share": 5.2,
+    "lift": 2.31,
+    "n": 11
    }
   ],
   "Rare Beauty": [
    {
-    "id": 4,
-    "share": 18.1,
-    "lift": 3.55,
-    "n": 132
+    "id": 19,
+    "share": 8.8,
+    "lift": 5.47,
+    "n": 118
    },
    {
-    "id": 12,
-    "share": 8.5,
-    "lift": 2.98,
-    "n": 62
+    "id": 46,
+    "share": 4.4,
+    "lift": 7.01,
+    "n": 59
    },
    {
-    "id": 0,
-    "share": 7.9,
-    "lift": 1.71,
-    "n": 58
+    "id": 62,
+    "share": 3.2,
+    "lift": 8.01,
+    "n": 43
    },
    {
-    "id": 2,
-    "share": 10.0,
-    "lift": 1.33,
-    "n": 73
+    "id": 8,
+    "share": 7.8,
+    "lift": 2.78,
+    "n": 105
    },
    {
-    "id": 20,
-    "share": 4.9,
-    "lift": 2.19,
-    "n": 36
+    "id": 17,
+    "share": 3.7,
+    "lift": 1.98,
+    "n": 49
    }
   ],
   "Rare Beauty Soft Pinch Blush": [
    {
-    "id": 8,
-    "share": 19.2,
-    "lift": 5.36,
-    "n": 48
+    "id": 6,
+    "share": 20.6,
+    "lift": 6.54,
+    "n": 153
    },
    {
-    "id": 4,
-    "share": 14.4,
-    "lift": 2.83,
+    "id": 19,
+    "share": 4.7,
+    "lift": 2.93,
+    "n": 35
+   },
+   {
+    "id": 36,
+    "share": 3.4,
+    "lift": 3.48,
+    "n": 25
+   },
+   {
+    "id": 12,
+    "share": 4.9,
+    "lift": 2.21,
     "n": 36
    },
    {
-    "id": 2,
-    "share": 10.4,
-    "lift": 1.38,
-    "n": 26
-   },
-   {
-    "id": 17,
-    "share": 7.2,
-    "lift": 1.64,
-    "n": 18
-   },
-   {
-    "id": 0,
-    "share": 7.2,
-    "lift": 1.55,
-    "n": 18
+    "id": 10,
+    "share": 4.2,
+    "lift": 2.08,
+    "n": 31
    }
   ],
   "Rhode Glazing Milk": [
    {
-    "id": 21,
-    "share": 27.3,
-    "lift": 6.5,
-    "n": 85
+    "id": 63,
+    "share": 9.9,
+    "lift": 30.67,
+    "n": 43
+   },
+   {
+    "id": 35,
+    "share": 13.1,
+    "lift": 13.31,
+    "n": 57
+   },
+   {
+    "id": 31,
+    "share": 6.9,
+    "lift": 7.65,
+    "n": 30
    },
    {
     "id": 3,
-    "share": 22.5,
-    "lift": 2.12,
-    "n": 70
+    "share": 8.8,
+    "lift": 2.16,
+    "n": 38
    },
    {
-    "id": 6,
-    "share": 5.1,
-    "lift": 1.31,
-    "n": 16
-   },
-   {
-    "id": 23,
-    "share": 4.2,
-    "lift": 1.37,
-    "n": 13
-   },
-   {
-    "id": 7,
-    "share": 4.8,
-    "lift": 1.05,
+    "id": 59,
+    "share": 3.5,
+    "lift": 3.75,
     "n": 15
    }
   ],
   "Rhode Peptide Lip Tint": [
    {
-    "id": 21,
-    "share": 18.0,
-    "lift": 4.29,
-    "n": 98
+    "id": 38,
+    "share": 9.3,
+    "lift": 9.98,
+    "n": 81
    },
    {
-    "id": 2,
-    "share": 18.6,
-    "lift": 2.47,
-    "n": 101
+    "id": 69,
+    "share": 4.5,
+    "lift": 12.42,
+    "n": 39
    },
    {
-    "id": 11,
-    "share": 6.4,
-    "lift": 1.74,
-    "n": 35
+    "id": 4,
+    "share": 10.6,
+    "lift": 2.36,
+    "n": 93
    },
    {
-    "id": 9,
+    "id": 55,
     "share": 4.6,
-    "lift": 1.68,
-    "n": 25
+    "lift": 4.72,
+    "n": 40
    },
    {
-    "id": 12,
-    "share": 3.9,
-    "lift": 1.36,
-    "n": 21
+    "id": 3,
+    "share": 7.4,
+    "lift": 1.83,
+    "n": 65
    }
   ],
   "Rhode Pocket Blush": [
    {
-    "id": 8,
-    "share": 18.9,
-    "lift": 5.27,
-    "n": 67
+    "id": 33,
+    "share": 11.0,
+    "lift": 9.64,
+    "n": 73
    },
    {
-    "id": 21,
-    "share": 9.9,
-    "lift": 2.35,
-    "n": 35
+    "id": 38,
+    "share": 8.4,
+    "lift": 9.07,
+    "n": 56
    },
    {
-    "id": 20,
-    "share": 5.6,
-    "lift": 2.5,
-    "n": 20
+    "id": 6,
+    "share": 14.7,
+    "lift": 4.67,
+    "n": 98
    },
    {
-    "id": 0,
-    "share": 6.5,
-    "lift": 1.4,
-    "n": 23
+    "id": 5,
+    "share": 4.2,
+    "lift": 1.22,
+    "n": 28
    },
    {
-    "id": 12,
-    "share": 5.1,
-    "lift": 1.78,
-    "n": 18
+    "id": 7,
+    "share": 3.3,
+    "lift": 1.46,
+    "n": 22
    }
   ],
   "Rhode Skin": [
    {
-    "id": 21,
-    "share": 26.7,
-    "lift": 6.36,
-    "n": 121
+    "id": 59,
+    "share": 8.9,
+    "lift": 9.61,
+    "n": 44
    },
    {
-    "id": 4,
-    "share": 10.4,
-    "lift": 2.04,
-    "n": 47
+    "id": 35,
+    "share": 9.1,
+    "lift": 9.17,
+    "n": 45
+   },
+   {
+    "id": 43,
+    "share": 6.6,
+    "lift": 6.53,
+    "n": 33
    },
    {
     "id": 3,
-    "share": 11.0,
-    "lift": 1.04,
-    "n": 50
+    "share": 9.9,
+    "lift": 2.43,
+    "n": 49
    },
    {
-    "id": 6,
-    "share": 6.2,
-    "lift": 1.57,
-    "n": 28
-   },
-   {
-    "id": 13,
-    "share": 5.7,
-    "lift": 1.69,
-    "n": 26
+    "id": 16,
+    "share": 4.8,
+    "lift": 2.57,
+    "n": 24
    }
   ],
   "Sugar Cosmetics Lipstick": [
    {
-    "id": 15,
-    "share": 20.9,
-    "lift": 7.74,
-    "n": 31
+    "id": 18,
+    "share": 17.4,
+    "lift": 9.99,
+    "n": 26
    },
    {
-    "id": 0,
-    "share": 27.0,
-    "lift": 5.83,
-    "n": 40
+    "id": 9,
+    "share": 16.1,
+    "lift": 8.49,
+    "n": 24
    },
    {
-    "id": 19,
+    "id": 8,
+    "share": 10.7,
+    "lift": 3.81,
+    "n": 16
+   },
+   {
+    "id": 7,
     "share": 5.4,
-    "lift": 1.71,
-    "n": 8
-   },
-   {
-    "id": 3,
-    "share": 9.5,
-    "lift": 0.89,
-    "n": 14
-   },
-   {
-    "id": 10,
-    "share": 5.4,
-    "lift": 1.46,
+    "lift": 2.37,
     "n": 8
    }
   ],
   "Summer Fridays Lip Butter Balm": [
    {
-    "id": 19,
-    "share": 44.8,
-    "lift": 14.18,
-    "n": 168
+    "id": 40,
+    "share": 18.0,
+    "lift": 19.52,
+    "n": 114
    },
    {
-    "id": 2,
-    "share": 16.0,
-    "lift": 2.12,
-    "n": 60
+    "id": 65,
+    "share": 8.8,
+    "lift": 17.17,
+    "n": 56
    },
    {
-    "id": 9,
-    "share": 4.8,
-    "lift": 1.75,
-    "n": 18
+    "id": 61,
+    "share": 5.5,
+    "lift": 11.54,
+    "n": 35
    },
    {
-    "id": 0,
-    "share": 4.8,
-    "lift": 1.04,
-    "n": 18
+    "id": 68,
+    "share": 6.6,
+    "lift": 8.52,
+    "n": 42
    },
    {
-    "id": 12,
-    "share": 3.5,
-    "lift": 1.21,
-    "n": 13
+    "id": 4,
+    "share": 8.5,
+    "lift": 1.89,
+    "n": 54
    }
   ],
   "Swiss Beauty Makeup": [
    {
-    "id": 3,
-    "share": 20.1,
-    "lift": 1.9,
-    "n": 61
+    "id": 45,
+    "share": 15.7,
+    "lift": 20.61,
+    "n": 83
    },
    {
-    "id": 15,
-    "share": 7.9,
-    "lift": 2.93,
-    "n": 24
+    "id": 9,
+    "share": 17.5,
+    "lift": 9.25,
+    "n": 93
    },
    {
-    "id": 1,
-    "share": 11.2,
-    "lift": 1.69,
-    "n": 34
+    "id": 30,
+    "share": 8.7,
+    "lift": 7.52,
+    "n": 46
    },
    {
-    "id": 17,
-    "share": 8.6,
-    "lift": 1.95,
+    "id": 2,
+    "share": 9.8,
+    "lift": 2.37,
+    "n": 52
+   },
+   {
+    "id": 18,
+    "share": 4.9,
+    "lift": 2.81,
     "n": 26
-   },
-   {
-    "id": 4,
-    "share": 9.2,
-    "lift": 1.82,
-    "n": 28
    }
   ],
   "Viral Makeup": [
    {
-    "id": 1,
-    "share": 14.0,
-    "lift": 2.11,
-    "n": 61
+    "id": 17,
+    "share": 6.3,
+    "lift": 3.39,
+    "n": 48
    },
    {
-    "id": 3,
-    "share": 17.0,
-    "lift": 1.6,
-    "n": 74
-   },
-   {
-    "id": 6,
-    "share": 8.5,
-    "lift": 2.16,
-    "n": 37
-   },
-   {
-    "id": 7,
-    "share": 6.7,
-    "lift": 1.45,
-    "n": 29
+    "id": 2,
+    "share": 8.6,
+    "lift": 2.08,
+    "n": 66
    },
    {
     "id": 11,
-    "share": 5.3,
-    "lift": 1.43,
-    "n": 23
+    "share": 6.3,
+    "lift": 2.68,
+    "n": 48
+   },
+   {
+    "id": 1,
+    "share": 7.6,
+    "lift": 1.75,
+    "n": 58
+   },
+   {
+    "id": 6,
+    "share": 5.9,
+    "lift": 1.86,
+    "n": 45
    }
   ],
   "e.l.f. Cosmetics": [
    {
+    "id": 0,
+    "share": 26.0,
+    "lift": 4.8,
+    "n": 392
+   },
+   {
     "id": 5,
-    "share": 24.8,
-    "lift": 4.35,
-    "n": 214
+    "share": 5.6,
+    "lift": 1.64,
+    "n": 85
    },
    {
-    "id": 17,
-    "share": 9.6,
-    "lift": 2.19,
-    "n": 83
+    "id": 2,
+    "share": 5.3,
+    "lift": 1.28,
+    "n": 80
    },
    {
-    "id": 8,
-    "share": 7.3,
-    "lift": 2.04,
-    "n": 63
+    "id": 21,
+    "share": 3.0,
+    "lift": 2.23,
+    "n": 46
    },
    {
-    "id": 1,
-    "share": 9.0,
-    "lift": 1.36,
-    "n": 78
-   },
-   {
-    "id": 22,
-    "share": 3.6,
-    "lift": 1.57,
-    "n": 31
+    "id": 3,
+    "share": 3.9,
+    "lift": 0.96,
+    "n": 59
    }
   ],
   "e.l.f. Dupes": [
    {
-    "id": 5,
-    "share": 29.9,
-    "lift": 5.23,
-    "n": 261
+    "id": 0,
+    "share": 29.7,
+    "lift": 5.49,
+    "n": 322
    },
    {
-    "id": 14,
-    "share": 8.2,
-    "lift": 3.49,
-    "n": 72
+    "id": 23,
+    "share": 4.4,
+    "lift": 3.79,
+    "n": 48
    },
    {
-    "id": 18,
-    "share": 7.6,
-    "lift": 2.8,
-    "n": 66
+    "id": 2,
+    "share": 7.8,
+    "lift": 1.89,
+    "n": 85
    },
    {
-    "id": 16,
-    "share": 8.2,
-    "lift": 1.98,
-    "n": 72
+    "id": 27,
+    "share": 3.6,
+    "lift": 2.81,
+    "n": 39
    },
    {
     "id": 1,
-    "share": 7.1,
-    "lift": 1.07,
-    "n": 62
+    "share": 6.5,
+    "lift": 1.49,
+    "n": 70
    }
   ]
  }

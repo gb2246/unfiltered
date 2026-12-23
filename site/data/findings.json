@@ -2,278 +2,278 @@
  "sponsorship": [
   {
    "group": "Organic",
-   "comments": 35330,
-   "videos": 509,
-   "hype": 78.8,
+   "comments": 33021,
+   "videos": 456,
+   "hype": 86.3,
    "hype_ci": [
-    76.9,
-    80.8
+    84.3,
+    88.0
    ],
-   "trust_talk_pct": 3.9,
-   "creator_talk_pct": 11.2,
-   "product_talk_pct": 32.0,
-   "questions_pct": 17.3
+   "trust_talk_pct": 3.6,
+   "creator_talk_pct": 11.5,
+   "product_talk_pct": 33.9,
+   "questions_pct": 16.8
   },
   {
    "group": "Sponsored / gifted / affiliate",
-   "comments": 6939,
-   "videos": 95,
-   "hype": 83.5,
+   "comments": 10506,
+   "videos": 146,
+   "hype": 88.9,
    "hype_ci": [
-    81.3,
-    85.5
+    86.1,
+    91.2
    ],
-   "trust_talk_pct": 3.0,
-   "creator_talk_pct": 13.1,
-   "product_talk_pct": 38.2,
-   "questions_pct": 19.6
+   "trust_talk_pct": 3.4,
+   "creator_talk_pct": 16.0,
+   "product_talk_pct": 39.1,
+   "questions_pct": 16.3
   }
  ],
  "sponsorship_detail": [
   {
    "group": "Organic",
-   "comments": 35330,
-   "videos": 509,
-   "hype": 78.8,
+   "comments": 33021,
+   "videos": 456,
+   "hype": 86.3,
    "hype_ci": [
-    76.9,
-    80.8
+    84.3,
+    88.0
    ],
-   "trust_talk_pct": 3.9,
-   "creator_talk_pct": 11.2,
-   "product_talk_pct": 32.0,
-   "questions_pct": 17.3
+   "trust_talk_pct": 3.6,
+   "creator_talk_pct": 11.5,
+   "product_talk_pct": 33.9,
+   "questions_pct": 16.8
   },
   {
    "group": "Affiliate link",
-   "comments": 1341,
-   "videos": 25,
-   "hype": 81.4,
+   "comments": 3602,
+   "videos": 57,
+   "hype": 89.9,
    "hype_ci": [
-    77.3,
-    84.6
+    85.9,
+    93.7
    ],
    "trust_talk_pct": 3.4,
-   "creator_talk_pct": 14.2,
-   "product_talk_pct": 45.3,
-   "questions_pct": 17.1
+   "creator_talk_pct": 18.5,
+   "product_talk_pct": 40.8,
+   "questions_pct": 14.8
   },
   {
    "group": "Gifted",
-   "comments": 439,
-   "videos": 5,
-   "hype": 84.2,
+   "comments": 394,
+   "videos": 4,
+   "hype": 91.8,
    "hype_ci": [
-    79.6,
-    87.8
+    87.5,
+    94.4
    ],
-   "trust_talk_pct": 0.9,
-   "creator_talk_pct": 22.8,
-   "product_talk_pct": 28.9,
-   "questions_pct": 17.1
+   "trust_talk_pct": 1.0,
+   "creator_talk_pct": 24.4,
+   "product_talk_pct": 28.2,
+   "questions_pct": 15.0
   },
   {
    "group": "Paid / #ad",
-   "comments": 5159,
-   "videos": 65,
-   "hype": 84.0,
+   "comments": 6510,
+   "videos": 85,
+   "hype": 88.1,
    "hype_ci": [
-    81.5,
-    86.4
+    84.9,
+    91.1
    ],
-   "trust_talk_pct": 3.1,
-   "creator_talk_pct": 11.9,
-   "product_talk_pct": 37.1,
-   "questions_pct": 20.5
+   "trust_talk_pct": 3.6,
+   "creator_talk_pct": 14.1,
+   "product_talk_pct": 38.8,
+   "questions_pct": 17.2
   }
  ],
  "influencer_tier": [
   {
    "group": "Nano (<10K)",
-   "comments": 1739,
-   "videos": 91,
-   "hype": 78.2,
+   "comments": 1290,
+   "videos": 79,
+   "hype": 87.6,
    "hype_ci": [
-    66.1,
-    86.3
+    83.1,
+    90.9
    ],
-   "trust_talk_pct": 2.7,
-   "creator_talk_pct": 4.5,
-   "product_talk_pct": 40.5,
-   "questions_pct": 21.3
+   "trust_talk_pct": 3.2,
+   "creator_talk_pct": 7.8,
+   "product_talk_pct": 39.8,
+   "questions_pct": 19.4
   },
   {
    "group": "Micro (10K–100K)",
-   "comments": 6282,
-   "videos": 204,
-   "hype": 79.7,
+   "comments": 6177,
+   "videos": 203,
+   "hype": 86.8,
    "hype_ci": [
-    75.4,
-    83.2
+    82.8,
+    90.7
    ],
-   "trust_talk_pct": 3.5,
-   "creator_talk_pct": 9.7,
-   "product_talk_pct": 38.1,
-   "questions_pct": 24.7
+   "trust_talk_pct": 3.4,
+   "creator_talk_pct": 10.7,
+   "product_talk_pct": 37.4,
+   "questions_pct": 21.4
   },
   {
    "group": "Mid (100K–1M)",
-   "comments": 20891,
-   "videos": 218,
-   "hype": 78.9,
+   "comments": 20345,
+   "videos": 215,
+   "hype": 87.5,
    "hype_ci": [
-    76.4,
-    80.9
+    84.9,
+    89.7
    ],
-   "trust_talk_pct": 3.6,
-   "creator_talk_pct": 11.6,
-   "product_talk_pct": 31.2,
-   "questions_pct": 16.6
+   "trust_talk_pct": 3.2,
+   "creator_talk_pct": 13.7,
+   "product_talk_pct": 33.0,
+   "questions_pct": 15.3
   },
   {
    "group": "Mega (1M+)",
-   "comments": 13357,
-   "videos": 91,
-   "hype": 80.8,
+   "comments": 15715,
+   "videos": 105,
+   "hype": 86.4,
    "hype_ci": [
-    78.0,
-    83.3
+    84.0,
+    88.6
    ],
-   "trust_talk_pct": 4.2,
-   "creator_talk_pct": 13.0,
-   "product_talk_pct": 32.5,
-   "questions_pct": 15.5
+   "trust_talk_pct": 4.1,
+   "creator_talk_pct": 12.2,
+   "product_talk_pct": 36.8,
+   "questions_pct": 16.4
   }
  ],
  "format": [
   {
    "group": "Short",
-   "comments": 33266,
-   "videos": 484,
-   "hype": 78.7,
+   "comments": 27641,
+   "videos": 402,
+   "hype": 85.4,
    "hype_ci": [
-    76.7,
-    80.8
+    83.2,
+    87.3
    ],
-   "trust_talk_pct": 3.5,
-   "creator_talk_pct": 10.9,
-   "product_talk_pct": 32.1,
-   "questions_pct": 18.1
+   "trust_talk_pct": 3.3,
+   "creator_talk_pct": 10.6,
+   "product_talk_pct": 34.0,
+   "questions_pct": 18.2
   },
   {
    "group": "Long video",
-   "comments": 9003,
-   "videos": 120,
-   "hype": 82.7,
+   "comments": 15886,
+   "videos": 200,
+   "hype": 89.3,
    "hype_ci": [
-    79.6,
-    85.5
+    87.3,
+    91.2
    ],
-   "trust_talk_pct": 4.4,
-   "creator_talk_pct": 13.6,
-   "product_talk_pct": 36.4,
-   "questions_pct": 16.1
+   "trust_talk_pct": 3.9,
+   "creator_talk_pct": 15.9,
+   "product_talk_pct": 37.2,
+   "questions_pct": 14.0
   }
  ],
  "market": [
   {
    "group": "India",
-   "comments": 8280,
-   "videos": 145,
-   "hype": 80.9,
+   "comments": 6154,
+   "videos": 143,
+   "hype": 87.8,
    "hype_ci": [
-    77.1,
-    84.0
+    83.8,
+    91.2
    ],
-   "trust_talk_pct": 3.5,
-   "creator_talk_pct": 8.1,
-   "product_talk_pct": 31.5,
-   "questions_pct": 23.9
+   "trust_talk_pct": 4.2,
+   "creator_talk_pct": 7.1,
+   "product_talk_pct": 34.9,
+   "questions_pct": 26.1
   },
   {
    "group": "Global",
-   "comments": 33989,
+   "comments": 37373,
    "videos": 459,
-   "hype": 79.4,
+   "hype": 86.9,
    "hype_ci": [
-    77.7,
-    81.0
+    85.0,
+    88.6
    ],
-   "trust_talk_pct": 3.8,
-   "creator_talk_pct": 12.3,
-   "product_talk_pct": 33.4,
-   "questions_pct": 16.1
+   "trust_talk_pct": 3.4,
+   "creator_talk_pct": 13.5,
+   "product_talk_pct": 35.2,
+   "questions_pct": 15.1
   }
  ],
  "aspect_overall": [
   {
    "key": "shade",
    "name": "Shade / colour",
-   "mention_pct": 13.5
+   "mention_pct": 14.3
   },
   {
    "key": "price",
    "name": "Price / value",
-   "mention_pct": 5.7
+   "mention_pct": 6.0
   },
   {
    "key": "texture",
    "name": "Texture / finish",
-   "mention_pct": 5.2
+   "mention_pct": 5.8
   },
   {
    "key": "longevity",
    "name": "Longevity / wear",
-   "mention_pct": 4.0
+   "mention_pct": 4.5
   },
   {
    "key": "skin",
    "name": "Skin effect",
-   "mention_pct": 7.1
+   "mention_pct": 7.7
   },
   {
    "key": "packaging",
    "name": "Packaging / scent",
-   "mention_pct": 3.6
+   "mention_pct": 4.4
   },
   {
    "key": "dupe",
    "name": "Dupes / alternatives",
-   "mention_pct": 3.9
+   "mention_pct": 4.3
   },
   {
    "key": "creator",
    "name": "About the creator",
-   "mention_pct": 11.5
+   "mention_pct": 12.6
   },
   {
    "key": "trust",
    "name": "Sponsorship / trust",
-   "mention_pct": 3.7
+   "mention_pct": 3.5
   }
  ],
  "aspect_by_market": {
   "Global": {
-   "shade": 14.0,
-   "price": 5.9,
-   "texture": 5.0,
-   "longevity": 4.3,
-   "skin": 5.8,
-   "packaging": 4.0,
-   "dupe": 4.6,
-   "creator": 12.3,
-   "trust": 3.8
+   "shade": 14.8,
+   "price": 6.1,
+   "texture": 5.5,
+   "longevity": 4.6,
+   "skin": 6.3,
+   "packaging": 4.8,
+   "dupe": 4.8,
+   "creator": 13.5,
+   "trust": 3.4
   },
   "India": {
    "shade": 11.3,
-   "price": 4.9,
-   "texture": 5.8,
-   "longevity": 3.0,
-   "skin": 12.5,
-   "packaging": 1.9,
+   "price": 5.0,
+   "texture": 7.4,
+   "longevity": 3.3,
+   "skin": 15.8,
+   "packaging": 2.1,
    "dupe": 1.4,
-   "creator": 8.1,
-   "trust": 3.5
+   "creator": 7.1,
+   "trust": 4.2
   }
  }
 }
