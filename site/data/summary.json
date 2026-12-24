@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23",
- "comments": 43527,
- "videos": 602,
+ "updated": "2026-12-24",
+ "comments": 43618,
+ "videos": 598,
  "brands": 17,
- "date_from": "2024-01-04",
- "date_to": "2026-12-23",
+ "date_from": "2024-01-05",
+ "date_to": "2026-12-24",
  "sentiment_model": "roberta-int8",
  "model_metrics": {
   "test_labels": 97,
