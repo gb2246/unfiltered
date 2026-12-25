@@ -127,6 +127,35 @@ def fetch(product):
     return pd.DataFrame(vids), pd.DataFrame(coms)
 
 
+# ------------------------------------------------------------------ is it a beauty product?
+BEAUTY = re.compile(
+    r"make\s?-?up|lipstick|lip\s?(gloss|balm|oil|tint|liner|stain|mask)|\bgloss\b|\bbalm\b|\btint\b|blush|bronzer|"
+    r"highlighter|foundation|concealer|primer|mascara|eye\s?liner|kajal|kohl|eye\s?shadow|brow|lash|"
+    r"serum|moisturi[sz]er|sunscreen|\bspf\b|cleanser|toner|skin\s?care|face\s?wash|face\s?(cream|mask|pack)|"
+    r"night cream|body (lotion|wash|butter|mist)|shampoo|conditioner|hair\s?(oil|mask|serum|care)|perfume|"
+    r"fragrance|nail\s?(polish|paint)|beauty|cosmetic|swatch|grwm|nykaa|sephora|ulta|dupe|setting spray|"
+    r"lip\b|lips\b|skin type|oily skin|dry skin|acne|pimple|glow|\bhair\b|curl|blow\s?dr|straighten|"
+    r"niacinamide|retinol|hyaluronic|vitamin c|salicylic|ceramide|deodorant|body spray", re.I)
+NOT_BEAUTY = re.compile(
+    r"i\s?phone|smart\s?phone|android|samsung galaxy|pixel \d|oneplus|laptop|macbook|i\s?pad|tablet|camera|"
+    r"\bcar\b|\bbike\b|scooter|\bev\b|gaming|\bgame\b|console|ps5|xbox|headphone|earbuds|airpods|"
+    r"smart\s?watch|\btv\b|monitor|processor|\bgpu\b|\bcpu\b|\bmovie\b|trailer|unboxing|specs", re.I)
+
+
+def looks_like_beauty(videos):
+    """True when most of the review videos found are clearly about beauty, not phones, cars or films."""
+    if videos.empty:
+        return False
+    text = (videos["title"].fillna("") + " " + videos["description"].fillna("").str[:400])
+    beauty = text.map(lambda t: bool(BEAUTY.search(t)) and not NOT_BEAUTY.search(t))
+    return beauty.mean() >= 0.4
+
+
+NOT_BEAUTY_MSG = ("Unfiltered only reads makeup, skincare, haircare and fragrance reviews. "
+                  "“{q}” doesn't look like a beauty product, so there's nothing to swatch. "
+                  "Try a lipstick, serum, foundation or similar.")
+
+
 # ------------------------------------------------------------------ cache + daily limit
 CACHE, USED = {}, {"day": None, "n": 0}
 
@@ -145,6 +174,8 @@ def _check(product: str):
     q = re.sub(r"\s+", " ", (product or "")).strip()
     if not (3 <= len(q) <= 80) or re.search(r"https?://|www\.", q):
         return {"error": "Type a product name between 3 and 80 characters, with no links."}
+    if NOT_BEAUTY.search(q) and not BEAUTY.search(q):
+        return {"error": NOT_BEAUTY_MSG.format(q=q)}
     key = q.lower()
     hit = CACHE.get(key)
     if hit and time.time() - hit["at"] < CACHE_HOURS * 3600:
@@ -161,6 +192,8 @@ def _check(product: str):
     except RuntimeError:
         return {"error": "YouTube's daily limit is reached. Try again tomorrow."}
     USED["n"] += 1
+    if not looks_like_beauty(videos):
+        return {"error": NOT_BEAUTY_MSG.format(q=q)}
     if comments.empty:
         return {"error": f"No recent review videos with comments found for “{q}”. Try the brand and product name."}
     v = clean.clean_videos(videos)
