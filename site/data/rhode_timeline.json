@@ -2,163 +2,168 @@
  "months": [
   {
    "month": "2024-01",
-   "comments": 42,
+   "comments": 37,
    "hype": 100.0
   },
   {
-   "month": "2024-06",
-   "comments": 133,
-   "hype": 73.3
-  },
-  {
-   "month": "2024-07",
-   "comments": 332,
-   "hype": 79.7
-  },
-  {
-   "month": "2024-08",
-   "comments": 168,
-   "hype": 84.9
-  },
-  {
-   "month": "2024-09",
-   "comments": 60,
-   "hype": 84.1
-  },
-  {
-   "month": "2024-10",
-   "comments": 256,
-   "hype": 86.8
-  },
-  {
-   "month": "2024-11",
-   "comments": 182,
-   "hype": 62.4
-  },
-  {
-   "month": "2024-12",
-   "comments": 131,
-   "hype": 68.9
-  },
-  {
-   "month": "2025-01",
-   "comments": 44,
-   "hype": 84.0
-  },
-  {
-   "month": "2025-02",
-   "comments": 103,
-   "hype": 95.2
-  },
-  {
-   "month": "2025-03",
-   "comments": 31,
-   "hype": 76.5
-  },
-  {
-   "month": "2025-04",
-   "comments": 29,
-   "hype": 70.6
-  },
-  {
-   "month": "2025-05",
-   "comments": 148,
-   "hype": 89.0
-  },
-  {
-   "month": "2025-06",
-   "comments": 148,
-   "hype": 88.3
-  },
-  {
-   "month": "2025-07",
-   "comments": 35,
-   "hype": 90.0
-  },
-  {
-   "month": "2025-08",
-   "comments": 362,
-   "hype": 96.0
-  },
-  {
-   "month": "2025-09",
-   "comments": 283,
-   "hype": 82.4
-  },
-  {
-   "month": "2025-10",
-   "comments": 90,
-   "hype": 87.5
-  },
-  {
-   "month": "2025-11",
-   "comments": 233,
-   "hype": 87.5
-  },
-  {
-   "month": "2025-12",
-   "comments": 151,
+   "month": "2024-03",
+   "comments": 37,
    "hype": 87.0
   },
   {
+   "month": "2024-06",
+   "comments": 149,
+   "hype": 76.3
+  },
+  {
+   "month": "2024-07",
+   "comments": 275,
+   "hype": 77.4
+  },
+  {
+   "month": "2024-08",
+   "comments": 122,
+   "hype": 84.3
+  },
+  {
+   "month": "2024-09",
+   "comments": 46,
+   "hype": 82.9
+  },
+  {
+   "month": "2024-10",
+   "comments": 253,
+   "hype": 84.9
+  },
+  {
+   "month": "2024-11",
+   "comments": 176,
+   "hype": 64.9
+  },
+  {
+   "month": "2024-12",
+   "comments": 134,
+   "hype": 64.7
+  },
+  {
+   "month": "2025-01",
+   "comments": 65,
+   "hype": 82.5
+  },
+  {
+   "month": "2025-02",
+   "comments": 134,
+   "hype": 91.0
+  },
+  {
+   "month": "2025-03",
+   "comments": 40,
+   "hype": 69.6
+  },
+  {
+   "month": "2025-04",
+   "comments": 30,
+   "hype": 76.5
+  },
+  {
+   "month": "2025-05",
+   "comments": 152,
+   "hype": 91.2
+  },
+  {
+   "month": "2025-06",
+   "comments": 155,
+   "hype": 86.1
+  },
+  {
+   "month": "2025-07",
+   "comments": 45,
+   "hype": 93.1
+  },
+  {
+   "month": "2025-08",
+   "comments": 373,
+   "hype": 95.8
+  },
+  {
+   "month": "2025-09",
+   "comments": 362,
+   "hype": 82.0
+  },
+  {
+   "month": "2025-10",
+   "comments": 106,
+   "hype": 85.5
+  },
+  {
+   "month": "2025-11",
+   "comments": 243,
+   "hype": 88.1
+  },
+  {
+   "month": "2025-12",
+   "comments": 159,
+   "hype": 86.6
+  },
+  {
    "month": "2026-01",
-   "comments": 94,
-   "hype": 80.9
+   "comments": 104,
+   "hype": 84.5
   },
   {
    "month": "2026-02",
-   "comments": 268,
-   "hype": 52.5
+   "comments": 121,
+   "hype": 71.4
   },
   {
    "month": "2026-03",
-   "comments": 199,
-   "hype": 84.4
+   "comments": 247,
+   "hype": 87.7
   },
   {
    "month": "2026-04",
-   "comments": 577,
-   "hype": 75.4
+   "comments": 675,
+   "hype": 74.3
   },
   {
    "month": "2026-05",
-   "comments": 235,
-   "hype": 87.6
+   "comments": 351,
+   "hype": 91.8
   },
   {
    "month": "2026-06",
-   "comments": 607,
-   "hype": 76.7
+   "comments": 653,
+   "hype": 77.5
   },
   {
    "month": "2026-07",
-   "comments": 425,
-   "hype": 85.0
+   "comments": 432,
+   "hype": 84.8
   },
   {
    "month": "2026-08",
-   "comments": 200,
-   "hype": 79.7
+   "comments": 242,
+   "hype": 80.7
   },
   {
    "month": "2026-09",
-   "comments": 347,
-   "hype": 90.2
+   "comments": 419,
+   "hype": 89.6
   },
   {
    "month": "2026-10",
-   "comments": 114,
-   "hype": 87.1
+   "comments": 143,
+   "hype": 83.3
   },
   {
    "month": "2026-11",
-   "comments": 374,
-   "hype": 85.8
+   "comments": 599,
+   "hype": 72.4
   },
   {
    "month": "2026-12",
-   "comments": 236,
-   "hype": 80.9
+   "comments": 280,
+   "hype": 78.3
   }
  ],
  "events": [

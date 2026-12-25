@@ -1,872 +1,872 @@
 {
  "nodes": [
   {
-   "id": "Sugar",
-   "community": 4,
-   "mentions": 196,
-   "degree": 4,
-   "betweenness": 0.1894,
-   "pagerank": 0.0218,
-   "tier": "Indian",
-   "x": 0.2238,
-   "y": 0.517
-  },
-  {
    "id": "Summer Fridays",
-   "community": 1,
-   "mentions": 201,
-   "degree": 5,
-   "betweenness": 0.1061,
-   "pagerank": 0.0272,
-   "tier": "Luxury",
-   "x": 0.0,
-   "y": 0.3421
-  },
-  {
-   "id": "MAC",
-   "community": 0,
-   "mentions": 149,
-   "degree": 9,
-   "betweenness": 0.2973,
-   "pagerank": 0.0413,
-   "tier": "Luxury",
-   "x": 0.3751,
-   "y": 0.4219
-  },
-  {
-   "id": "NYX",
-   "community": 0,
-   "mentions": 287,
-   "degree": 7,
-   "betweenness": 0.0833,
-   "pagerank": 0.0397,
-   "tier": "Drugstore",
-   "x": 0.437,
-   "y": 0.4925
-  },
-  {
-   "id": "MARS",
    "community": 2,
-   "mentions": 120,
+   "mentions": 178,
    "degree": 5,
-   "betweenness": 0.0644,
-   "pagerank": 0.0454,
-   "tier": "Indian",
-   "x": 0.8007,
-   "y": 0.28
-  },
-  {
-   "id": "Swiss Beauty",
-   "community": 2,
-   "mentions": 164,
-   "degree": 4,
-   "betweenness": 0.0,
-   "pagerank": 0.032,
-   "tier": "Indian",
-   "x": 0.746,
-   "y": 0.3524
-  },
-  {
-   "id": "ColourPop",
-   "community": 1,
-   "mentions": 45,
-   "degree": 3,
-   "betweenness": 0.0,
-   "pagerank": 0.0136,
-   "tier": "Drugstore",
-   "x": 0.0072,
-   "y": 0.1929
+   "betweenness": 0.0909,
+   "pagerank": 0.0219,
+   "tier": "Luxury",
+   "x": 0.7493,
+   "y": 0.5348
   },
   {
    "id": "e.l.f.",
-   "community": 1,
-   "mentions": 2229,
-   "degree": 11,
-   "betweenness": 0.1799,
-   "pagerank": 0.057,
+   "community": 0,
+   "mentions": 2102,
+   "degree": 13,
+   "betweenness": 0.3371,
+   "pagerank": 0.0761,
    "tier": "Drugstore",
-   "x": 0.182,
-   "y": 0.2254
-  },
-  {
-   "id": "Charlotte Tilbury",
-   "community": 0,
-   "mentions": 373,
-   "degree": 8,
-   "betweenness": 0.1534,
-   "pagerank": 0.0514,
-   "tier": "Luxury",
-   "x": 0.3569,
-   "y": 0.2933
-  },
-  {
-   "id": "Makeup Revolution",
-   "community": 0,
-   "mentions": 94,
-   "degree": 6,
-   "betweenness": 0.0133,
-   "pagerank": 0.0323,
-   "tier": "Drugstore",
-   "x": 0.5534,
-   "y": 0.4115
-  },
-  {
-   "id": "Milani",
-   "community": 0,
-   "mentions": 165,
-   "degree": 4,
-   "betweenness": 0.0,
-   "pagerank": 0.0213,
-   "tier": "Drugstore",
-   "x": 0.5551,
-   "y": 0.5277
-  },
-  {
-   "id": "Fenty Beauty",
-   "community": 0,
-   "mentions": 442,
-   "degree": 4,
-   "betweenness": 0.0057,
-   "pagerank": 0.0267,
-   "tier": "Luxury",
-   "x": 0.2717,
-   "y": 0.2106
-  },
-  {
-   "id": "Dot & Key",
-   "community": 3,
-   "mentions": 75,
-   "degree": 3,
-   "betweenness": 0.0,
-   "pagerank": 0.0153,
-   "tier": "Indian",
-   "x": 0.0932,
-   "y": 0.6185
-  },
-  {
-   "id": "Plum",
-   "community": 3,
-   "mentions": 107,
-   "degree": 4,
-   "betweenness": 0.1439,
-   "pagerank": 0.0273,
-   "tier": "Indian",
-   "x": 0.3367,
-   "y": 0.6497
-  },
-  {
-   "id": "CeraVe",
-   "community": 3,
-   "mentions": 24,
-   "degree": 2,
-   "betweenness": 0.0114,
-   "pagerank": 0.0124,
-   "tier": "Skincare basics",
-   "x": 0.0922,
-   "y": 0.7975
-  },
-  {
-   "id": "Minimalist",
-   "community": 3,
-   "mentions": 413,
-   "degree": 4,
-   "betweenness": 0.1117,
-   "pagerank": 0.0477,
-   "tier": "Indian",
-   "x": 0.2422,
-   "y": 0.8058
-  },
-  {
-   "id": "Rare Beauty",
-   "community": 1,
-   "mentions": 699,
-   "degree": 6,
-   "betweenness": 0.0606,
-   "pagerank": 0.0386,
-   "tier": "Luxury",
-   "x": 0.1628,
-   "y": 0.1282
-  },
-  {
-   "id": "Vaseline",
-   "community": 4,
-   "mentions": 169,
-   "degree": 4,
-   "betweenness": 0.0928,
-   "pagerank": 0.0388,
-   "tier": "Skincare basics",
-   "x": 0.2205,
-   "y": 0.6131
-  },
-  {
-   "id": "Rhode",
-   "community": 1,
-   "mentions": 883,
-   "degree": 7,
-   "betweenness": 0.0473,
-   "pagerank": 0.0276,
-   "tier": "Luxury",
-   "x": 0.1218,
-   "y": 0.336
-  },
-  {
-   "id": "Maybelline",
-   "community": 2,
-   "mentions": 183,
-   "degree": 11,
-   "betweenness": 0.322,
-   "pagerank": 0.0598,
-   "tier": "Drugstore",
-   "x": 0.5592,
-   "y": 0.2607
-  },
-  {
-   "id": "Dior",
-   "community": 0,
-   "mentions": 308,
-   "degree": 6,
-   "betweenness": 0.0265,
-   "pagerank": 0.0277,
-   "tier": "Luxury",
-   "x": 0.3921,
-   "y": 0.1043
+   "x": 0.6591,
+   "y": 0.7609
   },
   {
    "id": "Aquaphor",
-   "community": 4,
-   "mentions": 25,
+   "community": 2,
+   "mentions": 23,
+   "degree": 4,
+   "betweenness": 0.0227,
+   "pagerank": 0.0261,
+   "tier": "Skincare basics",
+   "x": 0.7987,
+   "y": 0.5916
+  },
+  {
+   "id": "Vaseline",
+   "community": 2,
+   "mentions": 202,
    "degree": 4,
    "betweenness": 0.0189,
-   "pagerank": 0.0297,
+   "pagerank": 0.0372,
    "tier": "Skincare basics",
-   "x": 0.0139,
-   "y": 0.4248
-  },
-  {
-   "id": "Benefit",
-   "community": 1,
-   "mentions": 48,
-   "degree": 4,
-   "betweenness": 0.0,
-   "pagerank": 0.0153,
-   "tier": "Luxury",
-   "x": 0.3246,
-   "y": 0.1457
-  },
-  {
-   "id": "Wet n Wild",
-   "community": 0,
-   "mentions": 52,
-   "degree": 5,
-   "betweenness": 0.0019,
-   "pagerank": 0.0264,
-   "tier": "Drugstore",
-   "x": 0.4675,
-   "y": 0.3909
-  },
-  {
-   "id": "Huda Beauty",
-   "community": 0,
-   "mentions": 382,
-   "degree": 4,
-   "betweenness": 0.0,
-   "pagerank": 0.0173,
-   "tier": "Luxury",
-   "x": 0.4917,
-   "y": 0.2693
+   "x": 0.6369,
+   "y": 0.5398
   },
   {
    "id": "L'Oréal",
    "community": 0,
-   "mentions": 207,
-   "degree": 4,
-   "betweenness": 0.0549,
-   "pagerank": 0.0259,
-   "tier": "Drugstore",
-   "x": 0.4361,
-   "y": 0.1644
-  },
-  {
-   "id": "Laneige",
-   "community": 4,
-   "mentions": 347,
+   "mentions": 139,
    "degree": 5,
-   "betweenness": 0.1231,
-   "pagerank": 0.0335,
-   "tier": "Luxury",
-   "x": 0.1274,
-   "y": 0.4843
+   "betweenness": 0.0,
+   "pagerank": 0.0252,
+   "tier": "Drugstore",
+   "x": 0.4263,
+   "y": 0.8175
   },
   {
-   "id": "Kay Beauty",
-   "community": 2,
-   "mentions": 62,
+   "id": "MAC",
+   "community": 0,
+   "mentions": 179,
+   "degree": 9,
+   "betweenness": 0.2803,
+   "pagerank": 0.0386,
+   "tier": "Luxury",
+   "x": 0.5155,
+   "y": 0.4954
+  },
+  {
+   "id": "NYX",
+   "community": 0,
+   "mentions": 182,
+   "degree": 8,
+   "betweenness": 0.1723,
+   "pagerank": 0.0412,
+   "tier": "Drugstore",
+   "x": 0.5116,
+   "y": 0.7025
+  },
+  {
+   "id": "Dior",
+   "community": 0,
+   "mentions": 290,
    "degree": 4,
    "betweenness": 0.0,
-   "pagerank": 0.0231,
-   "tier": "Indian",
-   "x": 0.7267,
-   "y": 0.1915
-  },
-  {
-   "id": "Lakmé",
-   "community": 2,
-   "mentions": 33,
-   "degree": 3,
-   "betweenness": 0.053,
-   "pagerank": 0.0255,
-   "tier": "Indian",
-   "x": 0.6402,
-   "y": 0.0468
-  },
-  {
-   "id": "Glossier",
-   "community": 1,
-   "mentions": 70,
-   "degree": 3,
-   "betweenness": 0.0,
-   "pagerank": 0.0092,
+   "pagerank": 0.0215,
    "tier": "Luxury",
-   "x": 0.2068,
-   "y": 0.0
+   "x": 0.4832,
+   "y": 0.6307
   },
   {
-   "id": "Insight",
+   "id": "Maybelline",
+   "community": 0,
+   "mentions": 163,
+   "degree": 9,
+   "betweenness": 0.3277,
+   "pagerank": 0.0537,
+   "tier": "Drugstore",
+   "x": 0.3424,
+   "y": 0.598
+  },
+  {
+   "id": "Makeup Revolution",
+   "community": 0,
+   "mentions": 84,
+   "degree": 7,
+   "betweenness": 0.017,
+   "pagerank": 0.0352,
+   "tier": "Drugstore",
+   "x": 0.4081,
+   "y": 0.7256
+  },
+  {
+   "id": "Sugar",
    "community": 2,
-   "mentions": 41,
+   "mentions": 344,
    "degree": 4,
-   "betweenness": 0.0057,
-   "pagerank": 0.0299,
+   "betweenness": 0.0606,
+   "pagerank": 0.0205,
    "tier": "Indian",
-   "x": 0.7329,
-   "y": 0.1444
+   "x": 0.5752,
+   "y": 0.3335
+  },
+  {
+   "id": "Benefit",
+   "community": 0,
+   "mentions": 75,
+   "degree": 4,
+   "betweenness": 0.0,
+   "pagerank": 0.0164,
+   "tier": "Luxury",
+   "x": 0.7958,
+   "y": 0.8171
+  },
+  {
+   "id": "Rhode",
+   "community": 0,
+   "mentions": 870,
+   "degree": 8,
+   "betweenness": 0.0568,
+   "pagerank": 0.0307,
+   "tier": "Luxury",
+   "x": 0.8206,
+   "y": 0.6753
+  },
+  {
+   "id": "Plum",
+   "community": 3,
+   "mentions": 106,
+   "degree": 4,
+   "betweenness": 0.2027,
+   "pagerank": 0.0269,
+   "tier": "Indian",
+   "x": 0.6734,
+   "y": 0.2993
   },
   {
    "id": "Essence",
-   "community": 1,
-   "mentions": 183,
+   "community": 0,
+   "mentions": 184,
    "degree": 5,
-   "betweenness": 0.0303,
-   "pagerank": 0.0256,
+   "betweenness": 0.0057,
+   "pagerank": 0.0277,
    "tier": "Drugstore",
-   "x": 0.2362,
-   "y": 0.3599
+   "x": 0.6806,
+   "y": 0.859
+  },
+  {
+   "id": "Milani",
+   "community": 0,
+   "mentions": 76,
+   "degree": 4,
+   "betweenness": 0.0,
+   "pagerank": 0.0195,
+   "tier": "Drugstore",
+   "x": 0.5438,
+   "y": 0.919
+  },
+  {
+   "id": "Wet n Wild",
+   "community": 0,
+   "mentions": 34,
+   "degree": 4,
+   "betweenness": 0.0038,
+   "pagerank": 0.0251,
+   "tier": "Drugstore",
+   "x": 0.4091,
+   "y": 0.9405
+  },
+  {
+   "id": "Insight",
+   "community": 1,
+   "mentions": 48,
+   "degree": 4,
+   "betweenness": 0.0,
+   "pagerank": 0.0284,
+   "tier": "Indian",
+   "x": 0.1769,
+   "y": 0.6192
+  },
+  {
+   "id": "MARS",
+   "community": 1,
+   "mentions": 138,
+   "degree": 5,
+   "betweenness": 0.053,
+   "pagerank": 0.039,
+   "tier": "Indian",
+   "x": 0.1723,
+   "y": 0.4944
+  },
+  {
+   "id": "Kay Beauty",
+   "community": 1,
+   "mentions": 74,
+   "degree": 4,
+   "betweenness": 0.0587,
+   "pagerank": 0.0288,
+   "tier": "Indian",
+   "x": 0.0642,
+   "y": 0.6793
+  },
+  {
+   "id": "Lakmé",
+   "community": 1,
+   "mentions": 42,
+   "degree": 4,
+   "betweenness": 0.108,
+   "pagerank": 0.0321,
+   "tier": "Indian",
+   "x": 0.2425,
+   "y": 0.7624
+  },
+  {
+   "id": "Fenty Beauty",
+   "community": 0,
+   "mentions": 416,
+   "degree": 4,
+   "betweenness": 0.0,
+   "pagerank": 0.0244,
+   "tier": "Luxury",
+   "x": 0.4367,
+   "y": 0.4433
+  },
+  {
+   "id": "Minimalist",
+   "community": 3,
+   "mentions": 412,
+   "degree": 4,
+   "betweenness": 0.1591,
+   "pagerank": 0.055,
+   "tier": "Indian",
+   "x": 0.8313,
+   "y": 0.2143
   },
   {
    "id": "The Ordinary",
    "community": 3,
-   "mentions": 69,
+   "mentions": 67,
    "degree": 1,
    "betweenness": 0.0,
-   "pagerank": 0.026,
+   "pagerank": 0.0281,
    "tier": "Skincare basics",
-   "x": 0.2619,
-   "y": 1.0
+   "x": 0.8191,
+   "y": 0.0
+  },
+  {
+   "id": "Charlotte Tilbury",
+   "community": 0,
+   "mentions": 294,
+   "degree": 8,
+   "betweenness": 0.108,
+   "pagerank": 0.0455,
+   "tier": "Luxury",
+   "x": 0.549,
+   "y": 0.7308
+  },
+  {
+   "id": "Huda Beauty",
+   "community": 0,
+   "mentions": 358,
+   "degree": 4,
+   "betweenness": 0.0,
+   "pagerank": 0.0149,
+   "tier": "Luxury",
+   "x": 0.4194,
+   "y": 0.5565
+  },
+  {
+   "id": "Laneige",
+   "community": 2,
+   "mentions": 415,
+   "degree": 5,
+   "betweenness": 0.0492,
+   "pagerank": 0.0316,
+   "tier": "Luxury",
+   "x": 0.6662,
+   "y": 0.4123
+  },
+  {
+   "id": "Dot & Key",
+   "community": 3,
+   "mentions": 74,
+   "degree": 3,
+   "betweenness": 0.0,
+   "pagerank": 0.0174,
+   "tier": "Indian",
+   "x": 0.8675,
+   "y": 0.4182
   },
   {
    "id": "Nykaa",
-   "community": 2,
-   "mentions": 43,
+   "community": 1,
+   "mentions": 59,
+   "degree": 3,
+   "betweenness": 0.0,
+   "pagerank": 0.0139,
+   "tier": "Indian",
+   "x": 0.0219,
+   "y": 0.4367
+  },
+  {
+   "id": "Swiss Beauty",
+   "community": 1,
+   "mentions": 183,
+   "degree": 4,
+   "betweenness": 0.0038,
+   "pagerank": 0.0313,
+   "tier": "Indian",
+   "x": 0.0,
+   "y": 0.5645
+  },
+  {
+   "id": "Glossier",
+   "community": 0,
+   "mentions": 105,
+   "degree": 2,
+   "betweenness": 0.0,
+   "pagerank": 0.0061,
+   "tier": "Luxury",
+   "x": 0.8613,
+   "y": 0.8358
+  },
+  {
+   "id": "ColourPop",
+   "community": 0,
+   "mentions": 26,
+   "degree": 2,
+   "betweenness": 0.0,
+   "pagerank": 0.0119,
+   "tier": "Drugstore",
+   "x": 0.7134,
+   "y": 1.0
+  },
+  {
+   "id": "Rare Beauty",
+   "community": 0,
+   "mentions": 699,
+   "degree": 5,
+   "betweenness": 0.036,
+   "pagerank": 0.0374,
+   "tier": "Luxury",
+   "x": 0.6678,
+   "y": 0.6452
+  },
+  {
+   "id": "CeraVe",
+   "community": 3,
+   "mentions": 20,
    "degree": 1,
    "betweenness": 0.0,
-   "pagerank": 0.0077,
-   "tier": "Indian",
+   "pagerank": 0.0106,
+   "tier": "Skincare basics",
    "x": 1.0,
-   "y": 0.3076
+   "y": 0.1366
   }
  ],
  "edges": [
   {
-   "source": "Sugar",
-   "target": "Summer Fridays",
-   "weight": 0.0504,
-   "co": 10
+   "source": "Summer Fridays",
+   "target": "e.l.f.",
+   "weight": 0.0294,
+   "co": 18
   },
   {
-   "source": "Sugar",
-   "target": "MAC",
-   "weight": 0.0351,
-   "co": 6
-  },
-  {
-   "source": "Sugar",
-   "target": "Laneige",
-   "weight": 0.0192,
-   "co": 5
-  },
-  {
-   "source": "Sugar",
-   "target": "Plum",
-   "weight": 0.0829,
-   "co": 12
+   "source": "Summer Fridays",
+   "target": "Sugar",
+   "weight": 0.0525,
+   "co": 13
   },
   {
    "source": "Summer Fridays",
    "target": "Rhode",
-   "weight": 0.038,
+   "weight": 0.0407,
    "co": 16
   },
   {
    "source": "Summer Fridays",
    "target": "Laneige",
-   "weight": 0.0947,
-   "co": 25
+   "weight": 0.0478,
+   "co": 13
   },
   {
    "source": "Summer Fridays",
-   "target": "ColourPop",
-   "weight": 0.0315,
+   "target": "Vaseline",
+   "weight": 0.0158,
    "co": 3
   },
   {
-   "source": "Summer Fridays",
-   "target": "e.l.f.",
-   "weight": 0.0344,
-   "co": 23
+   "source": "e.l.f.",
+   "target": "L'Oréal",
+   "weight": 0.0463,
+   "co": 25
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Aquaphor",
+   "weight": 0.0227,
+   "co": 5
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Essence",
+   "weight": 0.0756,
+   "co": 47
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Charlotte Tilbury",
+   "weight": 0.1158,
+   "co": 91
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Rhode",
+   "weight": 0.0481,
+   "co": 65
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Benefit",
+   "weight": 0.0881,
+   "co": 35
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Dior",
+   "weight": 0.0871,
+   "co": 68
+  },
+  {
+   "source": "e.l.f.",
+   "target": "NYX",
+   "weight": 0.0647,
+   "co": 40
+  },
+  {
+   "source": "e.l.f.",
+   "target": "ColourPop",
+   "weight": 0.0428,
+   "co": 10
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Glossier",
+   "weight": 0.0085,
+   "co": 4
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Rare Beauty",
+   "weight": 0.1353,
+   "co": 164
+  },
+  {
+   "source": "e.l.f.",
+   "target": "Milani",
+   "weight": 0.0425,
+   "co": 17
+  },
+  {
+   "source": "Aquaphor",
+   "target": "Vaseline",
+   "weight": 0.1614,
+   "co": 11
+  },
+  {
+   "source": "Aquaphor",
+   "target": "Laneige",
+   "weight": 0.0409,
+   "co": 4
+  },
+  {
+   "source": "Aquaphor",
+   "target": "Rhode",
+   "weight": 0.0283,
+   "co": 4
+  },
+  {
+   "source": "Vaseline",
+   "target": "NYX",
+   "weight": 0.0156,
+   "co": 3
+  },
+  {
+   "source": "Vaseline",
+   "target": "Laneige",
+   "weight": 0.1831,
+   "co": 53
+  },
+  {
+   "source": "L'Oréal",
+   "target": "Maybelline",
+   "weight": 0.0864,
+   "co": 13
+  },
+  {
+   "source": "L'Oréal",
+   "target": "Lakmé",
+   "weight": 0.0393,
+   "co": 3
+  },
+  {
+   "source": "L'Oréal",
+   "target": "Charlotte Tilbury",
+   "weight": 0.0445,
+   "co": 9
+  },
+  {
+   "source": "L'Oréal",
+   "target": "Wet n Wild",
+   "weight": 0.0582,
+   "co": 4
   },
   {
    "source": "MAC",
    "target": "NYX",
-   "weight": 0.0629,
-   "co": 13
-  },
-  {
-   "source": "MAC",
-   "target": "Huda Beauty",
-   "weight": 0.0503,
-   "co": 12
-  },
-  {
-   "source": "MAC",
-   "target": "Laneige",
-   "weight": 0.0308,
-   "co": 7
-  },
-  {
-   "source": "MAC",
-   "target": "Makeup Revolution",
-   "weight": 0.0591,
-   "co": 7
-  },
-  {
-   "source": "MAC",
-   "target": "Fenty Beauty",
-   "weight": 0.0429,
+   "weight": 0.0609,
    "co": 11
   },
   {
    "source": "MAC",
-   "target": "Plum",
-   "weight": 0.0238,
-   "co": 3
+   "target": "Sugar",
+   "weight": 0.0242,
+   "co": 6
+  },
+  {
+   "source": "MAC",
+   "target": "Maybelline",
+   "weight": 0.0585,
+   "co": 10
+  },
+  {
+   "source": "MAC",
+   "target": "Makeup Revolution",
+   "weight": 0.0489,
+   "co": 6
   },
   {
    "source": "MAC",
    "target": "Charlotte Tilbury",
-   "weight": 0.0933,
-   "co": 22
+   "weight": 0.1046,
+   "co": 24
   },
   {
    "source": "MAC",
-   "target": "Maybelline",
-   "weight": 0.0545,
+   "target": "Fenty Beauty",
+   "weight": 0.033,
    "co": 9
   },
   {
-   "source": "NYX",
-   "target": "Wet n Wild",
-   "weight": 0.09,
+   "source": "MAC",
+   "target": "Laneige",
+   "weight": 0.022,
+   "co": 6
+  },
+  {
+   "source": "MAC",
+   "target": "Plum",
+   "weight": 0.0218,
+   "co": 3
+  },
+  {
+   "source": "MAC",
+   "target": "Huda Beauty",
+   "weight": 0.0435,
    "co": 11
   },
   {
    "source": "NYX",
    "target": "Makeup Revolution",
-   "weight": 0.0731,
-   "co": 12
+   "weight": 0.0728,
+   "co": 9
   },
   {
    "source": "NYX",
-   "target": "Vaseline",
-   "weight": 0.0182,
-   "co": 4
+   "target": "Maybelline",
+   "weight": 0.0871,
+   "co": 15
+  },
+  {
+   "source": "NYX",
+   "target": "Huda Beauty",
+   "weight": 0.0274,
+   "co": 7
   },
   {
    "source": "NYX",
    "target": "Essence",
-   "weight": 0.048,
-   "co": 11
+   "weight": 0.0437,
+   "co": 8
   },
   {
    "source": "NYX",
-   "target": "Milani",
-   "weight": 0.0505,
-   "co": 11
+   "target": "Wet n Wild",
+   "weight": 0.089,
+   "co": 7
   },
   {
-   "source": "NYX",
+   "source": "Dior",
    "target": "Maybelline",
-   "weight": 0.1004,
-   "co": 23
+   "weight": 0.0414,
+   "co": 9
   },
   {
-   "source": "MARS",
-   "target": "Swiss Beauty",
-   "weight": 0.1853,
+   "source": "Dior",
+   "target": "Fenty Beauty",
+   "weight": 0.0374,
+   "co": 13
+  },
+  {
+   "source": "Dior",
+   "target": "Charlotte Tilbury",
+   "weight": 0.0548,
+   "co": 16
+  },
+  {
+   "source": "Maybelline",
+   "target": "Insight",
+   "weight": 0.0678,
+   "co": 6
+  },
+  {
+   "source": "Maybelline",
+   "target": "MARS",
+   "weight": 0.0667,
+   "co": 10
+  },
+  {
+   "source": "Maybelline",
+   "target": "Lakmé",
+   "weight": 0.1209,
+   "co": 10
+  },
+  {
+   "source": "Maybelline",
+   "target": "Fenty Beauty",
+   "weight": 0.0346,
+   "co": 9
+  },
+  {
+   "source": "Maybelline",
+   "target": "Makeup Revolution",
+   "weight": 0.0855,
+   "co": 10
+  },
+  {
+   "source": "Makeup Revolution",
+   "target": "Huda Beauty",
+   "weight": 0.0346,
+   "co": 6
+  },
+  {
+   "source": "Makeup Revolution",
+   "target": "Wet n Wild",
+   "weight": 0.0561,
+   "co": 3
+  },
+  {
+   "source": "Makeup Revolution",
+   "target": "Milani",
+   "weight": 0.0375,
+   "co": 3
+  },
+  {
+   "source": "Makeup Revolution",
+   "target": "Charlotte Tilbury",
+   "weight": 0.0573,
+   "co": 9
+  },
+  {
+   "source": "Sugar",
+   "target": "Plum",
+   "weight": 0.0681,
+   "co": 13
+  },
+  {
+   "source": "Sugar",
+   "target": "Laneige",
+   "weight": 0.0159,
+   "co": 6
+  },
+  {
+   "source": "Benefit",
+   "target": "Rhode",
+   "weight": 0.0117,
+   "co": 3
+  },
+  {
+   "source": "Benefit",
+   "target": "Essence",
+   "weight": 0.0255,
+   "co": 3
+  },
+  {
+   "source": "Benefit",
+   "target": "Rare Beauty",
+   "weight": 0.0175,
+   "co": 4
+  },
+  {
+   "source": "Rhode",
+   "target": "Glossier",
+   "weight": 0.0099,
+   "co": 3
+  },
+  {
+   "source": "Rhode",
+   "target": "Dot & Key",
+   "weight": 0.0158,
+   "co": 4
+  },
+  {
+   "source": "Rhode",
+   "target": "Rare Beauty",
+   "weight": 0.0487,
+   "co": 38
+  },
+  {
+   "source": "Rhode",
+   "target": "Essence",
+   "weight": 0.065,
    "co": 26
   },
   {
-   "source": "MARS",
-   "target": "Kay Beauty",
-   "weight": 0.0812,
+   "source": "Plum",
+   "target": "Minimalist",
+   "weight": 0.0813,
+   "co": 17
+  },
+  {
+   "source": "Plum",
+   "target": "Dot & Key",
+   "weight": 0.0339,
+   "co": 3
+  },
+  {
+   "source": "Essence",
+   "target": "ColourPop",
+   "weight": 0.0434,
+   "co": 3
+  },
+  {
+   "source": "Milani",
+   "target": "Wet n Wild",
+   "weight": 0.059,
+   "co": 3
+  },
+  {
+   "source": "Milani",
+   "target": "Charlotte Tilbury",
+   "weight": 0.0535,
+   "co": 8
+  },
+  {
+   "source": "Insight",
+   "target": "Lakmé",
+   "weight": 0.0891,
+   "co": 4
+  },
+  {
+   "source": "Insight",
+   "target": "MARS",
+   "weight": 0.0983,
+   "co": 8
+  },
+  {
+   "source": "Insight",
+   "target": "Swiss Beauty",
+   "weight": 0.0747,
    "co": 7
   },
   {
    "source": "MARS",
-   "target": "Insight",
-   "weight": 0.1141,
-   "co": 8
+   "target": "Swiss Beauty",
+   "weight": 0.1699,
+   "co": 27
   },
   {
    "source": "MARS",
-   "target": "Maybelline",
-   "weight": 0.0607,
+   "target": "Kay Beauty",
+   "weight": 0.0891,
    "co": 9
   },
   {
    "source": "MARS",
    "target": "Nykaa",
-   "weight": 0.0418,
+   "weight": 0.0332,
    "co": 3
-  },
-  {
-   "source": "Swiss Beauty",
-   "target": "Maybelline",
-   "weight": 0.052,
-   "co": 9
-  },
-  {
-   "source": "Swiss Beauty",
-   "target": "Kay Beauty",
-   "weight": 0.0397,
-   "co": 4
-  },
-  {
-   "source": "Swiss Beauty",
-   "target": "Insight",
-   "weight": 0.0732,
-   "co": 6
-  },
-  {
-   "source": "ColourPop",
-   "target": "e.l.f.",
-   "weight": 0.041,
-   "co": 13
-  },
-  {
-   "source": "ColourPop",
-   "target": "Essence",
-   "weight": 0.0331,
-   "co": 3
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Charlotte Tilbury",
-   "weight": 0.0921,
-   "co": 84
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Dior",
-   "weight": 0.0712,
-   "co": 59
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Aquaphor",
-   "weight": 0.0212,
-   "co": 5
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Glossier",
-   "weight": 0.0152,
-   "co": 6
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Rare Beauty",
-   "weight": 0.1138,
-   "co": 142
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Benefit",
-   "weight": 0.0673,
-   "co": 22
-  },
-  {
-   "source": "e.l.f.",
-   "target": "L'Oréal",
-   "weight": 0.0397,
-   "co": 27
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Essence",
-   "weight": 0.0532,
-   "co": 34
-  },
-  {
-   "source": "e.l.f.",
-   "target": "Rhode",
-   "weight": 0.0506,
-   "co": 71
-  },
-  {
-   "source": "Charlotte Tilbury",
-   "target": "Fenty Beauty",
-   "weight": 0.0394,
-   "co": 16
-  },
-  {
-   "source": "Charlotte Tilbury",
-   "target": "L'Oréal",
-   "weight": 0.1152,
-   "co": 32
-  },
-  {
-   "source": "Charlotte Tilbury",
-   "target": "Rare Beauty",
-   "weight": 0.0431,
-   "co": 22
-  },
-  {
-   "source": "Charlotte Tilbury",
-   "target": "Milani",
-   "weight": 0.0846,
-   "co": 21
-  },
-  {
-   "source": "Charlotte Tilbury",
-   "target": "Makeup Revolution",
-   "weight": 0.0587,
-   "co": 11
-  },
-  {
-   "source": "Charlotte Tilbury",
-   "target": "Dior",
-   "weight": 0.059,
-   "co": 20
-  },
-  {
-   "source": "Makeup Revolution",
-   "target": "Milani",
-   "weight": 0.0401,
-   "co": 5
-  },
-  {
-   "source": "Makeup Revolution",
-   "target": "Maybelline",
-   "weight": 0.0915,
-   "co": 12
-  },
-  {
-   "source": "Makeup Revolution",
-   "target": "Huda Beauty",
-   "weight": 0.0369,
-   "co": 7
-  },
-  {
-   "source": "Milani",
-   "target": "Wet n Wild",
-   "weight": 0.0432,
-   "co": 4
-  },
-  {
-   "source": "Fenty Beauty",
-   "target": "Rare Beauty",
-   "weight": 0.1475,
-   "co": 82
-  },
-  {
-   "source": "Fenty Beauty",
-   "target": "Dior",
-   "weight": 0.0461,
-   "co": 17
-  },
-  {
-   "source": "Dot & Key",
-   "target": "Plum",
-   "weight": 0.0335,
-   "co": 3
-  },
-  {
-   "source": "Dot & Key",
-   "target": "Minimalist",
-   "weight": 0.0625,
-   "co": 11
-  },
-  {
-   "source": "Dot & Key",
-   "target": "Rhode",
-   "weight": 0.0155,
-   "co": 4
-  },
-  {
-   "source": "Plum",
-   "target": "Minimalist",
-   "weight": 0.0904,
-   "co": 19
-  },
-  {
-   "source": "CeraVe",
-   "target": "Minimalist",
-   "weight": 0.0402,
-   "co": 4
-  },
-  {
-   "source": "CeraVe",
-   "target": "Vaseline",
-   "weight": 0.0471,
-   "co": 3
-  },
-  {
-   "source": "Minimalist",
-   "target": "The Ordinary",
-   "weight": 0.2192,
-   "co": 37
-  },
-  {
-   "source": "Rare Beauty",
-   "target": "Rhode",
-   "weight": 0.0509,
-   "co": 40
-  },
-  {
-   "source": "Rare Beauty",
-   "target": "Glossier",
-   "weight": 0.0226,
-   "co": 5
-  },
-  {
-   "source": "Rare Beauty",
-   "target": "Benefit",
-   "weight": 0.0218,
-   "co": 4
-  },
-  {
-   "source": "Vaseline",
-   "target": "Aquaphor",
-   "weight": 0.1846,
-   "co": 12
-  },
-  {
-   "source": "Vaseline",
-   "target": "Laneige",
-   "weight": 0.1321,
-   "co": 32
-  },
-  {
-   "source": "Rhode",
-   "target": "Benefit",
-   "weight": 0.0146,
-   "co": 3
-  },
-  {
-   "source": "Rhode",
-   "target": "Essence",
-   "weight": 0.0597,
-   "co": 24
-  },
-  {
-   "source": "Rhode",
-   "target": "Aquaphor",
-   "weight": 0.0337,
-   "co": 5
-  },
-  {
-   "source": "Maybelline",
-   "target": "Dior",
-   "weight": 0.0421,
-   "co": 10
-  },
-  {
-   "source": "Maybelline",
-   "target": "Benefit",
-   "weight": 0.032,
-   "co": 3
-  },
-  {
-   "source": "Maybelline",
-   "target": "Lakmé",
-   "weight": 0.1029,
-   "co": 8
-  },
-  {
-   "source": "Maybelline",
-   "target": "Kay Beauty",
-   "weight": 0.0282,
-   "co": 3
-  },
-  {
-   "source": "Maybelline",
-   "target": "Insight",
-   "weight": 0.0577,
-   "co": 5
-  },
-  {
-   "source": "Maybelline",
-   "target": "L'Oréal",
-   "weight": 0.0771,
-   "co": 15
-  },
-  {
-   "source": "Dior",
-   "target": "Huda Beauty",
-   "weight": 0.0379,
-   "co": 13
-  },
-  {
-   "source": "Dior",
-   "target": "Glossier",
-   "weight": 0.0204,
-   "co": 3
-  },
-  {
-   "source": "Aquaphor",
-   "target": "Laneige",
-   "weight": 0.0537,
-   "co": 5
-  },
-  {
-   "source": "Wet n Wild",
-   "target": "L'Oréal",
-   "weight": 0.0482,
-   "co": 5
-  },
-  {
-   "source": "Wet n Wild",
-   "target": "Essence",
-   "weight": 0.0513,
-   "co": 5
-  },
-  {
-   "source": "Wet n Wild",
-   "target": "Huda Beauty",
-   "weight": 0.0355,
-   "co": 5
   },
   {
    "source": "Kay Beauty",
    "target": "Lakmé",
-   "weight": 0.0884,
-   "co": 4
+   "weight": 0.1256,
+   "co": 7
   },
   {
-   "source": "Lakmé",
-   "target": "Insight",
-   "weight": 0.0816,
+   "source": "Kay Beauty",
+   "target": "Swiss Beauty",
+   "weight": 0.0602,
+   "co": 7
+  },
+  {
+   "source": "Kay Beauty",
+   "target": "Nykaa",
+   "weight": 0.0454,
    "co": 3
+  },
+  {
+   "source": "Fenty Beauty",
+   "target": "Rare Beauty",
+   "weight": 0.1484,
+   "co": 80
+  },
+  {
+   "source": "Minimalist",
+   "target": "The Ordinary",
+   "weight": 0.2107,
+   "co": 35
+  },
+  {
+   "source": "Minimalist",
+   "target": "Dot & Key",
+   "weight": 0.0687,
+   "co": 12
+  },
+  {
+   "source": "Minimalist",
+   "target": "CeraVe",
+   "weight": 0.0551,
+   "co": 5
+  },
+  {
+   "source": "Charlotte Tilbury",
+   "target": "Rare Beauty",
+   "weight": 0.0463,
+   "co": 21
+  },
+  {
+   "source": "Charlotte Tilbury",
+   "target": "Huda Beauty",
+   "weight": 0.0308,
+   "co": 10
+  },
+  {
+   "source": "Nykaa",
+   "target": "Swiss Beauty",
+   "weight": 0.0481,
+   "co": 5
   }
  ],
  "communities": [
@@ -874,43 +874,47 @@
    "id": 0,
    "label": "Makeup: high-end vs dupes",
    "members": [
-    "Charlotte Tilbury",
-    "MAC",
-    "NYX",
-    "Makeup Revolution",
-    "Dior",
-    "Fenty Beauty",
-    "Wet n Wild",
-    "L'Oréal",
-    "Milani",
-    "Huda Beauty"
-   ]
-  },
-  {
-   "id": 1,
-   "label": "Makeup: high-end vs dupes 2",
-   "members": [
     "e.l.f.",
+    "Maybelline",
+    "Charlotte Tilbury",
+    "NYX",
+    "MAC",
     "Rare Beauty",
+    "Makeup Revolution",
     "Rhode",
-    "Summer Fridays",
     "Essence",
+    "L'Oréal",
+    "Wet n Wild",
+    "Fenty Beauty",
+    "Dior",
+    "Milani",
     "Benefit",
+    "Huda Beauty",
     "ColourPop",
     "Glossier"
    ]
   },
   {
-   "id": 2,
+   "id": 1,
    "label": "Indian makeup",
    "members": [
-    "Maybelline",
     "MARS",
-    "Swiss Beauty",
-    "Insight",
     "Lakmé",
+    "Swiss Beauty",
     "Kay Beauty",
+    "Insight",
     "Nykaa"
+   ]
+  },
+  {
+   "id": 2,
+   "label": "Lip care",
+   "members": [
+    "Vaseline",
+    "Laneige",
+    "Aquaphor",
+    "Summer Fridays",
+    "Sugar"
    ]
   },
   {
@@ -918,86 +922,76 @@
    "label": "Skincare actives",
    "members": [
     "Minimalist",
-    "Plum",
     "The Ordinary",
+    "Plum",
     "Dot & Key",
     "CeraVe"
    ]
-  },
-  {
-   "id": 4,
-   "label": "Lip care",
-   "members": [
-    "Vaseline",
-    "Laneige",
-    "Aquaphor",
-    "Sugar"
-   ]
   }
  ],
- "modularity": 0.494,
+ "modularity": 0.488,
  "history": [
   {
    "communities": 2,
-   "modularity": 0.286
+   "modularity": 0.16
   },
   {
    "communities": 3,
-   "modularity": 0.39
+   "modularity": 0.377
   },
   {
    "communities": 4,
-   "modularity": 0.461
+   "modularity": 0.488
   },
   {
    "communities": 5,
-   "modularity": 0.494
+   "modularity": 0.487
   },
   {
    "communities": 6,
-   "modularity": 0.478
+   "modularity": 0.479
   },
   {
    "communities": 7,
-   "modularity": 0.472
+   "modularity": 0.459
   },
   {
    "communities": 8,
-   "modularity": 0.455
-  },
-  {
-   "communities": 9,
    "modularity": 0.435
   },
   {
+   "communities": 9,
+   "modularity": 0.424
+  },
+  {
    "communities": 10,
-   "modularity": 0.428
+   "modularity": 0.385
   },
   {
    "communities": 11,
-   "modularity": 0.428
+   "modularity": 0.354
   },
   {
    "communities": 12,
-   "modularity": 0.423
+   "modularity": 0.344
   },
   {
    "communities": 13,
-   "modularity": 0.382
+   "modularity": 0.309
   }
  ],
  "bridges": [
+  "e.l.f.",
   "Maybelline",
   "MAC",
-  "Sugar",
-  "e.l.f.",
-  "Charlotte Tilbury"
+  "Plum",
+  "NYX"
  ],
  "most_compared": [
-  "Maybelline",
   "e.l.f.",
-  "Charlotte Tilbury",
   "Minimalist",
-  "MARS"
+  "Maybelline",
+  "Charlotte Tilbury",
+  "NYX"
  ]
 }
